@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T09:48:03.228226+09:00",
+ "updated_at": "2026-11-28T23:42:38.241675+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -31,6 +31,7 @@
   "BAILA（バイラ）",
   "BRABO News",
   "Battersea Power Station",
+  "Bilyonaryo Business",
   "Business News Wales",
   "Business Post",
   "BusinessLine",
@@ -230,20 +231,12 @@
   "헤럴드경제"
  ],
  "count": 400,
- "detail_count": 241,
+ "detail_count": 242,
  "digest": {
-  "headline": "ユニクロのインド展開拡大やセシリー・バンセンコラボ、GUちいかわ第2弾の話題をお",
+  "headline": "ユニクロとセシリー・バンセンのコラボコレクション発売やインドでの出店拡大",
   "points": [
    {
-    "text": "ユニクロはインドのベンガルールにRMZエコワールド店をオープンし、現地での出店加速や調達比率の引き上げ方針を示しています。",
-    "ids": [
-     "6801fbc32cf78b7e",
-     "39f1469c6ea596ba",
-     "fa4863c9e6e2ad51"
-    ]
-   },
-   {
-    "text": "ユニクロとセシリー・バンセンによる第2弾の秋冬コラボコレクションが発売され、フェミニンなデザインのフリースやニットが展開されています。",
+    "text": "ユニクロは「セシリー バンセン」との2026年秋冬コラボレーションコレクションを発売し、冬の防寒着や柔らかなニット、フェミニンなデザインのアイテムを展開しています。",
     "ids": [
      "5301af46350501bb",
      "dd9a9f4164cc6176",
@@ -251,29 +244,87 @@
     ]
    },
    {
-    "text": "再販の要望が多数寄せられていたユニクロの人気レディースフリースアイテムが、11月30日に復活を果たします。",
+    "text": "インド市場においてベンガルールに新店舗を開業するなど店舗網の拡大を加速させており、現地調達比率の引き上げや売上高の大きな伸びを目指して事業成長に注力しています。",
     "ids": [
-     "b6aebf0b8b7cedd6"
+     "6801fbc32cf78b7e",
+     "39f1469c6ea596ba",
+     "9b861dfb861f4b54"
     ]
    },
    {
-    "text": "GUと「ちいかわ」のコラボレーション第2弾が発売され、温かい冬のルームウェアなどのアイテムが登場しています。",
+    "text": "丈の足りなさから再販要望が多数寄せられていたレディースフリースアイテムや、人気アウターの「ファーリーフリースフルジップジャケット」の再販売が決定しました。",
+    "ids": [
+     "b6aebf0b8b7cedd6",
+     "4ae0d04a5336edfc",
+     "7e67b3ac283ade6b"
+    ]
+   },
+   {
+    "text": "ジーユーと「ちいかわ」のコラボレーション第2弾が発売され、寒い冬の雪の日を楽しむことをテーマにした温かいルームウェアなどのアイテムが登場しました。",
     "ids": [
      "91ad0e142950154b"
     ]
    },
    {
-    "text": "GUちいかわポーチはXで130件投稿されるなどSNSで話題となっています。",
+    "text": "SNSでは「GU ちいかわ ポーチ」が話題となり、Xで146件の投稿が確認されています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-11-25T09:54:34.799140+09:00",
-  "generated_at": "2026-11-28T09:54:36.113054+09:00",
+  "from": "2026-11-25T23:53:00.515980+09:00",
+  "generated_at": "2026-11-28T23:53:02.159805+09:00",
   "article_count": 24,
-  "sig": "0061be390d0a"
+  "sig": "784953dca284"
  },
  "items": [
+  {
+   "id": "7e67b3ac283ade6b",
+   "url": "https://limo.media/articles/-/149050",
+   "title_original": "ユニクロでずっと買えなかった「ファーリーフリースフルジップジャケット」が再販決定！真冬でも使えると評判のあたたかさで2990円は嬉しい！冬ギフトにもいいかも",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "image": "https://img.limo.media/mw/21d6dcf7d0eb365264226a7be8c4932c366854.jpg?v=1&variant=ogp",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-28T09:30:00+00:00",
+   "title_ja": "ユニクロが人気アウター「ファーリーフリースフルジップジャケット」の再販を決定",
+   "summary_ja": "ユニクロは、高い防寒性で評判を集め品薄状態が続いていた「ファーリーフリースフルジップジャケット」の再販売を決定しました。価格は2,990円で、冬の防寒対策やギフト需要にも対応する注目アイテムとして再び展開されます。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "ea471d19abb1d25c",
+   "url": "https://bilyonaryo.com/uniqlo-leads-chinas-winter-jacket-sales-as-shoppers-question-premium-prices-for-canada-goose-moncler",
+   "title_original": "Uniqlo leads China’s winter jacket sales as shoppers question premium prices for Canada Goose, Moncler",
+   "source": "Bilyonaryo Business",
+   "image": "https://imgs.bilyonaryo.com/wp-content/uploads/2026/11/uniqlo.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-28T02:14:42+00:00",
+   "title_ja": "中国の冬のジャケット市場でユニクロが販売を牽引",
+   "summary_ja": "消費者が高級ブランドの高価格帯に疑問を持つ中、中国市場においてユニクロの冬用ジャケットの売上が好調を維持し市場をリードしている。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "3ecd4d9ce156e908",
+   "url": "https://news.yahoo.co.jp/articles/1135058b14ee320b9094815ee5ec76aa5c2c91fc",
+   "title_original": "ユニクロ「UT」の「サンリオキャラクターズ」新作コレクションに注目！デコレーションシール風デザインのキッズ向けシャツ全3種",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00000017-isd-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-28T00:30:03+00:00",
+   "title_ja": "ユニクロ「UT」からサンリオキャラクターズの新作キッズシャツ登場",
+   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」より、サンリオキャラクターズをデザインしたキッズ向けシャツ全3種が新たに発売されます。デコレーションシール風のデザインが特徴です。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "4d7de29d74c236c3",
    "url": "https://news.yahoo.co.jp/articles/3fab0402c07891eceda31b79b76ff8f9f2974520/images/000",
@@ -288,7 +339,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "af469e169f2de928",
@@ -320,7 +371,7 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "9bd37c88691b5103",
@@ -464,7 +515,7 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "667baeaa3b1628bb",
@@ -6623,54 +6674,6 @@
    "summary_ja": "ファーストリテイリングは、10月度における国内ユニクロの売上推移速報を公表した。月次の売上動向を示すデータとして、前年同月と比較した売上推移などの実績が提示されている。",
    "category": "業績・経営",
    "brand": "グループ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "f1a7034ed47d4a95",
-   "url": "https://uptodate.tokyo/uniqlo-x-cecilie-bahnsen-2026fw",
-   "title_original": "UNIQLO x Cecilie Bahnsen 2026年秋冬コラボコレクションが国内11月20日より発売",
-   "source": "UP TO DATE",
-   "image": "https://uptodate.tokyo/wp-content/uploads/2026/11/IMG_2436_8E62774C-1024x1024.jpeg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-04T07:54:13+00:00",
-   "title_ja": "ユニクロとセシリー バンセンの2026年秋冬コラボが11月20日より発売決定",
-   "summary_ja": "ユニクロとセシリー・バンセンによる2026年秋冬コラボレーションコレクションが、日本国内で11月20日から発売されることが決定した。注目の最新アイテムが店頭およびオンラインで展開される。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "682515aaf4eefb96",
-   "url": "https://news.shoninsha.co.jp/catmonthly/323266",
-   "title_original": "ユニクロnews｜10月既存店94.5％も客数10％減/後半の高気温で冬物失速",
-   "source": "流通スーパーニュース",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-04T07:47:25+00:00",
-   "title_ja": "ユニクロの10月既存店売上高は94.5％、客数は10％減",
-   "summary_ja": "ユニクロの10月国内既存店売上高は前年同月比94.5％となりました。客数は10％減少しており、月後半の高気温の影響で冬物衣料の動きが鈍くなりました。",
-   "category": "業績・経営",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "4670d34e9c6b3aed",
-   "url": "https://www.nikkei.com/article/DGXZQOUC0465S0U6A101C2000000",
-   "title_original": "ユニクロ、10月国内売上高5.5%減 冬物衣料が苦戦",
-   "source": "日本経済新聞",
-   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3827155004112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.4&fp-y=0.55&h=630&w=1200&s=7297be08fb12c2a14b42e933e91b1a32",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-04T07:46:46+00:00",
-   "title_ja": "ユニクロの10月国内売上高5.5%減、冬物衣料の販売が苦戦",
-   "summary_ja": "国内のユニクロにおける10月の売上高は、前年同月比で5.5%の減少となりました。月後半に気温が高い日が続いたことが影響し、冬物衣料の販売が苦戦しました。",
-   "category": "業績・経営",
-   "brand": "ユニクロ",
    "importance": 4,
    "detail_tries": 2
   }
