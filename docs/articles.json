@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T23:42:26.558673+09:00",
+ "updated_at": "2026-11-30T08:27:42.693744+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -38,7 +38,6 @@
   "BusinessLine",
   "BusinessMirror",
   "CLASSY.[クラッシィ]",
-  "Cate Blanchett Fan",
   "Chatelaine",
   "Chosunbiz",
   "Comic Book Resources",
@@ -165,8 +164,6 @@
   "madameFIGARO.jp",
   "marketscreener.com",
   "purplerevolver.com",
-  "selecta bisso",
-  "stupidDOPE",
   "vietnamnews.vn",
   "www.bleague.jp",
   "www.marketscreener.com",
@@ -234,47 +231,55 @@
  "count": 400,
  "detail_count": 242,
  "digest": {
-  "headline": "海外展開の動きや新コラボ発表、GUちいかわなど注目ニュース",
+  "headline": "ユニクロの東レ協業20年とヒートテック、国内外の展開まとめ",
   "points": [
    {
-    "text": "インドでの暖冬対応や新店舗開業、フィリピンでの出店など海外展開が進む。",
+    "text": "ユニクロの柳井会長が東レとの20年にわたるパートナーシップや、累計販売18億点を突破したヒートテックについて語りました。",
     "ids": [
-     "ccd82c06968ac8d3",
+     "bf32ab577c4d0ef4"
+    ]
+   },
+   {
+    "text": "グローバルブランドがセシリー・バンセンとパートナーシップを締結し、2026年秋冬コレクションを展開することが発表されました。",
+    "ids": [
+     "f2fc0f421341371f"
+    ]
+   },
+   {
+    "text": "ユニクロはインドのベンガルールにあるRMZエコワールドに新店舗をオープンし、現地における事業拡大を進めています。",
+    "ids": [
      "6801fbc32cf78b7e",
-     "fdb91bc76bd35b58"
+     "9bd37c88691b5103"
     ]
    },
    {
-    "text": "セシリー・バンセンとのコラボ発表や、UTのサンリオキャラクターズ新作キッズシャツが登場。",
-    "ids": [
-     "f2fc0f421341371f",
-     "3ecd4d9ce156e908"
-    ]
-   },
-   {
-    "text": "ジーユーでは「ちいかわ」とのコラボ第2弾が発売され、冬のルームウェアなどを展開。",
-    "ids": [
-     "91ad0e142950154b"
-    ]
-   },
-   {
-    "text": "名張市の高校生が子ども服9003着を回収し、難民支援のリサイクル活動に協力。",
-    "ids": [
-     "7f4e690f978261f6"
-    ]
-   },
-   {
-    "text": "SNSでは「GU ちいかわ GU」がXで3日に136件投稿されるなど話題に。",
+    "text": "SNSでは「GU ちいかわ GU」が継続人気となっており、Xで3日に153件投稿されました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-11-26T23:53:11.844969+09:00",
-  "generated_at": "2026-11-29T23:55:26.132118+09:00",
-  "article_count": 23,
-  "sig": "dc6395b50b4b"
+  "from": "2026-11-27T08:33:59.289142+09:00",
+  "generated_at": "2026-11-30T08:34:00.783055+09:00",
+  "article_count": 22,
+  "sig": "a750fdec8abd"
  },
  "items": [
+  {
+   "id": "bf32ab577c4d0ef4",
+   "url": "https://news.yahoo.co.jp/articles/45bfeeb8c43211cc047b62a444e4dded8095e7d1",
+   "title_original": "「ヒートテック」は累計販売18億点 ユニクロ柳井会長、東レとの協業20年を語る（WWDJAPAN.com）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-02563728-wwdjapan-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-29T22:30:00+00:00",
+   "title_ja": "ユニクロ、東レとの協業20年とヒートテック",
+   "summary_ja": "ユニクロの柳井会長が東レとの20年にわたるパートナーシップや、累計販売18億点を突破したヒートテックについて語りました。",
+   "category": "業績・経営",
+   "brand": "ユニクロ",
+   "importance": 5,
+   "has_detail": true
+  },
   {
    "id": "f2fc0f421341371f",
    "url": "https://www.gmanetwork.com/lifestyle/fashion-beauty/141705/global-retail-brand-partners-with-cecilie-bahnsen-for-2026-fallwinter-collection/story",
@@ -286,6 +291,22 @@
    "published": "2026-11-29T18:15:28+00:00",
    "title_ja": "グローバルブランドがセシリー・バンセンと2026年秋冬でコラボ発表",
    "summary_ja": "グローバルファッションブランドが、デザイナーのセシリー・バンセンとパートナーシップを締結し、2026年秋冬コレクションを展開することが発表されました。新たなコラボレーションとして注目を集めています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 2
+  },
+  {
+   "id": "f5de92be25a2dab8",
+   "url": "https://www.inside-games.jp/article/2026/11/30/191769.html",
+   "title_original": "「サンリオキャラクターズ」新作ユニクロUTコレクション第1弾がいよいよ発売！デコレーションシール風デザインのキッズ向けシャツ全3種",
+   "source": "インサイド",
+   "image": "https://www.inside-games.jp/imgs/ogp_f/1798902.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-29T15:10:03+00:00",
+   "title_ja": "サンリオキャラクターズの新作ユニクロUT第1弾が発売",
+   "summary_ja": "サンリオキャラクターズをデザインしたキッズ向けの新作ユニクロUTコレクション第1弾が発売されました。シール風のデザインが特徴の全3種類です。（119文字）",
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
@@ -305,7 +326,7 @@
    "category": "その他",
    "brand": "ユニクロ",
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "ccd82c06968ac8d3",
@@ -321,7 +342,7 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "d0e696deb76f3297",
@@ -335,6 +356,22 @@
    "title_ja": "ユニクロ日本ジュニアゴルフカップ2026の8地区対抗戦の選手と結果が公開",
    "summary_ja": "「ユニクロ日本ジュニアゴルフカップ2026」の8地区対抗戦に関する情報が公表され、出場選手一覧や大会成績が発表されています。ジュニアゴルファーたちが地区代表として参加した競技の結果などを確認することができます。",
    "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 2
+  },
+  {
+   "id": "d05b99556dd6df95",
+   "url": "http://www.excite.co.jp/news/article/naratv_1499711052287902381",
+   "title_original": "ＪＦＡユニクロサッカーキッズｉｎ奈良",
+   "source": "Excite エキサイト",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-29T09:56:00+00:00",
+   "title_ja": "奈良でJFAユニクロサッカーキッズ開催",
+   "summary_ja": "奈良県にて、日本サッカー協会とユニクロが共催するキッズ向けのサッカーイベントが行われました。",
+   "category": "サステナビリティ",
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 1
@@ -370,6 +407,22 @@
    "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
+  },
+  {
+   "id": "de989fa2fcf3f56d",
+   "url": "https://news.yahoo.co.jp/articles/fe9dd7092dde0467462146eb85f41f844bc6b029/images/000",
+   "title_original": "【ユニクロ】47都道府県ごとデザインに「これは欲しい（ハート）」…の声！ ご当地キティで自分グッズ (LASISA)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26q_GW_5jrDqm_uZ_ApofajxKcFk_XPV1evDDKRe7xzu0fof_c9vMq-MHGqC-PVQFGZYVvj2tMp6hXzatybb2Kb0qejoCHLBeYQXioeucJf9_MajVguw9IzORbum_jcQ6wQ==",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-28T22:15:00+00:00",
+   "title_ja": "ユニクロが47都道府県のご当地キティデザイン商品を展開",
+   "summary_ja": "ユニクロが47都道府県ごとに異なるデザインを施した「ご当地ハローキティ」のコラボ商品を展開し、購入者の間で話題となっている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "7e67b3ac283ade6b",
@@ -6609,70 +6662,6 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "c3c0d4c53bbddf08",
-   "url": "https://newswav.com/article/uniqlo-opens-two-new-kuala-lumpur-stores-at-aeon-mall-kl-midtown-and-118-ma-A2611_877Ffb",
-   "title_original": "UNIQLO Opens Two New Kuala Lumpur Stores at AEON Mall KL Midtown and 118 Mall in 2026",
-   "source": "Newswav",
-   "image": "https://imgproxy.newswav.com/1000x0,q50=/https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4Jbpg3Dm0-s34kL1CJmtUaLeyFpnnuwhbN4T90QYH9fjVPupCSqlM7BT0ioI814OIuLsoJG6pEge-UfUxZ-MYhaFllZNAm0J4i-SAJvwJbWZ9pUD-0hFOjCRsxTGDM6ZuQ961kuUgvfrlDU1BxspH_53z_XqgRBIxPa9kjvf2IoFx3866i__uTW9y21Aq/s16000/UNIQLO%20is%20coming%20to%20AEON%20KL%20Midtown%20this%20November%205!.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T17:18:21+00:00",
-   "title_ja": "ユニクロ、クアラルンプールに2店舗を新規オープンへ",
-   "summary_ja": "ユニクロは2026年に向け、マレーシアのクアラルンプールにあるAEONモールKLミッドタウンと118モールの2箇所に新店舗をオープンする予定です。現地での事業拡大を進めます。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "fb3b0d60e8becf36",
-   "url": "https://selectabisso.com/en/Cecilie-Bahnsen-returns-to-Uniqlo-for-a-new-Autumn-Winter-2026-capsule-collection",
-   "title_original": "Cecilie Bahnsen returns to Uniqlo for a new Autumn-Winter 2026 capsule collection",
-   "source": "selecta bisso",
-   "image": "https://selectabisso.com/wp-content/uploads/2026/11/IMG_9347.jpeg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T16:24:49+00:00",
-   "title_ja": "セシリー・バンセンとユニクロが2026年秋冬カプセルで再タッグ",
-   "summary_ja": "セシリー・バンセンがユニクロと再びタッグを組み、新たな2026年秋冬カプセルコレクションを展開します。両者のコラボレーションによる洗練されたデザインの新作発表が話題となっています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "18e6355ac8de03b8",
-   "url": "https://stupiddope.com/2026/11/uniqlo-x-cecilie-bahnsen-fw26-gives-everyday-fleece-a-floral-identity",
-   "title_original": "Uniqlo x Cecilie Bahnsen FW26 Gives Everyday Fleece a Floral Identity",
-   "source": "stupidDOPE",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T14:37:04+00:00",
-   "title_ja": "ユニクロ×セシリー バンセンの2026秋冬、フリースに花柄を取り入れた新作が登場",
-   "summary_ja": "ユニクロとセシリー バンセンによる2026年秋冬コラボレーションにおいて、定番のフリースアイテムに花柄の要素を取り入れたコレクションが展開されることが分かりました。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "7c6008e08243f672",
-   "url": "https://www.cate-blanchett.com/2026/11/04/cate-blanchett-at-tokyo-international-film-festival-and-uniqlo-stories-she-tells-launch",
-   "title_original": "Cate Blanchett at Tokyo International Film Festival, and Uniqlo ‘Stories She Tells’ Launch",
-   "source": "Cate Blanchett Fan",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T13:35:39+00:00",
-   "title_ja": "ケイト・ブランシェットが東京国際映画祭に登場、ユニクロのプロジェクトも始動",
-   "summary_ja": "ケイト・ブランシェットが東京国際映画祭に出席したことにあわせ、ユニクロの「Stories She Tells」プロジェクトの立ち上げが発表されました。映画祭での登壇とともに注目を集めています。",
-   "category": "広告・タレント",
-   "brand": "ユニクロ",
-   "importance": 3,
    "detail_tries": 2
   }
  ]
