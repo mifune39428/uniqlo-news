@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T13:27:15.256664+09:00",
+ "updated_at": "2026-11-29T23:42:26.558673+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -21,6 +21,7 @@
   "7NEWS",
   "@DIME アットダイム",
   "AFPBB News",
+  "ALBA Net",
   "Academia Mag",
   "Alvinology",
   "Anime News Network",
@@ -75,7 +76,6 @@
   "Her.ie",
   "Howl.Link",
   "Hypebae",
-  "Hypebeast",
   "IFAB MEDIA",
   "India Retailing",
   "Indian Retailer",
@@ -129,7 +129,6 @@
   "Smartkarma",
   "SoraNews24",
   "Speed",
-  "Stylist",
   "Sugar & Cream",
   "THE FIRST TIMES",
   "THE MAGIC RAIN",
@@ -137,17 +136,18 @@
   "TRP | The Rakyat Post",
   "TVer",
   "The Business Journals",
+  "The Economic Times",
   "The Independent",
   "The Journal",
   "The Sole Supplier",
   "Times Now",
   "TipRanks",
+  "Togetter",
   "TradingView",
   "Trend Hunter",
   "UP TO DATE",
   "Unisba Media",
   "Vietnam.vn",
-  "Vogue Japan",
   "WWD",
   "WWDJAPAN",
   "Wazzup.PH",
@@ -182,6 +182,7 @@
   "コラボカフェ",
   "ゴゴ通信",
   "サッカーキング",
+  "スポーツナビ",
   "ダイヤモンド・チェーンストア",
   "テレ朝NEWS",
   "デイリースポーツ",
@@ -231,47 +232,145 @@
   "헤럴드경제"
  ],
  "count": 400,
- "detail_count": 244,
+ "detail_count": 242,
  "digest": {
-  "headline": "ユニクロ新商品や海外展開、GUちいかわコラボの動向まとめ",
+  "headline": "海外展開の動きや新コラボ発表、GUちいかわなど注目ニュース",
   "points": [
    {
-    "text": "ユニクロのUTからサンリオキャラクターズの新作キッズシャツ全3種が登場するほか、アンディ・ウォーホルなどの花柄アートUTも発売されます。",
+    "text": "インドでの暖冬対応や新店舗開業、フィリピンでの出店など海外展開が進む。",
     "ids": [
-     "3ecd4d9ce156e908",
-     "af469e169f2de928"
-    ]
-   },
-   {
-    "text": "インド市場ではベンガルールへの新店舗オープンや現地調達比率の引き上げが進められ、さらなる事業拡大と売上高の成長を目指しています。",
-    "ids": [
+     "ccd82c06968ac8d3",
      "6801fbc32cf78b7e",
-     "39f1469c6ea596ba",
-     "9b861dfb861f4b54"
+     "fdb91bc76bd35b58"
     ]
    },
    {
-    "text": "セシリー・バンセンとの第2弾コラボコレクションが発売され、フェミニンな魅力を持つフリースや防寒アイテムが冬のコーディネートに登場しています。",
+    "text": "セシリー・バンセンとのコラボ発表や、UTのサンリオキャラクターズ新作キッズシャツが登場。",
     "ids": [
-     "14435a632384c1a6",
-     "5301af46350501bb",
-     "dd9a9f4164cc6176"
+     "f2fc0f421341371f",
+     "3ecd4d9ce156e908"
     ]
    },
    {
-    "text": "ジーユーと人気キャラクター「ちいかわ」のコラボレーション第2弾となる温かい冬のルームウェアが発売され、Xでは101件の投稿で話題となっています。",
+    "text": "ジーユーでは「ちいかわ」とのコラボ第2弾が発売され、冬のルームウェアなどを展開。",
     "ids": [
      "91ad0e142950154b"
     ]
+   },
+   {
+    "text": "名張市の高校生が子ども服9003着を回収し、難民支援のリサイクル活動に協力。",
+    "ids": [
+     "7f4e690f978261f6"
+    ]
+   },
+   {
+    "text": "SNSでは「GU ちいかわ GU」がXで3日に136件投稿されるなど話題に。",
+    "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-11-26T13:32:23.481383+09:00",
-  "generated_at": "2026-11-29T13:32:24.950787+09:00",
-  "article_count": 24,
-  "sig": "70daf5b42d89"
+  "from": "2026-11-26T23:53:11.844969+09:00",
+  "generated_at": "2026-11-29T23:55:26.132118+09:00",
+  "article_count": 23,
+  "sig": "dc6395b50b4b"
  },
  "items": [
+  {
+   "id": "f2fc0f421341371f",
+   "url": "https://www.gmanetwork.com/lifestyle/fashion-beauty/141705/global-retail-brand-partners-with-cecilie-bahnsen-for-2026-fallwinter-collection/story",
+   "title_original": "Global retail brand partners with Cecilie Bahnsen for 2026 Fall/Winter Collection",
+   "source": "GMA Network",
+   "image": "https://aphrodite.gmanetwork.com/entertainment/articles/900_675_Main2026-21_1129_29-11-2026-1815_-20261129181525.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-29T18:15:28+00:00",
+   "title_ja": "グローバルブランドがセシリー・バンセンと2026年秋冬でコラボ発表",
+   "summary_ja": "グローバルファッションブランドが、デザイナーのセシリー・バンセンとパートナーシップを締結し、2026年秋冬コレクションを展開することが発表されました。新たなコラボレーションとして注目を集めています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "e3595e7626b89fd1",
+   "url": "https://sports.yahoo.co.jp/official/detail/2026112900074-spnaviow",
+   "title_original": "【第10回ユニクロ日本ジュニアゴルフカップ2026 / 8地区対抗戦】オープニングセレモーを開催",
+   "source": "スポーツナビ",
+   "image": "https://sports-pctr.c.yimg.jp/dk/iwiz-sports/text/images/2026/1129/2026112900074-spnaviow_1795960089_view.jpeg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-29T13:47:00+00:00",
+   "title_ja": "「第10回ユニクロ日本ジュニアゴルフカップ2026」の開会式が開催",
+   "summary_ja": "「第10回ユニクロ日本ジュニアゴルフカップ2026 / 8地区対抗戦」のオープニングセレモニーが行われました。全国8地区の代表選手が集う大会の開幕を祝うイベントが実施されています。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
+   "id": "ccd82c06968ac8d3",
+   "url": "https://m.economictimes.com/industry/services/retail/uniqlo-adjusts-clothing-strategy-as-indias-winters-shorten-expands-summer-wear-sales/articleshow/136266091.cms",
+   "title_original": "Uniqlo tweaks clothing calendar as India’s winters get shorter",
+   "source": "The Economic Times",
+   "image": "https://img.etimg.com/thumb/msid-136266543,width-1200,height-900,imgsize-91374,overlay-economictimes/articleshow.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-29T11:56:08+00:00",
+   "title_ja": "ユニクロがインドでの暖冬化に対応し衣料品の販売時期を調整",
+   "summary_ja": "ユニクロが、インドで冬の期間が短くなっている気候変動に対応するため、商品の展開スケジュールを見直していることがわかりました。現地における気候変化に合わせた柔軟な商品投入が進められています。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "d0e696deb76f3297",
+   "url": "https://www.alba.co.jp/articles/category/tour/others/post/uniqlo_japan2026",
+   "title_original": "ユニクロ日本ジュニアゴルフカップ2026 8地区対抗戦の出場選手・成績",
+   "source": "ALBA Net",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-29T10:11:20+00:00",
+   "title_ja": "ユニクロ日本ジュニアゴルフカップ2026の8地区対抗戦の選手と結果が公開",
+   "summary_ja": "「ユニクロ日本ジュニアゴルフカップ2026」の8地区対抗戦に関する情報が公表され、出場選手一覧や大会成績が発表されています。ジュニアゴルファーたちが地区代表として参加した競技の結果などを確認することができます。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "15b9670c0fb316da",
+   "url": "https://togetter.com/li/2776456",
+   "title_original": "本当の田舎では「ユニクロの出張販売」が一大イベントになるらしい→「もはや社会インフラ」「これができる企業は強い」と企業の姿勢に注目が集まる",
+   "source": "Togetter",
+   "image": "https://s.tgstc.com/ogp3/5ce35fda3476255e53a7b4adb0d78389-1200x630.jpeg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-29T09:29:10+00:00",
+   "title_ja": "地方でのユニクロ出張販売が話題に 地域社会を支える取り組みとして注目",
+   "summary_ja": "地方都市や過疎地域などで実施されているユニクロの出張販売事業について、地域住民の生活を支えるインフラのような役割を果たしていると関心が集まっています。積極的な地域支援を行う企業の取り組みに対し評価の声が上がっています。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "fdc90f9c73f31e22",
+   "url": "https://news.yahoo.co.jp/articles/8f22eda6afca28dea93a1163e53da6819e22fb4f",
+   "title_original": "ユニクロ〈ピーナッツ〉UT2柄とUVカットキャップは各1990円。同じポーズで座るチャーリー・ブラウンとライナスや、雪に恋するウッドストック（LIMO）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-90001797-toushin-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-29T08:35:33+00:00",
+   "title_ja": "ユニクロが「ピーナッツ」コラボのUT2種とUVカットキャップを各1990円で展開",
+   "summary_ja": "ユニクロは「ピーナッツ」とのコラボアイテムとして、チャーリー・ブラウンとライナスが描かれたデザインなどのUT2柄と、ウッドストックが施されたUVカットキャップをそれぞれ1990円で販売しています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "7e67b3ac283ade6b",
    "url": "https://limo.media/articles/-/149050",
@@ -6575,102 +6674,6 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "137229e73c6180c9",
-   "url": "https://prtimes.jp/main/html/rd/p/000000063.000137064.html",
-   "title_original": "【「ユニクロ 京都」×「ヤサカ」初のコラボレーション】UTme！とRE.UNIQLO STUDIOに店舗限定のヤサカデザインが登場します",
-   "source": "PR TIMES",
-   "image": "https://prcdn.freetls.fastly.net/release_image/137064/63/137064-63-e23e674e45928ba0323a30826ced3d2a-2400x1260.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-04T11:10:02+00:00",
-   "title_ja": "ユニクロ京都店とヤサカが初のコラボ展開",
-   "summary_ja": "ユニクロ京都店と「ヤサカ」が初のコラボレーションを実施。「UTme!」や「RE.UNIQLO STUDIO」にて、店舗限定のヤサカデザインが登場します。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "70f70a1947db1281",
-   "url": "https://www.stylist.co.uk/fashion/uniqlo-cecilie-bahnsen-collab/1076930",
-   "title_original": "Uniqlo’s new Cecilie Bahnsen collaboration is giving our winter wardrobes a pretty upgrade",
-   "source": "Stylist",
-   "image": "https://media.stylist.co.uk/app/uploads/2026/04/uniqlo-cbpj_kv04_2098-1920x1080.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T11:00:11+00:00",
-   "title_ja": "ユニクロがセシリー・バンセンとの新作コラボを発表！冬のワードローブを彩る",
-   "summary_ja": "ユニクロがデザイナーのセシリー・バンセンとの新たなコラボレーションコレクションを発表しました。華やかで洗練されたデザインが特徴で、冬のコーディネートを格上げする注目のラインナップとなっています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "34fbf5fb7a6af085",
-   "url": "https://prtimes.jp/main/html/rd/p/000000129.000076227.html",
-   "title_original": "UNIQLO and Cecilie Bahnsen (ユニクロ アンド セシリー バンセン)2026秋冬コレクション 2026年11月20日（金）発売",
-   "source": "PR TIMES",
-   "image": "https://prcdn.freetls.fastly.net/release_image/76227/129/76227-129-7c2e76e0d9959c7042ed32aeb62d1879-1458x1823.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-04T11:00:01+00:00",
-   "title_ja": "「ユニクロ アンド セシリー バンセン」秋冬",
-   "summary_ja": "「UNIQLO and Cecilie Bahnsen」2026年秋冬コレクションの発売が決定しました。2026年11月20日（金）より全国で販売が開始されます。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "dc85d81d4ff0f609",
-   "url": "https://www.tipranks.com/news/company-announcements/fast-retailing-store-network-shrinks-amid-selective-global-expansion",
-   "title_original": "Fast Retailing Store Network Shrinks Amid Selective Global Expansion",
-   "source": "TipRanks",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T09:38:43+00:00",
-   "title_ja": "ファーストリテイリング、厳選した海外拡大の一環で店舗網を縮小",
-   "summary_ja": "ファーストリテイリングが、世界規模での選択的な事業拡大を進める中で、店舗ネットワークの数を減少させていることがわかりました。無駄を省き、厳選した地域や立地への出店に注力する戦略の一環とみられます。",
-   "category": "店舗・出店",
-   "brand": "グループ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "3f1fc4845f109fc8",
-   "url": "https://hypebeast.com/2026/11/cecilie-bahnsen-uniqlo-fall-winter-2026-collaboration-capsule-collection-lookbook-release-info-dvxx",
-   "title_original": "Cecilie Bahnsen Reconnects With Uniqlo for a FW26 Capsule Collection",
-   "source": "Hypebeast",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F04%2Ftwcecilie-bahnsen-uniqlo-fall-winter-2026-collaboration-capsule-collection-lookbook-release-info-dvxx.jpg?w=1080&cbr=1&q=90&fit=max",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T09:32:15+00:00",
-   "title_ja": "ユニクロとセシリー バンセンがFW26カプセルコレクションを発表",
-   "summary_ja": "ユニクロは、「セシリー バンセン」とのパートナーシップによるFW26カプセルコレクションを発表しました。両ブランドの魅力が融合したアイテムが登場します。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "f268bc4a136d9d3d",
-   "url": "https://www.vogue.co.jp/article/2026-11-04-uniqlo-cecilie-bahnsen",
-   "title_original": "【全アイテム公開】ユニクロ×セシリーバンセンのコラボコレクションが11月20日（金）発売！",
-   "source": "Vogue Japan",
-   "image": "https://media.vogue.co.jp/photos/6aead1d384131195aba43d28/16:9/w_1280,c_limit/KV01_2.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-04T09:30:00+00:00",
-   "title_ja": "ユニクロとセシリー・バンセンのコラボコレクションが11月20日に発売",
-   "summary_ja": "ユニクロとセシリー・バンセンのコラボレーションコレクションが、11月20日（金）に発売されます。全ラインナップが公開されており、注目のコラボアイテムの全容が明らかになっています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
   }
  ]
 }
