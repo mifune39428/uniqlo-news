@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T08:04:27.742737+09:00",
+ "updated_at": "2026-11-29T13:27:15.256664+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -192,6 +192,7 @@
   "マグミクス",
   "モデルプレス",
   "中国新聞デジタル",
+  "中日新聞Web",
   "亜州日報",
   "京都新聞デジタル",
   "企業家倶楽部",
@@ -199,7 +200,6 @@
   "共同通信PRワイヤー",
   "千葉テレビ放送",
   "号外NET 世田谷区",
-  "四季報オンライン",
   "埼玉栄中学・高等学校",
   "宮田理江",
   "山陽新聞",
@@ -231,45 +231,45 @@
   "헤럴드경제"
  ],
  "count": 400,
- "detail_count": 242,
+ "detail_count": 244,
  "digest": {
-  "headline": "ユニクロとセシリー・バンセンのコラボや海外出店、フリース再販が話題",
+  "headline": "ユニクロ新商品や海外展開、GUちいかわコラボの動向まとめ",
   "points": [
    {
-    "text": "ユニクロとセシリー・バンセンによる第2弾コレクションが発売され、冬に向けた温かみのある9アイテムが展開されています。",
+    "text": "ユニクロのUTからサンリオキャラクターズの新作キッズシャツ全3種が登場するほか、アンディ・ウォーホルなどの花柄アートUTも発売されます。",
     "ids": [
+     "3ecd4d9ce156e908",
+     "af469e169f2de928"
+    ]
+   },
+   {
+    "text": "インド市場ではベンガルールへの新店舗オープンや現地調達比率の引き上げが進められ、さらなる事業拡大と売上高の成長を目指しています。",
+    "ids": [
+     "6801fbc32cf78b7e",
+     "39f1469c6ea596ba",
+     "9b861dfb861f4b54"
+    ]
+   },
+   {
+    "text": "セシリー・バンセンとの第2弾コラボコレクションが発売され、フェミニンな魅力を持つフリースや防寒アイテムが冬のコーディネートに登場しています。",
+    "ids": [
+     "14435a632384c1a6",
      "5301af46350501bb",
      "dd9a9f4164cc6176"
     ]
    },
    {
-    "text": "インドのベンガルールに新店舗が開業するなど、現地での事業拡大や調達基盤の強化が進められています。",
-    "ids": [
-     "6801fbc32cf78b7e",
-     "39f1469c6ea596ba",
-     "9bd37c88691b5103"
-    ]
-   },
-   {
-    "text": "再販要望が多数寄せられていた人気のフリースアイテムが11月30日に再登場するほか、サンリオのキッズシャツも発売されます。",
-    "ids": [
-     "3ecd4d9ce156e908",
-     "b6aebf0b8b7cedd6",
-     "7e67b3ac283ade6b"
-    ]
-   },
-   {
-    "text": "GUと「ちいかわ」のコラボ第2弾となる冬のルームウェアなどが発売され、Xで94件投稿されるなど話題を集めています。",
+    "text": "ジーユーと人気キャラクター「ちいかわ」のコラボレーション第2弾となる温かい冬のルームウェアが発売され、Xでは101件の投稿で話題となっています。",
     "ids": [
      "91ad0e142950154b"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-11-26T08:10:50.784034+09:00",
-  "generated_at": "2026-11-29T08:10:52.481933+09:00",
+  "from": "2026-11-26T13:32:23.481383+09:00",
+  "generated_at": "2026-11-29T13:32:24.950787+09:00",
   "article_count": 24,
-  "sig": "7d173b1bae66"
+  "sig": "70daf5b42d89"
  },
  "items": [
   {
@@ -417,6 +417,22 @@
    "has_detail": true
   },
   {
+   "id": "d620ac569561311d",
+   "url": "https://www.vietnam.vn/ja/thi-truong-viet-nam-trong-buc-tranh-tang-truong-toan-cau-cua-uniqlo",
+   "title_original": "ユニクロのグローバル成長戦略におけるベトナム市場の位置づけ。",
+   "source": "Vietnam.vn",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/27/1795741719256_quag4850-17957107984351999953990-207-0-1547-2560-crop-17957112589871918815594.jpeg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-27T01:00:00+00:00",
+   "title_ja": "ユニクロのグローバル成長におけるベトナム市場の重要性",
+   "summary_ja": "ファーストリテイリングが推進するグローバル展開の中で、ベトナム市場がどのような位置づけを持ち、今後の成長戦略にどう関わっているのかを解説しています。",
+   "category": "海外展開",
+   "brand": "グループ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
    "id": "b5694aaa20ed0d42",
    "url": "https://www.vietnam.vn/en/thi-truong-viet-nam-trong-buc-tranh-tang-truong-toan-cau-cua-uniqlo",
    "title_original": "The Vietnamese market in UNIQLO's global growth picture.",
@@ -447,6 +463,22 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
+  },
+  {
+   "id": "7f4e690f978261f6",
+   "url": "https://www.chunichi.co.jp/article/1345509",
+   "title_original": "難民支援に子ども服9003着 名張市の英心高桔梗が丘校生、1カ月で集める",
+   "source": "中日新聞Web",
+   "image": "https://static.chunichi.co.jp/image/article/size1/0/b/2/2/0b22d3d0642e74a4ff0a4d52d99461f2_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-26T20:05:00+00:00",
+   "title_ja": "名張市の高校生が難民支援へ子ども服9003着を集める",
+   "summary_ja": "名張市の英心高校桔梗が丘校の生徒たちが、1カ月間で子ども服9003着を回収。ファーストリテイリングが実施する難民支援のリサイクル活動に協力しました。",
+   "category": "サステナビリティ",
+   "brand": "グループ",
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "91ad0e142950154b",
@@ -6639,38 +6671,6 @@
    "brand": "ユニクロ",
    "importance": 4,
    "has_detail": true
-  },
-  {
-   "id": "4d1284991a8dc199",
-   "url": "https://www.tipranks.com/news/company-announcements/fast-retailing-schedules-2026-shareholder-meeting-for-november",
-   "title_original": "Fast Retailing Schedules 2026 Shareholder Meeting for November",
-   "source": "TipRanks",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T09:07:22+00:00",
-   "title_ja": "ファーストリテイリング、11月に株主総会を開催予定",
-   "summary_ja": "ファーストリテイリングは、2026年11月に株主総会を開催することを発表しました。今後の経営方針や事業戦略について議論される重要な場となります。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 5,
-   "detail_tries": 2
-  },
-  {
-   "id": "40a176a928c9de9a",
-   "url": "https://shikiho.toyokeizai.net/news/0/963544",
-   "title_original": "ファーストリテイリ（9983）10月度 国内ユニクロ売上推移速報を発表いたしました",
-   "source": "四季報オンライン",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-04T08:40:00+00:00",
-   "title_ja": "ファーストリテイリングが10月度の国内ユニクロ売上推移速報を発表",
-   "summary_ja": "ファーストリテイリングは、10月度における国内ユニクロの売上推移速報を公表した。月次の売上動向を示すデータとして、前年同月と比較した売上推移などの実績が提示されている。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 4,
-   "detail_tries": 2
   }
  ]
 }
