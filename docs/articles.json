@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T08:27:42.693744+09:00",
+ "updated_at": "2026-11-30T13:57:50.172323+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -21,6 +21,7 @@
   "7NEWS",
   "@DIME アットダイム",
   "AFPBB News",
+  "AFR",
   "ALBA Net",
   "Academia Mag",
   "Alvinology",
@@ -97,7 +98,6 @@
   "Malay Mail",
   "Manila Bulletin",
   "Mantan Web",
-  "Marie Claire",
   "MarkHub24",
   "Marketing-Interactive",
   "Metro Mode",
@@ -129,6 +129,7 @@
   "SoraNews24",
   "Speed",
   "Sugar & Cream",
+  "Sustainable Japan",
   "THE FIRST TIMES",
   "THE MAGIC RAIN",
   "TRILL",
@@ -174,7 +175,6 @@
   "アニメ！アニメ！",
   "インサイド",
   "ウォーカープラス",
-  "オトナンサー",
   "オリコンニュース",
   "コラボカフェ",
   "ゴゴ通信",
@@ -229,41 +229,113 @@
   "헤럴드경제"
  ],
  "count": 400,
- "detail_count": 242,
+ "detail_count": 241,
  "digest": {
-  "headline": "ユニクロの東レ協業20年とヒートテック、国内外の展開まとめ",
+  "headline": "ユニクロと東レの20年やヒートテックの成果、インド事業や新商品情報",
   "points": [
    {
-    "text": "ユニクロの柳井会長が東レとの20年にわたるパートナーシップや、累計販売18億点を突破したヒートテックについて語りました。",
+    "text": "ユニクロの柳井会長が東レとの協業20年を振り返り、ヒートテックの累計販売数が18億点を突破したことを明かしました。",
     "ids": [
+     "066978df44f6c83e",
      "bf32ab577c4d0ef4"
     ]
    },
    {
-    "text": "グローバルブランドがセシリー・バンセンとパートナーシップを締結し、2026年秋冬コレクションを展開することが発表されました。",
+    "text": "ファーストリテイリングは新規の生地・紡績工場へ環境・人権監査の導入を明らかにしました。",
     "ids": [
-     "f2fc0f421341371f"
+     "8387045a5d61c6bd"
     ]
    },
    {
-    "text": "ユニクロはインドのベンガルールにあるRMZエコワールドに新店舗をオープンし、現地における事業拡大を進めています。",
+    "text": "ユニクロはインドのベンガルールにRMZエコワールド店を開業し、同国の暖冬化に伴う販売時期の調整も行っています。",
     "ids": [
-     "6801fbc32cf78b7e",
-     "9bd37c88691b5103"
+     "ccd82c06968ac8d3",
+     "6801fbc32cf78b7e"
     ]
    },
    {
-    "text": "SNSでは「GU ちいかわ GU」が継続人気となっており、Xで3日に153件投稿されました。",
+    "text": "ブルーナ生誕100周年を記念した新作ミッフィーUTの発売や、サンリオキャラクターズの新作キッズシャツなどが発表されています。",
+    "ids": [
+     "723b8a403b0957f6",
+     "3ecd4d9ce156e908"
+    ]
+   },
+   {
+    "text": "SNSでは「GU ちいかわ GU」がXで183件投稿され話題となっています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-11-27T08:33:59.289142+09:00",
-  "generated_at": "2026-11-30T08:34:00.783055+09:00",
-  "article_count": 22,
-  "sig": "a750fdec8abd"
+  "from": "2026-11-27T14:02:58.342951+09:00",
+  "generated_at": "2026-11-30T14:02:59.796856+09:00",
+  "article_count": 23,
+  "sig": "f0828beaff00"
  },
  "items": [
+  {
+   "id": "723b8a403b0957f6",
+   "url": "https://www.chiba-tv.com/plus/detail/2026112272557",
+   "title_original": "ユニクロ、新作「ミッフィー」UTは12月14日発売。モノトーン×モダンな全4種、2027年にブルーナ生誕100周年",
+   "source": "千葉テレビ放送",
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1499979078686967233/origin_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-30T03:41:32+00:00",
+   "title_ja": "ユニクロ、新作「ミッフィー」UTを12月14日に発売",
+   "summary_ja": "ユニクロは、ブルーナ生誕100周年を記念した新作「ミッフィー」UTを12月14日に発売します。モノトーンを基調としたモダンなデザイン全4種類を展開予定です。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "857bf5a942463b58",
+   "url": "https://www.afr.com/companies/retail/crisis-in-fashion-retail-what-crisis-says-japanese-giant-uniqlo-20261130-p6149s",
+   "title_original": "Crisis in fashion retail? What crisis, says Japanese giant Uniqlo",
+   "source": "AFR",
+   "image": "https://static.ffx.io/images/$zoom_0.1597%2C$multiply_4%2C$ratio_1.777778%2C$width_1059%2C$x_73%2C$y_58/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/60c897a5f0056cdf1b83596659293dbae3616b02",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-29T23:28:58+00:00",
+   "title_ja": "好調を維持するユニクロのファッション小売戦略",
+   "summary_ja": "ファッション小売業界に危機感が囁かれる中、日本の巨大アパレルブランドであるユニクロの好調な動向が注目を集めています。",
+   "category": "業績・経営",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "8387045a5d61c6bd",
+   "url": "https://sustainablejapan.jp/2026/11/30/fast-retailing-supply-chain-audit/132895",
+   "title_original": "【日本】ファーストリテイリング、新規生地・紡績工場に取引前の環境・人権監査導入 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
+   "source": "Sustainable Japan",
+   "image": "https://sustainablejapan.jp/wp-content/uploads/2026/11/uniqlo.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-29T23:05:44+00:00",
+   "title_ja": "ファーストリテイリング、新規の生地・紡績工場へ環境・人権監査を導入",
+   "summary_ja": "ファーストリテイリングは、新規の生地・紡績工場を対象に、取引開始前に環境および人権に関する監査を導入することを明らかにしました。",
+   "category": "サステナビリティ",
+   "brand": "グループ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "066978df44f6c83e",
+   "url": "https://www.wwdjapan.com/articles/2563728",
+   "title_original": "「ヒートテック」は累計販売18億点 ユニクロ柳井会長、東レとの協業20年を語る",
+   "source": "WWDJAPAN",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-29T22:33:57+00:00",
+   "title_ja": "ヒートテック累計18億点突破、柳井会長が東レとの20年を振り返る",
+   "summary_ja": "ファーストリテイリングの柳井会長が東レとの協業20年について語りました。ヒートテックの累計販売数が18億点を突破したことも明かされています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 5,
+   "detail_tries": 1
+  },
   {
    "id": "bf32ab577c4d0ef4",
    "url": "https://news.yahoo.co.jp/articles/45bfeeb8c43211cc047b62a444e4dded8095e7d1",
@@ -279,6 +351,22 @@
    "brand": "ユニクロ",
    "importance": 5,
    "has_detail": true
+  },
+  {
+   "id": "b6a6d3ad48b5ef33",
+   "url": "https://news.yahoo.co.jp/articles/9076ab81ba41aa3e21e741f369a6b78c7e4246c8/images/000",
+   "title_original": "パリでユニクロ追う無印良品 米国の民事再生から大型旗艦店戦略へ (日経ビジネス)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26iZ6fTkX6FP4tNky32BXlSCe0oQ4Sl0XHvfs0KD26ZJJz53hnTVJ4N7dqySh3DKDJlq_RUDdgxxF5NmrijZzYMHoJTHit4R3HOiepRXThgC0_xeOATtI2PHlIucVezBIhw==",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-29T22:00:00+00:00",
+   "title_ja": "パリでユニクロを追う無印良品、米国での民事再生から大型旗艦店戦略へ",
+   "summary_ja": "無印良品の海外展開に関する動きを報じる記事です。パリにおけるユニクロの動向や、無印良品の米国における大型旗艦店戦略について伝えています。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "f2fc0f421341371f",
@@ -310,7 +398,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "e3595e7626b89fd1",
@@ -374,7 +462,7 @@
    "category": "サステナビリティ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "15b9670c0fb316da",
@@ -422,7 +510,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "7e67b3ac283ade6b",
@@ -6582,86 +6670,6 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "d73e663dde42fc1e",
-   "url": "https://otonanswer.jp/post/406691",
-   "title_original": "【ユニクロ】セットアップできる“フリース”アイテム発売 ブラック、ネイビー地にフラワー刺しゅう 「セシリー バンセン」最新コラボ",
-   "source": "オトナンサー",
-   "image": "https://otonanswer.jp/wp-content/uploads/2027/11/20261104uniqlo01.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-04T22:30:00+00:00",
-   "title_ja": "ユニクロが「セシリー バンセン」最新コラボを発表。フラワー刺繍のフリースなどを発売",
-   "summary_ja": "ユニクロはブランド「セシリー バンセン」との最新コラボレーション商品を発売する。ブラックやネイビーの生地にフラワー刺しゅうが施されたフリースアイテムを展開し、セットアップで着用できる仕様となっている。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "a0e764c7e05c3f92",
-   "url": "https://business.nikkei.com/atcl/gen/19/00087/110200572",
-   "title_original": "無印良品の「タイムマシン経営」 ファストリ出身役員が増える理由",
-   "source": "日経ビジネス電子版",
-   "image": "https://business.nikkei.com/atcl/gen/19/00087/110200572/fb.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-04T20:00:00+00:00",
-   "title_ja": "無印良品でファーストリテイリング出身役員が増加　「タイムマシン経営」の背景",
-   "summary_ja": "日経ビジネスが、良品計画（無印良品）においてファーストリテイリング出身の役員が増加している背景を分析しています。ファストリで培われた経営手法や店舗運営ノウハウが、無印良品の事業展開にどのような影響を与えているかを考察しています。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "f44f3fb0d2b77171",
-   "url": "https://www.marieclaire.com/fashion/winter-fashion/uniqlo-cecilie-bahnsen-winter-2026-collaboration",
-   "title_original": "Uniqlo x Cecilie Bahnsen Is Back With a \"Nordic Winter\" Take on Scandi Girl Style",
-   "source": "Marie Claire",
-   "image": "https://cdn.mos.cms.futurecdn.net/PtPSeKtcP3BWcb7uCJmtDn-1920-80.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T18:23:01+00:00",
-   "title_ja": "ユニクロとセシリー・バンセンが再びコラボ、秋冬新作",
-   "summary_ja": "ユニクロとセシリー・バンセンが再びタッグを組み、北欧の冬を意識した秋冬シーズンのカプセルコレクションを発表しました。スカンジナビアン・スタイルを取り入れたデザインが展開されます。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "c2f84f168ccc7241",
-   "url": "https://hypebae.com/2026/11/cecilie-bahnsen-uniqlo-fw26-fleece-kids-collection-lifewear-release-date-where-to-buy",
-   "title_original": "Cecilie Bahnsen and UNIQLO Reunite for Fall/Winter 2026",
-   "source": "Hypebae",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fbae.hypebeast.com%2Ffiles%2F2026%2F11%2F04%2Fcecilie-bahnsen-uniqlo-fw26-fleece-kids-collection-lifewear-release-date-where-to-buy-tw.jpg?w=1080&cbr=1&q=90&fit=max",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T18:00:34+00:00",
-   "title_ja": "ユニクロとセシリー・バンセンが秋冬コレクションで再タッグ",
-   "summary_ja": "ユニクロとセシリー・バンセンが再びタッグを組み、2026年秋冬コレクションを展開することを発表しました。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "cd7045e8cced1aaa",
-   "url": "https://thesolesupplier.co.uk/news/Uniqlo-cecilie-bahnsen-collaboration-winter-collection-2026",
-   "title_original": "Uniqlo and Cecilie Bahnsen Are Back for Round Two",
-   "source": "The Sole Supplier",
-   "image": "https://cms-cdn.thesolesupplier.co.uk/quad/images/33267073-49f3-4da6-a9d1-d55f630d4dac_w1200_h630_q80_.jpeg.jpeg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T17:43:00+00:00",
-   "title_ja": "ユニクロとセシリー バンセンが再びコラボコレクションを展開",
-   "summary_ja": "ユニクロと「セシリー バンセン」がタッグを組み、新たなコラボレーションコレクションを展開します。両ブランドによる2度目のカプセルコレクションとなります。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
    "detail_tries": 2
   }
  ]
