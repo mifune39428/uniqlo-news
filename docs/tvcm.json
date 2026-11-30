@@ -1,28 +1,11 @@
 {
- "updated_at": "2026-11-30T14:02:58.341737+09:00",
+ "updated_at": "2026-12-01T02:57:30.545465+09:00",
  "criteria": [
   "ユニクロ公式YouTubeのCM動画と、公式のプレスリリース・ニュースの「新CM放映」の発表から集めています。",
   "公式発表やニュースでテレビCMと確かめられたもの、または公式のCM動画が10万回以上再生されているものを載せています。",
   "放送の終了日は、発表されていればその日まで。ふつうは発表されないので、CM動画の再生回数の伸びが1週間止まったら放送が終わったとみなして外します。伸びの記録が足りないうちは開始から8週間、伸び続けていても最長16週間で外します。"
  ],
  "items": [
-  {
-   "key": "ユニクロ:感謝祭:15秒会期中ad",
-   "brand": "ユニクロ",
-   "product": "感謝祭",
-   "name": "15秒（会期中）AD",
-   "talents": [],
-   "song": "",
-   "start": "2026-11-19",
-   "until": "2027-01-14",
-   "until_reason": "推定",
-   "tv_confirmed": false,
-   "video_id": "72SWbgG91Xc",
-   "views": 12358825,
-   "url": "https://www.youtube.com/watch?v=72SWbgG91Xc",
-   "image": "https://i.ytimg.com/vi/72SWbgG91Xc/hqdefault.jpg",
-   "sources": []
-  },
   {
    "key": "ユニクロ:第3回:ユニクロイチローdreamfielddayinusa告知篇30秒ver.",
    "brand": "ユニクロ",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T13:57:50.172323+09:00",
+ "updated_at": "2026-12-01T02:42:09.103178+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -104,7 +104,6 @@
   "Modaes",
   "MoneyDigest",
   "Moneycontrol.com",
-  "MorungExpress",
   "NewsBytes",
   "Newswav",
   "Nikkei Asia",
@@ -119,6 +118,7 @@
   "Pirates and Princesses",
   "Pokde.Net",
   "Popbee",
+  "PropNewsTime",
   "RBB TODAY",
   "Retail & Leisure International",
   "Retail Insider",
@@ -169,6 +169,7 @@
   "www.bleague.jp",
   "www.marketscreener.com",
   "│BABYDOT（ベイビードット）",
+  "いわき民報社",
   "にじめん",
   "ねとらぼ",
   "ぴあエンタメ情報",
@@ -229,49 +230,129 @@
   "헤럴드경제"
  ],
  "count": 400,
- "detail_count": 241,
+ "detail_count": 243,
  "digest": {
-  "headline": "ユニクロと東レの20年やヒートテックの成果、インド事業や新商品情報",
+  "headline": "ユニクロと東レの協業20年やインドでの事業展開、新商品情報を振り返る",
   "points": [
    {
-    "text": "ユニクロの柳井会長が東レとの協業20年を振り返り、ヒートテックの累計販売数が18億点を突破したことを明かしました。",
+    "text": "ユニクロの柳井会長が東レとの協業20年を振り返り、ヒートテックの累計販売数が18億点を突破したことを明らかにしました。",
     "ids": [
      "066978df44f6c83e",
      "bf32ab577c4d0ef4"
     ]
    },
    {
-    "text": "ファーストリテイリングは新規の生地・紡績工場へ環境・人権監査の導入を明らかにしました。",
+    "text": "インド市場のユニクロは、店舗網の拡大により年間30〜40%の売上高成長を目標に掲げ、暖冬化に対応した商品展開を進めています。",
+    "ids": [
+     "fe5847bcaeae614c",
+     "ccd82c06968ac8d3"
+    ]
+   },
+   {
+    "text": "ユニクロはブルーナ生誕100周年記念の新作「ミッフィー」UTの発売を発表し、サンリオキャラクターズのキッズ向けUT第1弾を発売しました。",
+    "ids": [
+     "723b8a403b0957f6",
+     "f5de92be25a2dab8"
+    ]
+   },
+   {
+    "text": "ファーストリテイリングは新規の生地や紡績工場を対象に、取引開始前の環境および人権に関する監査の導入を明らかにしました。",
     "ids": [
      "8387045a5d61c6bd"
     ]
    },
    {
-    "text": "ユニクロはインドのベンガルールにRMZエコワールド店を開業し、同国の暖冬化に伴う販売時期の調整も行っています。",
-    "ids": [
-     "ccd82c06968ac8d3",
-     "6801fbc32cf78b7e"
-    ]
-   },
-   {
-    "text": "ブルーナ生誕100周年を記念した新作ミッフィーUTの発売や、サンリオキャラクターズの新作キッズシャツなどが発表されています。",
-    "ids": [
-     "723b8a403b0957f6",
-     "3ecd4d9ce156e908"
-    ]
-   },
-   {
-    "text": "SNSでは「GU ちいかわ GU」がXで183件投稿され話題となっています。",
+    "text": "GU ちいかわ GUはXで140件投稿されました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-11-27T14:02:58.342951+09:00",
-  "generated_at": "2026-11-30T14:02:59.796856+09:00",
+  "from": "2026-11-28T02:57:30.546695+09:00",
+  "generated_at": "2026-12-01T02:57:31.949669+09:00",
   "article_count": 23,
-  "sig": "f0828beaff00"
+  "sig": "d453953bad83"
  },
  "items": [
+  {
+   "id": "de15769dbb6bcea9",
+   "url": "https://www.thehindubusinessline.com/news/uniqlo-expands-bengaluru-presence-with-new-rmz-ecoworld-store/article71761239.ece",
+   "title_original": "Uniqlo expands Bengaluru presence with new RMZ Ecoworld store",
+   "source": "BusinessLine",
+   "image": "https://bl-i.thgim.com/public/incoming/c8evzl/article71761980.ece/alternates/LANDSCAPE_1200/2026-11-05T105242Z_1221401733_RC2LHOAU84QE_RTRMADP_3_CHINA-TRADE-EXPO.JPG",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-30T14:53:10+00:00",
+   "title_ja": "ユニクロがインド・ベンガルールに新規店舗を出店",
+   "summary_ja": "ユニクロがインドのベンガルールにあるRMZエコワールドに新しい店舗をオープンし、同地域での出店をさらに拡大させました。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "0cb9d388ddbc9a8e",
+   "url": "https://batterseapowerstation.co.uk/events/arigato-festival-at-uniqlo",
+   "title_original": "Arigato Festival at UNIQLO",
+   "source": "Battersea Power Station",
+   "image": "https://batterseapowerstation.co.uk/content/uploads/2026/11/600x600-kv-livestation.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-30T14:35:37+00:00",
+   "title_ja": "バッターシー発電所でユニクロの「アリガトフェスティバル」開催",
+   "summary_ja": "バッターシー・パワー・ステーションにて、ユニクロによるお客様への感謝を伝えるイベント「アリガトフェスティバル」が実施されます。",
+   "category": "キャンペーン・セール",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "f84cc5309da06228",
+   "url": "https://iwaki-minpo.co.jp/news/2026/11/315788",
+   "title_original": "難民に服届ける活動に協力 いわき商業情報高四倉校舎 地域に呼びかけ２１００着集める",
+   "source": "いわき民報社",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-30T14:10:23+00:00",
+   "title_ja": "いわき商業情報高四倉校舎が難民支援の古着回収を実施",
+   "summary_ja": "いわき商業情報高四倉校舎が地域に協力を呼びかけ、ユニクロなどが取り組む難民への服を届ける活動に向けて2100着を集めました。",
+   "category": "サステナビリティ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "ba73c07abc61270b",
+   "url": "https://www.jga.or.jp/international/2026_1130_1840",
+   "title_original": "「第10回ユニクロ日本ジュニアゴルフカップ / 8地区対抗戦」が12月1日開幕。初出場のチャイニーズタイペイを含む10チームが戴冠を目指す",
+   "source": "JGA 日本ゴルフ協会",
+   "image": "https://www.jga.or.jp/image/common/ogp.png",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-30T10:09:56+00:00",
+   "title_ja": "「第10回ユニクロ日本ジュニアゴルフカップ」が12月1日開幕",
+   "summary_ja": "第10回を迎えたジュニアゴルフトップの大会が12月1日に開幕した。初出場のチャイニーズタイペイを含む10チームが優勝を目指して競い合う。",
+   "category": "サステナビリティ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "fe5847bcaeae614c",
+   "url": "https://propnewstime.com/latestnewsstories/NDExODE=/uniqlo-targets-30-40--annual-revenue-growth-in-india-amid-store-expansion",
+   "title_original": "UNIQLO targets 30–40% annual revenue growth in India amid store expansion",
+   "source": "PropNewsTime",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-30T05:16:00+00:00",
+   "title_ja": "インドのユニクロ、店舗拡大で30〜40%の売上増へ",
+   "summary_ja": "インド市場におけるユニクロは、積極的な店舗網の拡大に伴い、年間30〜40%の売上高成長を目標に掲げて事業を展開しています。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "723b8a403b0957f6",
    "url": "https://www.chiba-tv.com/plus/detail/2026112272557",
@@ -286,7 +367,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "857bf5a942463b58",
@@ -334,7 +415,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 5,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "bf32ab577c4d0ef4",
@@ -366,7 +447,7 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "f2fc0f421341371f",
@@ -6591,86 +6672,6 @@
    "brand": "グループ",
    "importance": 4,
    "has_detail": true
-  },
-  {
-   "id": "8712ebacddd5c0fe",
-   "url": "https://www.mk.co.kr/en/business/12198064",
-   "title_original": "Uniqlo is re-establishing its position in the domestic SPA market by rebounding from the Korean mark..",
-   "source": "매일경제",
-   "image": "https://pimg.mk.co.kr/news/cms/202611/05/rcv.NEWSIS.NEWSIS.20260522.NISI20260522_0021293382_R.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T00:58:55+00:00",
-   "title_ja": "ユニクロが韓国SPA市場で反発し地位を再確立",
-   "summary_ja": "韓国のSPA市場においてユニクロが業績を回復させ、市場での地位を再び確固たるものにしている。（2026年11月5日）",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "9bf5f2e399e0ece3",
-   "url": "https://biz.chosun.com/en/en-retail/2026/11/05/JLB4YZWE5JEETGPRL2Z7SHW4HU",
-   "title_original": "Uniqlo launches 26FW Cecilie Bahnsen collection blending function and femininity",
-   "source": "Chosunbiz",
-   "image": "https://biz.chosun.com/resizer/v2/GQ2TAMLFGVSTKYRZGE4TKZRRMY.jpg?auth=a3307b96fff343b147f6cfc8a79518f6eb0736b8885bf1d4b18b37a0d29b6a39&width=1024&height=537&smart=true",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T00:48:06.105000+00:00",
-   "title_ja": "ユニクロ、機能性と女性らしさを融合したセシリー・バンセンとの26FWコレクションを発表",
-   "summary_ja": "ユニクロは、セシリー・バンセンとのコラボレーションによる26FWコレクションの展開を開始する。機能性とフェミニンなデザインを融合させたアイテムが揃う。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "fc4bfaf2e7fee235",
-   "url": "https://www.morungexpress.com/38-youths-from-nagaland-to-join-uniqlo-in-delhi",
-   "title_original": "38 youths from Nagaland to join UNIQLO in Delhi",
-   "source": "MorungExpress",
-   "image": "https://morungexpress.com/uploads/2026/10/53981110_1792072830_UNIQLO.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T23:26:04+00:00",
-   "title_ja": "ナガランド州の若者38人がデリーのユニクロへ入社予定",
-   "summary_ja": "インド・ナガランド州の若者38人が、デリーにあるユニクロの店舗等に就業するため参加することが報じられている。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "bf4bec48d28773ff",
-   "url": "https://www.nikkei.com/markets/company/sys/redirect_dis.aspr?ano=g7qrf4&t=https%3A%2F%2Fwww.nikkei.com%2Fnkd%2Fdisclosure%2Ftdnr%2F20261104564720%2F",
-   "title_original": "ファーストリテイリング[9983]：Notice of 2026 General Meeting of Shareholders 2026年11月5日(適時開示) ：日経会社情報DIGITAL",
-   "source": "日本経済新聞",
-   "image": "https://www.nikkei.com/nkd/disclosure/tdnr/20261104564720/thumbnail/?ttype=ogp",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-04T23:00:00+00:00",
-   "title_ja": "ファーストリテイリングが2026年定時株主総会の招集通知を開示",
-   "summary_ja": "ファーストリテイリングは2026年11月5日付で、2026年定時株主総会の招集通知に関する適時開示を行いました。株主に対して総会の開催概要や議案内容をお知らせしています。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "456efff8db49c171",
-   "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261104564742",
-   "title_original": "ファーストリテイリング[9983]：Other items provided electronically for the 2026 General Meeting of Shareholders (Items Omitted from the hard copy submission) 2026年11月5日(適時開示) ：日経会社情報DIGITAL",
-   "source": "日本経済新聞",
-   "image": "https://www.nikkei.com/nkd/disclosure/tdnr/20261104564742/thumbnail/?ttype=ogp",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-04T23:00:00+00:00",
-   "title_ja": "ファーストリテイリング、株主総会関連資料を電子提供",
-   "summary_ja": "ファーストリテイリングは2026年株主総会に向け、電子提供制度に基づく関連資料を開示した。書面交付省略事項を含む詳細情報を株主に提供する。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 3,
-   "detail_tries": 2
   }
  ]
 }
