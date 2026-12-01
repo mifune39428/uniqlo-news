@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T02:42:09.103178+09:00",
+ "updated_at": "2026-12-01T17:02:27.525302+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -120,6 +120,7 @@
   "Popbee",
   "PropNewsTime",
   "RBB TODAY",
+  "Rafu Shimpo",
   "Retail & Leisure International",
   "Retail Insider",
   "SAYS",
@@ -157,7 +158,6 @@
   "fashion tech news",
   "hicbc.com",
   "https://connec2.jp/",
-  "https://miyoca.jp/",
   "https://thainow.jp/",
   "https://www.misslobang.com/",
   "khorasantimes.com",
@@ -189,6 +189,7 @@
   "バスケットボールキング",
   "ファッションプレス",
   "マグミクス",
+  "ムーミン公式サイト | Moomin Official Website",
   "モデルプレス",
   "中国新聞デジタル",
   "中日新聞Web",
@@ -224,7 +225,6 @@
   "西日本新聞me",
   "観光経済新聞",
   "読売新聞",
-  "매일경제",
   "아시아경제",
   "파이낸셜뉴스",
   "헤럴드경제"
@@ -232,47 +232,112 @@
  "count": 400,
  "detail_count": 243,
  "digest": {
-  "headline": "ユニクロと東レの協業20年やインドでの事業展開、新商品情報を振り返る",
+  "headline": "ユニクロと東雷の20年、ヒートテック累計18億点突破",
   "points": [
    {
-    "text": "ユニクロの柳井会長が東レとの協業20年を振り返り、ヒートテックの累計販売数が18億点を突破したことを明らかにしました。",
+    "text": "ユニクロは東レとの協業20年を迎え、ヒートテックの累計販売数が18億点を突破したことを明らかにした。",
     "ids": [
      "066978df44f6c83e",
      "bf32ab577c4d0ef4"
     ]
    },
    {
-    "text": "インド市場のユニクロは、店舗網の拡大により年間30〜40%の売上高成長を目標に掲げ、暖冬化に対応した商品展開を進めています。",
+    "text": "デザイナーのセシリー・バンセンとコラボレーションした、2026年秋冬カプセルコレクションの発表が行われた。",
+    "ids": [
+     "867097c7875e28d0",
+     "f2fc0f421341371f"
+    ]
+   },
+   {
+    "text": "インド市場では店舗網の積極的な拡大が進められており、暖冬化に対応した商品の販売時期の調整も行われている。",
     "ids": [
      "fe5847bcaeae614c",
      "ccd82c06968ac8d3"
     ]
    },
    {
-    "text": "ユニクロはブルーナ生誕100周年記念の新作「ミッフィー」UTの発売を発表し、サンリオキャラクターズのキッズ向けUT第1弾を発売しました。",
+    "text": "ブルーナ生誕100周年を記念した新作「ミッフィー」UTを12月14日に発売することが発表された。",
     "ids": [
      "723b8a403b0957f6",
-     "f5de92be25a2dab8"
+     "a54a59682705ee4c"
     ]
    },
    {
-    "text": "ファーストリテイリングは新規の生地や紡績工場を対象に、取引開始前の環境および人権に関する監査の導入を明らかにしました。",
-    "ids": [
-     "8387045a5d61c6bd"
-    ]
-   },
-   {
-    "text": "GU ちいかわ GUはXで140件投稿されました。",
+    "text": "SNSではGUのちいかわコラボが話題となり、Xで192件の投稿が確認された。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-11-28T02:57:30.546695+09:00",
-  "generated_at": "2026-12-01T02:57:31.949669+09:00",
-  "article_count": 23,
-  "sig": "d453953bad83"
+  "from": "2026-11-28T17:12:58.156894+09:00",
+  "generated_at": "2026-12-01T17:12:59.877578+09:00",
+  "article_count": 24,
+  "sig": "c87792e3f06a"
  },
  "items": [
+  {
+   "id": "961a2f14187afa4d",
+   "url": "https://www.wazzup.ph/uniqlo-philippines-2026-holiday-campaign-gift-registry-guide",
+   "title_original": "Wrapped in Warmth: UNIQLO’s Holiday Campaign Celebrates the Gifts That Bring Us Together",
+   "source": "Wazzup.PH",
+   "image": "https://www.wazzup.ph/wp-content/uploads/2026/12/Wrapped-in-Warmth-UNIQLOs-Holiday-Campaign-Celebrates-the-Gifts-That-Bring-Us-Together-1.png",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-01T07:47:23+00:00",
+   "title_ja": "ユニクロがホリデーキャンペーンを開始、温もりと人と人との繋がりを祝う",
+   "summary_ja": "ユニクロが「Wrapped in Warmth」と題したホリデーキャンペーンを展開します。人と人との繋がりや贈り物をテーマに掲げ、温もりに満ちた季節の到来を祝うプロモーション施策となっています。",
+   "category": "キャンペーン・セール",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "867097c7875e28d0",
+   "url": "https://www.wazzup.ph/uniqlo-cecilie-bahnsen-2026-fall-winter-collection-philippines",
+   "title_original": "UNIQLO Teams Up with Cecilie Bahnsen for a 2026 Fall/Winter Capsule",
+   "source": "Wazzup.PH",
+   "image": "https://www.wazzup.ph/wp-content/uploads/2026/12/UNIQLO-Teams-Up-with-Cecilie-Bahnsen-for-a-2026-FallWinter-Capsule.png",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-01T05:07:21+00:00",
+   "title_ja": "ユニクロがセシリー・バンセンとコラボ、2026年秋冬コレクション発表",
+   "summary_ja": "ユニクロがデザイナーのセシリー・バンセンとのコラボレーションを発表しました。2026年秋冬シーズンに向けて、両者のスタイルを融合させた特別なカプセルコレクションを導入する予定です。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "c6f979fb69e2c985",
+   "url": "https://news.yahoo.co.jp/articles/b57ab835ab23b9dde5d16fb272a62095d4a223ad",
+   "title_original": "「数年前に思いついた」ユニクロ万引き男が裁判で明かした”現金をだまし取る”手慣れた犯行（FRIDAY）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261201-00000003-friday-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-01T00:00:41+00:00",
+   "title_ja": "ユニクロ店舗で万引きと現金を騙し取った男の裁判、手慣れた犯行手口が公判で明かされる",
+   "summary_ja": "ユニクロの店舗で万引き行為や現金を騙し取る犯行を繰り返していた被告の裁判が行われ、数年前に思いついたという手慣れた犯行の手口や実態が公判の中で明らかにされた。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "7b474bd4ee396cb7",
+   "url": "https://rafu.com/2026/11/an-evening-exploring-uniqlos-global-initiatives",
+   "title_original": "An Evening Exploring Uniqlo’s Global Initiatives",
+   "source": "Rafu Shimpo",
+   "image": "https://rafu.com/wp-content/uploads/2026/11/koji-yanai.png",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-30T18:58:54+00:00",
+   "title_ja": "ユニクロが世界で展開する取り組みを紹介、グローバル施策を探求するイベントを開催",
+   "summary_ja": "ユニクロが世界各地で展開している様々なグローバルな取り組みや施策について紹介し、同社の国際的な活動や社会貢献への理解を深めるためのイベントが開催された。",
+   "category": "サステナビリティ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "de15769dbb6bcea9",
    "url": "https://www.thehindubusinessline.com/news/uniqlo-expands-bengaluru-presence-with-new-rmz-ecoworld-store/article71761239.ece",
@@ -354,6 +419,22 @@
    "has_detail": true
   },
   {
+   "id": "1c744d7eceebec3e",
+   "url": "https://news.yahoo.co.jp/articles/febc59144b79044360092a5a0fff2dea5bac9187/images/000",
+   "title_original": "ユニクロから「スヌーピー」の新作UTが3月上旬発売！夏のビーチを楽しむデザインのキッズ、ベビー向け全12アイテム",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26lH-DXwrH6-qhTYcmF6e2DAFDN-WErKDcrKmQOMdZ_hgUO_gxXy9KpyyuZi-5vLaSlH_k8xfV9aaw6Xkq6aNc8NfNW27svQnXYCfJh7L4pUY",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-30T05:00:03+00:00",
+   "title_ja": "ユニクロ「スヌーピー」新作UTが3月上旬発売、キッズ・ベビー全12型",
+   "summary_ja": "ユニクロは「スヌーピー」をテーマにした新作UTを3月上旬に発売する。夏のビーチを楽しむキャラクターたちがデザインされた、キッズおよびベビー向けの全12型がラインナップされる。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
    "id": "723b8a403b0957f6",
    "url": "https://www.chiba-tv.com/plus/detail/2026112272557",
    "title_original": "ユニクロ、新作「ミッフィー」UTは12月14日発売。モノトーン×モダンな全4種、2027年にブルーナ生誕100周年",
@@ -368,6 +449,38 @@
    "brand": "ユニクロ",
    "importance": 4,
    "detail_tries": 2
+  },
+  {
+   "id": "ea77c1acda400454",
+   "url": "https://www.moomin.co.jp/news/products/6b07e3760fdf6",
+   "title_original": "ユニクロから、ベビーボディスーツコレクションが登場",
+   "source": "ムーミン公式サイト | Moomin Official Website",
+   "image": "https://cache.moomin.co.jp/storage/news//53cec83860787ae1689e031bef4e839c5b9ffd361795679094.png",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-30T03:01:03+00:00",
+   "title_ja": "ユニクロからムーミンデザインのベビーボディスーツコレクションが登場",
+   "summary_ja": "ユニクロから、人気キャラクター「ムーミン」柄を採用したベビーボディスーツコレクションが登場した。赤ちゃん向けの新作ラインナップとして、ムーミンの世界観を取り入れたデザインが展開されている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "a54a59682705ee4c",
+   "url": "https://news.yahoo.co.jp/articles/6db1721bb6b2a87e6dacf13934ffe0d916011ec0/images/000",
+   "title_original": "ユニクロから「ミッフィー」の新作UTが12月14日発売！上品でモダンなデザインの全4種 (インサイド)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26r6YWf37KTCPHvdjGup_lZ_J214vj1W5LZ4EktpWAq5WjMzPY4UGkZ5teWcNsMlvgeqgtzNHiaICcaQ4YrAivX_LtRg_ltP6y-IVtoxUbkH5",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-30T02:30:03+00:00",
+   "title_ja": "ユニクロ「ミッフィー」新作UTが12月14日発売、モダンな全4種",
+   "summary_ja": "ユニクロは「ミッフィー」とコラボレーションした新作UTを12月14日に発売する。上品でモダンなデザインを採用したラインナップで、全4種類のアイテムが展開される。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "857bf5a942463b58",
@@ -448,6 +561,22 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
+  },
+  {
+   "id": "921a0254c6e03261",
+   "url": "https://www.sanyonews.jp/article/1966180?kw=%E7%A6%8F",
+   "title_original": "熊本駅直結「アミュプラザくまもと」きょうから通常営業 ユニクロ「お客様と従業員の安全を最優先」 マクドナルドなど一部店舗は臨時休業中【令和8年熊本地震】",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/d/4/b/6/d4b683bfa9489f1194f50beacc476001_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-29T21:55:19+00:00",
+   "title_ja": "熊本駅「アミュプラザくまもと」が通常営業、ユニクロは安全最優先で対応",
+   "summary_ja": "地震の影響を受けていた熊本駅直結の商業施設「アミュプラザくまもと」が通常営業を再開した。ユニクロは来店客と従業員の安全確保を最優先とした姿勢で営業を続けている。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "f2fc0f421341371f",
@@ -592,6 +721,22 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
+  },
+  {
+   "id": "d4ce009ffdd30c1b",
+   "url": "https://lasisa.net/post/172652",
+   "title_original": "【ユニクロ】47都道府県の「キティちゃん」…！ Tシャツなどにプリントして、“自分だけ”のアイテムに♪",
+   "source": "LASISA",
+   "image": "https://lasisa.net/wp-content/uploads/2027/11/261127-kt-00.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-28T22:00:00+00:00",
+   "title_ja": "ユニクロで47都道府県のハローキティをTシャツ等にプリントできる新企画",
+   "summary_ja": "ユニクロにて、47都道府県の限定デザインを施した「ハローキティ」のプリント企画が登場した。Tシャツなどの対象アイテムに好みの柄をプリントし、自分だけのオリジナル商品を仕上げることができる。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "7e67b3ac283ade6b",
@@ -6528,150 +6673,6 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "3ff7bac770b959a4",
-   "url": "https://miyoca.jp/check/4987",
-   "title_original": "【京都】 佐々木蔵之介「ぜひおこしやす」ユニクロのグローバル旗艦店が河原町に誕生！300円から楽しめる西日本初の「UNIQLO COFFEE」も登場【内覧会レポ】",
-   "source": "https://miyoca.jp/",
-   "image": "https://d1lidgpwyeyeml.cloudfront.net/tenants/1417/articles/images/000/005/439/medium/6baa6c4e-ae3d-4cc6-aba3-5656f270cd96.jpg?1793852138",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-05T06:00:10+00:00",
-   "title_ja": "ユニクロ京都旗艦店が河原町に誕生、内覧会レポ",
-   "summary_ja": "京都の河原町にユニクロのグローバル旗艦店が誕生した。内覧会では、西日本初となる「UNIQLO COFFEE」などもお披露目された。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "1c5490442736f5bc",
-   "url": "https://www.lmaga.jp/news/2026/11/1116869",
-   "title_original": "佐々木蔵之介、実家がユニクロとコラボで驚き「ほんまかー？うちは個人商店なのに…」",
-   "source": "Lmaga.jp",
-   "image": "https://www.lmaga.jp/wp-content/uploads/2026/11/uniqlokyoto_202611_12.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-05T06:00:00+00:00",
-   "title_ja": "佐々木蔵之介氏、実家とユニクロのコラボ決定に「ほんまかー」と驚く",
-   "summary_ja": "俳優の佐々木蔵之介氏が、自身の実家とユニクロがコラボレーションすることについて驚きを明かした。個人商店である実家が大手ブランドと提携することに対し、驚きとともに率直なコメントを寄せている。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "be58c3f54d044118",
-   "url": "https://www.tipranks.com/news/company-announcements/fast-retailing-supports-reducing-share-investment-unit",
-   "title_original": "Fast Retailing Supports Reducing Share Investment Unit",
-   "source": "TipRanks",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T04:15:01+00:00",
-   "title_ja": "ファーストリテイリング、株式の投資単位引き下げを支持する意向",
-   "summary_ja": "ファーストリテイリングは株式の投資単位引き下げに前向きな姿勢を示しました。株式の購入単価を下げることで、個人投資家をはじめとする新たな投資家層へのアピールを目指します。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "225c76ac1471c1ae",
-   "url": "https://www.lmaga.jp/news/2026/11/1116868",
-   "title_original": "【関西初上陸】「ユニクロコーヒー」あす開店！1杯300円、地元の“老舗パン”＆名物饅頭も",
-   "source": "Lmaga.jp",
-   "image": "https://www.lmaga.jp/wp-content/uploads/2026/11/uniqlokyoto_202611_7.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-05T04:10:00+00:00",
-   "title_ja": "関西初の「ユニクロコーヒー」がオープン、地元名物も",
-   "summary_ja": "関西初となるユニクロコーヒーが明日開店します。1杯300円のコーヒーに加え、地元の老舗パンや名物饅頭も提供されます。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "024c40631e807b9d",
-   "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261105564990",
-   "title_original": "ファーストリテイリング[9983]：投資単位の引き下げに対する考え方及び方針について 2026年11月5日(適時開示) ：日経会社情報DIGITAL",
-   "source": "日本経済新聞",
-   "image": "https://www.nikkei.com/nkd/disclosure/tdnr/20261105564990/thumbnail/?ttype=ogp",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-05T04:00:00+00:00",
-   "title_ja": "ファーストリテイリング、投資単位の引き下げ方針を開示",
-   "summary_ja": "ファーストリテイリングは2026年11月5日付で、投資単位の引き下げに関する考え方及び方針について適時開示を行いました。株主の投資しやすい環境づくりや株式流動性に関する同社のスタンスが示されています。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 5,
-   "detail_tries": 2
-  },
-  {
-   "id": "11e13d9bb10638dd",
-   "url": "https://www.nikkei.com/article/DGXZQOFL051710V01C26A1000000",
-   "title_original": "ファーストリテイリング株価が4カ月ぶり高値 半導体株から資金シフト",
-   "source": "日本経済新聞",
-   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3831611005112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=80bab089f329ab1bfce043f3b4f345ae",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-05T03:58:54+00:00",
-   "title_ja": "ファーストリテイリングの株価が4ヶ月ぶりの高値を記録",
-   "summary_ja": "ファーストリテイリングの株価が約4ヶ月ぶりの高値を記録しました。株式市場において、これまで買われていた半導体関連銘柄から同社をはじめとする銘柄へ資金が移動したことが背景にあると分析されています。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "675eb210a509e408",
-   "url": "https://popbee.com/en/fashion/uniqlo-cecilie-bahnsen-second-drop-november-fleece-hats",
-   "title_original": "UNIQLO's Second Cecilie Bahnsen Collaboration Drops in November, Complete with Fleece Caps and Knit Gloves",
-   "source": "Popbee",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fen.popbee.com%2Fimage%2Fsites%2F2%2F2026%2F11%2Fcecilie-bahnsen-uniqlo-fw26-fleece-kids-collection-lifewear-release-date-where-to-buy-tw_1793835962.jpg?w=960&cbr=1&q=90&fit=max",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T02:29:10+00:00",
-   "title_ja": "ユニクロ×セシリー バンセンのコラボ第2弾が11月発売へ　フリースキャップ等も展開",
-   "summary_ja": "ユニクロとセシリー バンセンのコラボレーション第2弾が11月に登場します。今回のコレクションには、秋冬に活躍するフリースキャップやニットグローブなどの小物がラインナップされています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "db7495a0f24575b9",
-   "url": "https://spur.hpplus.jp/fashion/news/2026-11-07-FHnp3g",
-   "title_original": "【ユニクロ】と【セシリー バンセン】のコラボレーションが再び！ フラワー刺しゅうがポイントの、フリースジャケットやスカートなどがラインナップ〈全アイテム掲載〉",
-   "source": "SPUR（シュプール）",
-   "image": "https://img-spur.hpplus.jp/image/f6/f60caa48-19e2-44aa-a234-83c59ebd5df4-1200x630.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-05T02:11:00+00:00",
-   "title_ja": "ユニクロとセシリー・バンセンのコラボ第2弾、全アイテム公開",
-   "summary_ja": "ユニクロとセシリー・バンセンによるコラボレーションの再登場が決定。フラワー刺しゅうが施されたフリースジャケットやスカートなどがラインナップする。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "949bf7c2f2431a18",
-   "url": "https://www.mk.co.kr/jp/business/12198064",
-   "title_original": "韓などアジアで二桁の成長 2027年も成長の見通し機能性·品質を前面に押し出し、 SNSの人気商品まで",
-   "source": "매일경제",
-   "image": "https://pimg.mk.co.kr/news/cms/202611/05/rcv.NEWSIS.NEWSIS.20260522.NISI20260522_0021293382_R.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-05T00:58:55+00:00",
-   "title_ja": "韓国などアジア市場で二桁成長、2027年も堅調な見通し",
-   "summary_ja": "韓国をはじめとするアジア市場で二桁成長を記録し、2027年も成長が見込まれている。機能性と品質を重視した商品展開やSNSで人気のアイテムが好調を支えている。（2026年11月5日）",
-   "category": "海外展開",
-   "brand": "グループ",
-   "importance": 4,
-   "has_detail": true
   }
  ]
 }
