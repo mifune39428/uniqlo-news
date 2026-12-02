@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T17:02:27.525302+09:00",
+ "updated_at": "2026-12-02T18:41:25.889382+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -113,6 +113,7 @@
   "Out of Town Blog",
   "PAUSE Online",
   "PR EDGE",
+  "PR Newswire",
   "PR TIMES",
   "PRESIDENT Online（プレジデントオンライン）",
   "Pirates and Princesses",
@@ -163,7 +164,6 @@
   "khorasantimes.com",
   "ktv.jp",
   "madameFIGARO.jp",
-  "marketscreener.com",
   "purplerevolver.com",
   "vietnamnews.vn",
   "www.bleague.jp",
@@ -183,7 +183,6 @@
   "スポーツナビ",
   "ダイヤモンド・チェーンストア",
   "テレ朝NEWS",
-  "デイリースポーツ",
   "ナタリー",
   "ハフポスト",
   "バスケットボールキング",
@@ -204,7 +203,6 @@
   "宮田理江",
   "山陽新聞",
   "日テレNEWS NNN",
-  "日刊スポーツ",
   "日本経済新聞",
   "日経ビジネス電子版",
   "時事ドットコム",
@@ -224,56 +222,221 @@
   "繊研新聞",
   "西日本新聞me",
   "観光経済新聞",
+  "訪日ラボ",
   "読売新聞",
   "아시아경제",
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
  "count": 400,
- "detail_count": 243,
+ "detail_count": 242,
  "digest": {
-  "headline": "ユニクロと東雷の20年、ヒートテック累計18億点突破",
+  "headline": "ユニクロ11月国内売上高5.3%増、国内外の動向まとめ",
   "points": [
    {
-    "text": "ユニクロは東レとの協業20年を迎え、ヒートテックの累計販売数が18億点を突破したことを明らかにした。",
+    "text": "ユニクロの11月国内既存店売上高は前年同月比5.3％増となり、気温低下で冬物商品が好調でした。",
+    "ids": [
+     "17fcfc37b5c6b815",
+     "24d1021be28bf349",
+     "91ffe95ff59e2df5"
+    ]
+   },
+   {
+    "text": "東レとの協業20年とヒートテック累計18億点突破が明かされ、世界へ100万点以上の寄付も実施されました。",
     "ids": [
      "066978df44f6c83e",
-     "bf32ab577c4d0ef4"
+     "bf32ab577c4d0ef4",
+     "56b444888365ab67"
     ]
    },
    {
-    "text": "デザイナーのセシリー・バンセンとコラボレーションした、2026年秋冬カプセルコレクションの発表が行われた。",
+    "text": "オーストラリアの売上高が10億ドル目前となり、インドでも店舗拡大や販売時期の調整が進んでいます。",
     "ids": [
-     "867097c7875e28d0",
-     "f2fc0f421341371f"
-    ]
-   },
-   {
-    "text": "インド市場では店舗網の積極的な拡大が進められており、暖冬化に対応した商品の販売時期の調整も行われている。",
-    "ids": [
+     "2518f74459429f2c",
      "fe5847bcaeae614c",
      "ccd82c06968ac8d3"
     ]
    },
    {
-    "text": "ブルーナ生誕100周年を記念した新作「ミッフィー」UTを12月14日に発売することが発表された。",
+    "text": "セシリー・バンセンとの2026年秋冬コラボやミッフィーの新作UT発売が発表されました。",
     "ids": [
+     "867097c7875e28d0",
      "723b8a403b0957f6",
-     "a54a59682705ee4c"
+     "f2fc0f421341371f"
     ]
    },
    {
-    "text": "SNSではGUのちいかわコラボが話題となり、Xで192件の投稿が確認された。",
+    "text": "SNSではGUのちいかわコラボがXで177件投稿されたほか、極暖ヒートテックカシミヤブレンドタートルネックTのレビューが7日で355件増えました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-11-28T17:12:58.156894+09:00",
-  "generated_at": "2026-12-01T17:12:59.877578+09:00",
+  "from": "2026-11-29T18:54:28.702087+09:00",
+  "generated_at": "2026-12-02T18:54:30.325213+09:00",
   "article_count": 24,
-  "sig": "c87792e3f06a"
+  "sig": "4cdea56252d0"
  },
  "items": [
+  {
+   "id": "03b438295aad8871",
+   "url": "https://www.alba.co.jp/articles/category/tour/others/post/zgdfk41ma",
+   "title_original": "認知向上、育成、還元のため「年々進化を」 ユニクロがジュニアゴルフの“世界への登竜門”に注ぐ情熱",
+   "source": "ALBA Net",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-02T08:37:38+00:00",
+   "title_ja": "ユニクロがジュニアゴルフ育成に注力　世界を目指す登竜門として推進",
+   "summary_ja": "ユニクロがジュニアゴルフの認知向上や選手育成を目指し、取り組みを年々進化させています。若手選手が世界へ挑戦するための登竜門として、情熱を注いで支援を続けています。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "17fcfc37b5c6b815",
+   "url": "https://www.nikkei.com/article/DGXZQOUC026EN0S6A201C2000000",
+   "title_original": "ユニクロ、11月国内売上高5.3%増 秋冬物の販売伸びる",
+   "source": "日本経済新聞",
+   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3968721002122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=41399f1a1f5c4eaf737918291715d1dc",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-02T07:40:45+00:00",
+   "title_ja": "ユニクロの11月国内売上高は5.3％増　気温低下で秋冬物の販売伸びる",
+   "summary_ja": "ファーストリテイリングが発表した11月の国内ユニクロ既存店売上高は、前年同月比で5.3％増加した。月中で気温が低下したことを受け、防寒衣料をはじめとする秋冬物の販売が好調に推移した。",
+   "category": "業績・経営",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "5a2d1f67191fbb1d",
+   "url": "https://www.tradingview.com/news/dzh_financial:f536b9b9b8457:0",
+   "title_original": "採れたて株価材料－ファストリ 11月度の国内ユニクロ既存店売上高5.3％増",
+   "source": "TradingView",
+   "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-02T07:33:12+00:00",
+   "title_ja": "ファストリの11月国内ユニクロ既存店売上高は5.3％増",
+   "summary_ja": "ファーストリテイリングが公表した11月度の国内ユニクロ既存店売上高は、前年同月比5.3％増となった。冬物衣料の売り上げ増加が全体を牽引している。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "24d1021be28bf349",
+   "url": "https://senken.co.jp/posts/uniqlo-261202",
+   "title_original": "ユニクロの11月既存店売上高 気温低下で冬物動き5.3％増",
+   "source": "繊研新聞",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-02T06:55:00+00:00",
+   "title_ja": "ユニクロの11月既存店売上高が5.3％増　気温低下で冬物商品が好調",
+   "summary_ja": "ユニクロの11月の国内既存店売上高は前年同月比で5.3％増となった。気温の低下に伴い、アウターやインナーなど冬物商品の動きが活発化したことが売り上げ増につながった。",
+   "category": "業績・経営",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "91ffe95ff59e2df5",
+   "url": "https://news.yahoo.co.jp/articles/2dec3d0b77fbf522f378af00ac81723fed6a327f",
+   "title_original": "ユニクロ、11月国内既存店売上高は5.3％増 秋冬物が好調（ロイター）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000102-reut-000-3-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-02T06:51:26+00:00",
+   "title_ja": "ユニクロの11月国内既存店売上高は5.3％増　秋冬商品の販売が好調に推移",
+   "summary_ja": "ファーストリテイリングが発表した11月の国内ユニクロ既存店売上高は、前年同月比で5.3％増加した。気温の低下に伴い秋冬向け商品の販売が順調に推移し、業績を押し上げた。",
+   "category": "業績・経営",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "afb21e94e3c281d9",
+   "url": "https://www.marketscreener.com/news/fast-retailing-uniqlo-monthly-sales-information-of-japan-november-2026-ce7851dcd88ef22c",
+   "title_original": "Fast Retailing : UNIQLO Monthly Sales Information of Japan (November 2026)",
+   "source": "www.marketscreener.com",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-02T06:44:05+00:00",
+   "title_ja": "ファーストリテイリングが2026年11月の国内ユニクロ月次売上情報を開示",
+   "summary_ja": "ファーストリテイリングは、2026年11月における日本のユニクロ事業の月次売上情報を発表した。国内店舗の売上推移や客数などの月次動向に関する情報が開示されている。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "2518f74459429f2c",
+   "url": "https://news.yahoo.co.jp/articles/307aebbef852b446acb5f2cf9f2b2078cf7f0fba",
+   "title_original": "【オーストラリア】豪ユニクロ、売上高10億＄目前 小売り逆風下で利益も拡大（NNA）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000009-nna-000-3-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-02T02:30:47+00:00",
+   "title_ja": "オーストラリアのユニクロが売上高10億ドルに迫る　小売り逆風下でも好業績",
+   "summary_ja": "オーストラリアのユニクロにおいて、売上高が10億ドル目前に達している。小売業界全体に逆風が吹く厳しい環境下においても、利益の拡大が続いていることが報じられた。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "0327e57f415279a9",
+   "url": "https://honichi.com/news/2026/12/02/uniqlo_kyoto_report",
+   "title_original": "京都・河原町に「ユニクロ京都」オープン 訪日客と地元客、双方に選ばれる店づくりとは",
+   "source": "訪日ラボ",
+   "image": "https://static.honichi.com/uploads/entry/image/14907/main_DSC03473.JPG",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-02T01:00:00+00:00",
+   "title_ja": "京都・河原町に「ユニクロ京都」が開業、観光客と地元客に選ばれる店へ",
+   "summary_ja": "京都の河原町に「ユニクロ京都」がオープンしました。同店舗は、訪日外国人観光客と地元の利用客の双方から支持される店舗を目指し、それぞれのニーズに応える店づくりに取り組んでいます。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "56b444888365ab67",
+   "url": "https://www.prnewswire.com/news-releases/uniqlo-donates-over-one-million-items-of-heattech-to-people-and-communities-worldwide-in-2026-302954483.html",
+   "title_original": "UNIQLO Donates Over One Million Items of HEATTECH to People and Communities Worldwide in 2026",
+   "source": "PR Newswire",
+   "image": "https://mmx.prnewswire.com/media/MS2045688/UNIQLO-Heart-of-LifeWear.jpg?id=OA3108603&p=facebook",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-01T20:04:00+00:00",
+   "title_ja": "ユニクロが2026年に世界へヒートテック100万点以上を寄付",
+   "summary_ja": "ユニクロは2026年、世界各地の支援を必要とする人々や地域社会に向けて、ヒートテックを100万点以上寄付した。社会貢献活動として世界規模での衣料支援を継続している。",
+   "category": "サステナビリティ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "7e2d75defd2060e9",
+   "url": "https://collabo-cafe.com/events/collabo/snoopy-uniqlo-ut-peanuts-beach-2027",
+   "title_original": "スヌーピー × ユニクロ ビーチがテーマのUT 3月上旬より発売!",
+   "source": "コラボカフェ",
+   "image": "https://collabo-cafe.com/wp-content/uploads/snoopy-uniqlo-ut-beach-kv.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-01T08:20:13+00:00",
+   "title_ja": "ユニクロがスヌーピーとのコラボUTを発表　ビーチテーマの新作を3月発売",
+   "summary_ja": "ユニクロは「スヌーピー」とコラボレーションしたグラフィックTシャツ「UT」の新作を発売する。ビーチをテーマにしたデザインで、3月上旬からの販売を予定している。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "961a2f14187afa4d",
    "url": "https://www.wazzup.ph/uniqlo-philippines-2026-holiday-campaign-gift-registry-guide",
@@ -432,7 +595,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "723b8a403b0957f6",
@@ -464,7 +627,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "a54a59682705ee4c",
@@ -480,7 +643,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "857bf5a942463b58",
@@ -576,7 +739,7 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "f2fc0f421341371f",
@@ -6510,166 +6673,6 @@
    "title_ja": "佐々木蔵之介さんがユニクロ京都店と実家・佐々木酒造のコラボを語る",
    "summary_ja": "京都にオープンするユニクロの新店において、佐々木蔵之介さんの実家である「佐々木酒造」とのコラボレーションが実現しました。佐々木さん自身が思い出の地と語る京都での出店と、今回の企画について笑顔でコメントしています。",
    "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "8e27e01b6ab2a5cb",
-   "url": "https://gigazine.net/gsc_news/en/20261105-uniqlo-kyoto-open-event-sasaki-kuranosuke",
-   "title_original": "Kuranosuke Sasaki appeared at a talk event ahead of the opening of 'Uniqlo Kyoto'.",
-   "source": "GIGAZINE",
-   "image": "https://i.gzn.jp/img/2026/11/05/uniqlo-kyoto-open-event-sasaki-kuranosuke/00.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T07:43:00+00:00",
-   "title_ja": "「ユニクロ京都」オープンに先立ち佐々木蔵之介がトークイベントに登場",
-   "summary_ja": "新店舗「ユニクロ京都」のオープンに先駆け、記念のトークイベントが開催された。イベントには俳優の佐々木蔵之介が登場し、開店に向けたプロモーション活動が行われた。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "3c84381e5c349b50",
-   "url": "https://gigazine.net/news/20261105-uniqlo-kyoto-open-event-sasaki-kuranosuke",
-   "title_original": "佐々木蔵之介さんが「ユニクロ 京都」のオープンに先駆けてトークイベントに登場",
-   "source": "GIGAZINE",
-   "image": "https://i.gzn.jp/img/2026/11/05/uniqlo-kyoto-open-event-sasaki-kuranosuke/00.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-05T07:43:00+00:00",
-   "title_ja": "佐々木蔵之介さんが「ユニクロ 京都」のオープン記念イベントに登場",
-   "summary_ja": "京都出身の俳優、佐々木蔵之介さんが「ユニクロ 京都」の開業に先駆けて開催されたトークイベントに登壇しました。店舗のオープンを祝うとともに、地元京都での出店に際しての喜びを語りました。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "8a0d13ce6312b158",
-   "url": "https://www.nikkansports.com/entertainment/photonews/photonews_nsInc_202611050000410-1.html",
-   "title_original": "佐々木蔵之介「なんか恥ずかしい」ユニクロ京都新店限定の実家・佐々木酒造コラボＴシャツに照れ",
-   "source": "日刊スポーツ",
-   "image": "https://www.nikkansports.com/entertainment/news/img/202611050000410-w1300_1.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-05T07:16:59+00:00",
-   "title_ja": "ユニクロ京都店限定、佐々木酒造コラボTシャツに佐々木蔵之介さん照れ",
-   "summary_ja": "「ユニクロ 京都」のオープンを記念した限定アイテムとして、佐々木蔵之介さんの実家である佐々木酒造とのコラボTシャツが登場します。自身の名前や実家が関わる企画に、佐々木蔵之介さんは照れながらも喜びを表現しました。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "b3de601804046da9",
-   "url": "https://www.marketscreener.com/news/fast-retailing-says-investment-unit-reduction-could-expand-investor-base-ce785fdcdb8ef325",
-   "title_original": "Fast Retailing Says Investment Unit Reduction Could Expand Investor Base",
-   "source": "marketscreener.com",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T07:07:49+00:00",
-   "title_ja": "ファーストリテイリング、売買単位引き下げによる投資家層の拡大に期待",
-   "summary_ja": "ファーストリテイリングは株式の売買単位を引き下げることで、より幅広い投資家層の獲得につながる可能性があるとの見解を示しました。個人の投資参加を促し、株主基盤を強化することを目的としています。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "4bd3725881a7b53c",
-   "url": "https://gigazine.net/gsc_news/en/20261105-uniqlo-kyoto-open-event",
-   "title_original": "Here's my report on attending the press conference and media preview for Uniqlo's global flagship store, 'Uniqlo Kyoto,' which is opening in Kawaramachi, Kyoto.",
-   "source": "GIGAZINE",
-   "image": "https://i.gzn.jp/img/2026/11/05/uniqlo-kyoto-open-event/00.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T06:55:00+00:00",
-   "title_ja": "京都・河原町に開業するグローバル旗艦店「ユニクロ京都店」の内覧会レポート",
-   "summary_ja": "京都の河原町にオープンするグローバル旗艦店「ユニクロ京都店」の記者発表会およびメディア向け内覧会が開催された。オープン前の店内や発表内容の様子が現地よりレポートされている。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "3aee031ce9ba70ea",
-   "url": "https://gigazine.net/news/20261105-uniqlo-kyoto-open-event",
-   "title_original": "ユニクロのグローバル旗艦店「ユニクロ 京都」が京都河原町にオープンするので記者発表会＆メディア先行内覧会に行ってきたよレポート",
-   "source": "GIGAZINE",
-   "image": "https://i.gzn.jp/img/2026/11/05/uniqlo-kyoto-open-event/00.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-05T06:55:00+00:00",
-   "title_ja": "「ユニクロ 京都」がオープン、記者発表会と内覧会を開催",
-   "summary_ja": "京都河原町にオープンするグローバル旗艦店「ユニクロ 京都」の記者発表会およびメディア向け先行内覧会のレポートです。（100文字）",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "1f8f504107c4000f",
-   "url": "https://www.marketscreener.com/news/fast-retailing-to-pay-530-yen-per-share-in-dividends-ce785fdcdb8af625",
-   "title_original": "Fast Retailing to Pay 530 Yen per Share in Dividends",
-   "source": "marketscreener.com",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T06:39:50+00:00",
-   "title_ja": "ファーストリテイリング、1株あたり530円の配当を実施へ",
-   "summary_ja": "ファーストリテイリングが、1株あたり530円の配当を支払うことを発表しました。同社の株主還元方針に基づき実施されるもので、業績や資金状況を踏まえた配当計画となっています。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "4571fb8ea5927557",
-   "url": "https://www.nikkei.com/article/DGXZQOUF052SJ0V01C26A1000000",
-   "title_original": "ユニクロ、京都にグローバル旗艦店を6日開業 宝酒造などとコラボ",
-   "source": "日本経済新聞",
-   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3831593005112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.88&fp-y=0.85&h=630&w=1200&s=de1c65ea54a2f55f836893956a9cb7f3",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-05T06:38:03+00:00",
-   "title_ja": "ユニクロ、京都にグローバル旗艦店を6日開業",
-   "summary_ja": "ユニクロが6日、京都にグローバル旗艦店を開業した。宝酒造など地元企業とのコラボレーションも実施し、ブランド価値向上の拠点とする。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "d4b229097c39d9e3",
-   "url": "https://news.yahoo.co.jp/articles/d4b6492c1bec88fe9c3903744e2287efe2b985a7",
-   "title_original": "佐々木蔵之介 京都弁でユニクロの新店舗をアピール「ユニクロ京都、ぜひおこしやす」（東スポWEB）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261105-00408900-tospoweb-000-2-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-05T06:35:24+00:00",
-   "title_ja": "佐々木蔵之介が京都弁でユニクロの新店舗をアピール",
-   "summary_ja": "ユニクロの新店舗オープンを記念した発表会が行われ、俳優の佐々木蔵之介が京都弁で「ぜひおこしやす」と新しい店舗への来店を呼びかけた。",
-   "category": "広告・タレント",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "7a84b97319164152",
-   "url": "https://www.daily.co.jp/society/economics/2026/11/05/0021003085.shtml",
-   "title_original": "ユニクロ、京都に旗艦店",
-   "source": "デイリースポーツ",
-   "image": "https://i.daily.jp/society/economics/2026/11/05/Images/f_21003429.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-05T06:19:00+00:00",
-   "title_ja": "ユニクロ、京都にグローバル旗艦店を開業",
-   "summary_ja": "ユニクロが京都に新たなグローバル旗艦店をオープンした。話題の新店舗として多くのメディアや注目を集めている。",
-   "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
