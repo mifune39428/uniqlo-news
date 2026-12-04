@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T18:21:46.634032+09:00",
+ "updated_at": "2026-12-05T05:01:34.177345+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -30,14 +30,15 @@
   "Anmo Sugoi",
   "Apparel Resources",
   "BAILA（バイラ）",
-  "BRABO News",
   "Battersea Power Station",
   "Bilyonaryo Business",
   "Business News Wales",
   "Business Post",
   "BusinessLine",
   "BusinessMirror",
+  "CBS News",
   "CLASSY.[クラッシィ]",
+  "Chain Store Age",
   "Chatelaine",
   "Chosunbiz",
   "CoStar",
@@ -66,6 +67,7 @@
   "Fast Retailing Co",
   "Fibre2Fashion",
   "FlipItMoney",
+  "Forbes",
   "Forbes JAPAN",
   "Foro3D",
   "GMA Network",
@@ -91,6 +93,7 @@
   "JGA 日本ゴルフ協会",
   "JOE.ie",
   "KISS.ie",
+  "KOIN.com",
   "Korea JoongAng Daily",
   "L'Officiel Philippines",
   "LASISA",
@@ -98,7 +101,6 @@
   "LIMO | くらしとお金の経済メディア",
   "Lifestyle Asia Hong Kong",
   "LionhearTV",
-  "Lmaga.jp",
   "MEN'S NON-NO WEB",
   "Malay Mail",
   "Manila Bulletin",
@@ -116,7 +118,7 @@
   "Nova.ie",
   "Oggi.jp",
   "Options, The Edge",
-  "Out of Town Blog",
+  "OregonLive.com",
   "PR EDGE",
   "PR Newswire",
   "PR TIMES",
@@ -132,6 +134,7 @@
   "SAYS",
   "SEVENTIE TWO",
   "SPUR（シュプール）",
+  "San Diego Union-Tribune",
   "Siliconera",
   "Smartkarma",
   "SoraNews24",
@@ -208,12 +211,14 @@
   "京都新聞デジタル",
   "企業家倶楽部",
   "佐賀新聞",
+  "信濃毎日新聞デジタル",
   "千葉テレビ放送",
   "号外NET 世田谷区",
   "埼玉栄中学・高等学校",
   "宮田理江",
   "山陽新聞",
   "日本経済新聞",
+  "日経CNBC online",
   "日経ビジネス電子版",
   "時事ドットコム",
   "時事通信ニュース",
@@ -237,45 +242,69 @@
   "헤럴드경제"
  ],
  "count": 400,
- "detail_count": 245,
+ "detail_count": 238,
  "digest": {
-  "headline": "ユニクロが米国で出店拡大へ、11月国内売上高は増収も株価下落",
+  "headline": "ユニクロの2027年米国出店計画と国内11月売上高の動向",
   "points": [
    {
-    "text": "ファーストリテイリングの11月国内ユニクロ既存店売上高は、気温低下による冬物好調で前年同月比5.3％増となったが、市場期待に届かず株価下落につながった。",
+    "text": "ユニクロは2027年に米国でオレゴン州ポートランドやジョージア州アトランタなど計9店舗を新規出店し、全米での事業を拡大する計画を発表しました。",
     "ids": [
-     "2a697ed00a0a46cf",
-     "17fcfc37b5c6b815",
-     "afb21e94e3c281d9"
-    ]
-   },
-   {
-    "text": "ユニクロは全米での事業規模拡大に向け、2027年にオレゴン州やジョージア州、テキサス州など複数の新地域へ計9店舗を新規出店する計画を発表した。",
-    "ids": [
-     "e7b03ef03ab5dfb4",
+     "07d28c7eac346cbe",
      "3f44ac1fd754acb5",
      "1cd853718d814ee5"
     ]
    },
    {
-    "text": "柳井正氏が株式上場を新たなスタート地点と語り持続的な成長への経営哲学を示したほか、ファーストリテイリングがARCアワード2026でグランプリを受賞した。",
+    "text": "ファーストリテイリングが発表した11月の国内ユニクロ既存店売上高は、気温低下に伴い秋冬物が好調で前年同月比5.3％増となりました。",
     "ids": [
-     "2ee9ceff791301f3",
-     "5c335e963a347380"
+     "dbbf86d667d41440",
+     "17fcfc37b5c6b815",
+     "afb21e94e3c281d9"
     ]
    },
    {
-    "text": "SNSでは「GU ちいかわ GU」が継続人気でXに177件投稿されたほか、「ユニクロ ブラッシュドジャージーワイドパンツ」がXで3日に8件投稿され話題となった。",
+    "text": "国内売上高の伸びが市場の期待に届かなかったことなどを背景に、ファーストリテイリングの株価が急落し時価総額が大きく減少する場面が見られました。",
+    "ids": [
+     "2a697ed00a0a46cf",
+     "747d84382b00dac1"
+    ]
+   },
+   {
+    "text": "中国の上海店舗のリニューアルでは従来の拡大路線から「選択と集中」へ戦略を転換し、オーストラリア事業では売上高が10億ドル目前に迫るなど海外の動きも活発です。",
+    "ids": [
+     "29abf2fbd182c17d",
+     "2518f74459429f2c",
+     "74a811b73886291e"
+    ]
+   },
+   {
+    "text": "SNSでは「ユニクロ タックワイドパンツ」がXで30件投稿されるなど話題を集めています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-01T18:33:00.939965+09:00",
-  "generated_at": "2026-12-04T18:33:06.434816+09:00",
+  "from": "2026-12-02T05:09:39.108387+09:00",
+  "generated_at": "2026-12-05T05:09:43.557529+09:00",
   "article_count": 24,
-  "sig": "a328350591e3"
+  "sig": "4306aef737ef"
  },
  "items": [
+  {
+   "id": "8a67f98417d92fd2",
+   "url": "https://www.koin.com/news/portland/japanese-retailer-set-to-open-two-portland-area-stores-in-2027",
+   "title_original": "Japanese retailer set to open two Portland-area stores in 2027",
+   "source": "KOIN.com",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-04T16:00:00+00:00",
+   "title_ja": "日本の小売企業が2027年に米ポートランド地域で2店舗を開店へ",
+   "summary_ja": "米メディアの報道によると、日本の大手小売企業が2027年にオレゴン州ポートランド周辺エリアへ新たに2店舗を出店する予定であることが明らかになりました。海外における店舗網拡大の計画として注目されます。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "74a811b73886291e",
    "url": "https://stylemagazines.com.au/fashion/uniqlo-brisbane-queen-street",
@@ -293,6 +322,22 @@
    "has_detail": true
   },
   {
+   "id": "72282bb59ced7a13",
+   "url": "https://www.shinmai.co.jp/news/article/gf01dc995rsqj6e1ga87q3lg",
+   "title_original": "ホクト×ユニクロ「きのこ組」オリジナルTシャツ 長野市の長野南店で",
+   "source": "信濃毎日新聞デジタル",
+   "image": "https://image.shinmai.co.jp/web-image/20261204/gf01dc995ro6gaeo67bpdemg_M.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-04T10:55:00+00:00",
+   "title_ja": "ホクトとユニクロがコラボ「きのこ組」Tシャツを長野南店で展開",
+   "summary_ja": "きのこ大手のホクトとユニクロがコラボレーションし、「きのこ組」のオリジナルTシャツが長野県長野市にあるユニクロ長野南店に登場しました。地域の企業と連携した特別な限定アイテムとして展開されています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
    "id": "5c335e963a347380",
    "url": "https://news.shoninsha.co.jp/csr/326622",
    "title_original": "ファストリnews｜International ARC Awards 2026でGrand Award受賞",
@@ -306,7 +351,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "df9abfe76faa0f84",
@@ -354,7 +399,7 @@
    "category": "その他",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "6ed4bf4aa15c61d2",
@@ -370,7 +415,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "40cdcca82b725dd5",
@@ -402,7 +447,7 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "05d40fb884429b9c",
@@ -418,7 +463,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "53e739c7637173c2",
@@ -450,7 +495,7 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "f76d251d1f309bc4",
@@ -498,7 +543,7 @@
    "category": "その他",
    "brand": "ユニクロ",
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "cc5a1ba6138bfb5f",
@@ -530,6 +575,22 @@
    "category": "広告・タレント",
    "brand": "ユニクロ",
    "importance": 3,
+   "detail_tries": 2
+  },
+  {
+   "id": "29abf2fbd182c17d",
+   "url": "https://www.sanyonews.jp/article/2013604?rct=global_kezai_c&kw=83",
+   "title_original": "ユニクロ上海リニューアル 店舗数拡大から選択集中へ",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/0/6/9/5/069515ee24e4089f03dc0d28ff02db95_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-03T18:09:45+00:00",
+   "title_ja": "ユニクロ上海店舗が刷新 出店拡大から選択と集中へ戦略転換",
+   "summary_ja": "ユニクロが中国の上海店舗をリニューアルし、従来の店舗数を増やす拡大路線から「選択と集中」を重視した効率的な展開へと方針を転換しました。重要市場である中国での質的成長に向けた取り組みです。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
    "detail_tries": 1
   },
   {
@@ -741,6 +802,22 @@
    "has_detail": true
   },
   {
+   "id": "dbbf86d667d41440",
+   "url": "https://online.nikkei-cnbc.co.jp/vod/69416",
+   "title_original": "ファーストリテイリング 11月の国内売上高5.3%増 秋冬物の販売伸びる",
+   "source": "日経CNBC online",
+   "image": "https://dc3hn7hly4eqd.cloudfront.net/image/thumb/202612030830.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-02T23:30:00+00:00",
+   "title_ja": "ファーストリテイリングの11月国内売上高は5.3％増　秋冬物が好調",
+   "summary_ja": "ファーストリテイリングが発表した11月の国内売上高は、前年同月比で5.3％増加しました。季節の進行に伴い、秋冬向け商品の販売が順調に伸びたことが増収に貢献しました。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
    "id": "457bfbdbd748d55a",
    "url": "https://www.wsbtv.com/news/local/popular-clothing-brand-uniqlo-opening-first-georgia-stores/CDSUKFPK7BAOLLDJLFZRROZOL4",
    "title_original": "Popular clothing brand Uniqlo opening first Georgia stores",
@@ -793,7 +870,7 @@
    "url": "https://www.tonetoatl.com/2026/12/Uniqlo-Opening-Atlanta-Stores-Lenox-Square-Perimeter-Mall-Georgia.html?m=1",
    "title_original": "[ALERT] Uniqlo Opening Three Atlanta Area Stores in 2027",
    "source": "Tomorrow's News Today - Atlanta",
-   "image": "",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWuxeJcE93elvf1mxCuqtjeRq6dtxbGi9cgzLkC650t16-EEe3oUKo2KNhD88L5cd8hQnLTqmEmhfgcAioJHCouaGnMswe-nN5Ke0JcT1Ro4h9SBU2CEUlcl4OhhbFSLb7zFZJyHzm_Z5B61esapuyS78NYTH_S1VY7fshFgK_jjyKt3zW1ZIifGz7X9qc/w1200-h630-p-k-no-nu/Uniqlo-Atlanta.jpg",
    "lang": "en",
    "region": "global",
    "published": "2026-12-02T20:34:23+00:00",
@@ -819,6 +896,22 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
+  },
+  {
+   "id": "aa6391e254cafa78",
+   "url": "https://www.sanyonews.jp/article/2016309?kw=.wzfa",
+   "title_original": "佐々木蔵之介、ユニクロコーデを披露 京都弁でアピール「ぜひお越しやす」",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/1/d/1/c/1d1c300eddf2ef932153f0d882546eb9_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-02T19:59:54+00:00",
+   "title_ja": "佐々木蔵之介がユニクロコーデを披露、京都弁で来場を呼びかけ",
+   "summary_ja": "俳優の佐々木蔵之介がユニクロのアイテムを取り入れた着こなしを披露した。地元の京都弁を交えて親しみやすく呼びかけを行い、ユニクロの着こなしや魅力をアピールしている。",
+   "category": "広告・タレント",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "50dfaa85b2a4ce76",
@@ -853,6 +946,54 @@
    "has_detail": true
   },
   {
+   "id": "aaeff7bb537cf844",
+   "url": "https://www.sandiegouniontribune.com/2026/12/02/uniqlo-opening-a-third-store-in-san-diego-county",
+   "title_original": "Uniqlo opening a third store in San Diego County",
+   "source": "San Diego Union-Tribune",
+   "image": "https://www.sandiegouniontribune.com/wp-content/uploads/2024/11/sut-l-uniqlo-005.jpg?w=2000&h=1332",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-02T18:37:18+00:00",
+   "title_ja": "ユニクロが米サンディエゴ郡に3店舗目となる新店舗を出店へ",
+   "summary_ja": "米国のサンディエゴ郡において、ユニクロが地域内3店舗目となる新しい店舗を開店することが明らかになった。着実な店舗ネットワークの拡大を現地で進めている。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "495ece5b368e4716",
+   "url": "https://www.cbsnews.com/atlanta/news/uniqlo-opening-georgia-store-metro-atlanta-malls-2027-lenox-square",
+   "title_original": "Japanese clothing brand Uniqlo planning to open 1st Georgia stores at metro Atlanta malls in 2027",
+   "source": "CBS News",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/02/03d5352f-08a9-492d-bf0d-31cb33a3072b/thumbnail/1200x630/951c295c9fcfee1cbb2403e5dea2c863/gettyimages-2298734276.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-02T18:15:00+00:00",
+   "title_ja": "ユニクロが2027年に米ジョージア州へ初出店、アトランタ都市圏に計画",
+   "summary_ja": "日本のアパレルブランドであるユニクロが、2027年に米ジョージア州初となる店舗を開設する計画を進めている。アトランタ都市圏のショッピングモール内に出店する予定だ。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "95ff15dbe0fd025d",
+   "url": "https://chainstoreage.com/uniqlo-reveals-2027-us-store-lineup-here-are-locations",
+   "title_original": "Uniqlo reveals 2027 U.S. store lineup — here are the locations",
+   "source": "Chain Store Age",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-02T15:12:42+00:00",
+   "title_ja": "ユニクロが2027年の全米出店ラインナップと展開地域を発表",
+   "summary_ja": "ユニクロが2027年における全米での店舗展開ラインナップと具体的な出店予定地を公表した。米国市場でのさらなる事業拡大に向け、新店舗のオープン計画を推進している。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
    "id": "1cd853718d814ee5",
    "url": "https://fashionunited.in/news/retail/uniqlo-to-open-nine-us-stores-in-2027-as-expansion-continues/2026120257200",
    "title_original": "Uniqlo to open nine US stores in 2027 as expansion continues",
@@ -867,6 +1008,38 @@
    "brand": "ユニクロ",
    "importance": 4,
    "has_detail": true
+  },
+  {
+   "id": "b0cc61d767eba5f9",
+   "url": "https://www.oregonlive.com/retail/2026/12/uniqlo-will-make-its-oregon-debut-next-year-with-2-portland-area-stores-heres-where.html",
+   "title_original": "Portland's next big retail arrival: Uniqlo is opening 2 locations in 2027",
+   "source": "OregonLive.com",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-02T13:30:00+00:00",
+   "title_ja": "米ポートランドにユニクロが初進出、2027年に2店舗開業",
+   "summary_ja": "米オレゴン州ポートランドで、ユニクロが2027年に2店舗を新たにオープンすることが明らかになった。同地域への本格的な店舗展開として注目を集めている。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "07d28c7eac346cbe",
+   "url": "https://www.forbes.com/sites/pamdanziger/2026/12/02/uniqlo-announces-2027-us-store-openings-to-extend-the-lifewear-philosophy",
+   "title_original": "Uniqlo Announces 2027 U.S. Store Openings To Extend The ‘LifeWear’ Philosophy",
+   "source": "Forbes",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-02T13:00:00+00:00",
+   "title_ja": "ユニクロ、2027年に米国での新規出店を発表し事業を拡大",
+   "summary_ja": "ユニクロは「LifeWear」の哲学をより多くの人に届けるため、2027年に米国で新たな店舗を展開する計画を発表した。現地でのネットワークをさらに強化する。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 5,
+   "detail_tries": 1
   },
   {
    "id": "03b438295aad8871",
@@ -6514,166 +6687,6 @@
    "category": "その他",
    "brand": "ユニクロ",
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "6bdaecdebb2826aa",
-   "url": "https://outoftownblog.com/uniqlo-philippines-shop-win-promo-offers-business-class-tickets-to-tokyo",
-   "title_original": "UNIQLO Philippines Shop & Win Promo Offers Business-Class Tickets to Tokyo",
-   "source": "Out of Town Blog",
-   "image": "https://outoftownblog.com/wp-content/uploads/2026/11/UNIQLO-Philippines-gives-customers-the-chance-to-win-a-business-class-trip-for-two-to-Tokyo-through-its-nationwide-Shop-Win-promotion-in-partnership-with-Philippine-Airlines-from-November-6-to-26.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T09:01:15+00:00",
-   "title_ja": "ユニクロフィリピンが東京行きの航空券が当たる企画を実施",
-   "summary_ja": "ユニクロフィリピンが、東京行きのビジネスクラスの航空券が当たるショッピングプロモーションを開催している。現地での購買意欲を高めるためのキャンペーンとして展開されている。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "bb883d2e6acbbbdc",
-   "url": "https://outoftownblog.com/gh-mall-welcomes-the-christmas-season-with-grand-tree-lighting-ceremony-in-partnership-with-uniqlo",
-   "title_original": "GH Mall Welcomes the Christmas Season with Grand Tree Lighting Ceremony in Partnership with UNIQLO",
-   "source": "Out of Town Blog",
-   "image": "https://outoftownblog.com/wp-content/uploads/2026/11/GH-Mall-Welcomes-the-Christmas-Season-with-Grand-Tree-Lighting-Ceremony-in-Partnership-with-UNIQLO.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T06:15:46+00:00",
-   "title_ja": "GHモールがユニクロと提携し、クリスマスのツリー点灯式を開催",
-   "summary_ja": "GHモールはユニクロとパートナーシップを組み、クリスマスシーズンの到来を告げる盛大なツリー点灯式を開催する。地域の商業施設と連携したクリスマスイベントとして展開される。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "1f84b82129051199",
-   "url": "https://brabonewsph.com/2026/11/06/metro-manila/gh-mall-unveils-dazzling-holiday-celebrations-and-uniqlo-partnership-marking-ortigas-lands-95th-anniversary/?amp=1",
-   "title_original": "GH Mall unveils dazzling holiday celebrations and UNIQLO partnership, marking Ortigas Land's 95th anniversary",
-   "source": "BRABO News",
-   "image": "https://brabonewsph.com/wp-content/uploads/2026/11/GH-Mall-Uniqlo-1.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T06:10:07+00:00",
-   "title_ja": "GHモールがホリデー祝祭とユニクロとの提携を発表",
-   "summary_ja": "オルティガス・ランドの95周年を記念し、GHモールが華やかなホリデーイベントの開催とユニクロとの提携を発表した。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "1d7f02fafff7ccd9",
-   "url": "https://tver.jp/episodes/epu9wusrrd",
-   "title_original": "ニトリやユニクロが「超大型旗艦店」を相次ぎ出店 ネット通販時代にあえて“リアル店舗”へ注力する狙いとは",
-   "source": "TVer",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-06T05:39:53+00:00",
-   "title_ja": "ニトリやユニクロが超大型旗艦店を出店　実店舗へ注力する戦略の狙い",
-   "summary_ja": "ネット通販の利用が広がる中、ユニクロやニトリなどの大手企業が超大型旗艦店を相次ぎ出店している。あえて実店舗での体験価値や展開に注力する経営戦略の目的や狙いについて分析している。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "64f8f48ab4634f14",
-   "url": "https://www.lmaga.jp/news/2026/11/1116870",
-   "title_original": "「ユニクロ京都」オープンで無料配布！京都銘菓を3日間限定で、初日から大盛況",
-   "source": "Lmaga.jp",
-   "image": "https://www.lmaga.jp/wp-content/uploads/2026/11/uniqlokyoto_202611_9.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-06T05:00:00+00:00",
-   "title_ja": "「ユニクロ京都」オープン記念で京都銘菓を3日間限定無料配布",
-   "summary_ja": "「ユニクロ京都」のオープンを記念し、京都銘菓の無料配布が3日間限定で実施され、初日から大きな賑わいを見せました。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "f4e7ed085a0bdaac",
-   "url": "https://news.yahoo.co.jp/articles/14c0d0f5bc88993ca8794f6f8247ea484aa02cce",
-   "title_original": "【きょうから】「ユニクロ京都」オープンで無料配布！京都銘菓を3日間限定で、初日から大盛況（Lmaga.jp）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261106-01116870-lmaga-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-06T05:00:00+00:00",
-   "title_ja": "「ユニクロ京都」が開店し初日から盛況、京都銘菓を3日間限定で無料配布",
-   "summary_ja": "新規店舗「ユニクロ京都」がオープンし、初日から多くの来場者で賑わいを見せています。オープンを記念して、京都の銘菓が3日間の期間限定で無料配布されています。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "9531b3c15335e4a2",
-   "url": "https://news.yahoo.co.jp/articles/5b8d2601cbaf4f7b334129b106ca0f366043e7c2",
-   "title_original": "ユニクロ「100株で配当年9万円」予想！ 2023年から“約3.1倍”ですが、夫は「もっと配当利回りが高い株がある」と言います。“高配当株投資には向かない”のでしょうか？ 配当金・株価の推移も確認（ファイナンシャルフィールド）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261106-00010016-ffield-000-2-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-06T04:50:01+00:00",
-   "title_ja": "ユニクロ株の年間配当予想と推移を解説、高配当株投資としての特徴とは",
-   "summary_ja": "ファーストリテイリング（ユニクロ）の配当金が100株あたり年間9万円と予想されるなか、過去の推移を踏まえて高配当株投資としての特徴や評価について解説しています。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "87a1efbe79b8aef9",
-   "url": "https://news.yahoo.co.jp/articles/44c7ccb5fe0f3719e9c6bc92f110a3eafab90215",
-   "title_original": "「コミックのユーモアを普段着に！」ユニクロのスヌーピーコラボは1990円から！UT6柄・スウェット4柄にUVカットキャップも加えた全11アイテム（LIMO）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261106-00144633-toushin-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-06T04:45:59+00:00",
-   "title_ja": "ユニクロがスヌーピーとのコラボ新作を発売、UTやスウェットなど全11種",
-   "summary_ja": "ユニクロがスヌーピーとコラボレーションした新作アイテムを発売します。UTが6柄、スウェットが4柄、UVカットキャップが加わった全11型を展開し、価格は1990円から提供されます。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "a4e9af2dae94d99d",
-   "url": "https://limo.media/articles/-/144633",
-   "title_original": "「スヌーピー好きへ届け」ユニクロの新作は1990円から！UT・スウェット・UVカットキャップ全11アイテムでコミックのユーモアを楽しめる",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://limo.ismcdn.jp/mwimgs/2/7/1200w/img_276cf465466d4040e13716139da72b4f84391.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-06T04:45:00+00:00",
-   "title_ja": "ユニクロのスヌーピーコラボ新作が登場、UTやキャップなど全11アイテム",
-   "summary_ja": "ユニクロからスヌーピーとコラボした新作コレクションが登場しました。UTやスウェット、UVカットキャップなど全11種類のアイテムが用意され、1990円からの手頃な価格で楽しめるラインナップとなっています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "c93f64cae3e27f57",
-   "url": "https://news.yahoo.co.jp/articles/e535e4e4828c275556523da60d9bf5a75abcc49e",
-   "title_original": "「ユニクロ」グローバル旗艦店が京都にオープン ほぼ全商品取りそろえ 京の文化や魅力発信にも",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261106-00083453-asahibcv-000-2-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-06T04:15:07+00:00",
-   "title_ja": "ユニクロが京都にグローバル旗艦店を開業　ほぼ全商品を揃え文化魅力も発信",
-   "summary_ja": "ユニクロが京都に新たなグローバル旗艦店をオープンしました。店舗ではほぼすべての商品を取り扱うほか、京都の文化や地域の魅力を国内外へ発信する拠点としても活用される取り組みが行われています。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 4,
    "has_detail": true
   }
  ]
