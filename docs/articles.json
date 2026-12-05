@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T14:03:18.139055+09:00",
+ "updated_at": "2026-12-05T23:51:35.840505+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -16,7 +16,6 @@
   "グループ"
  ],
  "sources": [
-  "- PeopleAsia",
   "47NEWS",
   "7NEWS",
   "@DIME アットダイム",
@@ -32,7 +31,6 @@
   "BAILA（バイラ）",
   "Battersea Power Station",
   "Bilyonaryo Business",
-  "Business News Wales",
   "Business Post",
   "BusinessLine",
   "BusinessMirror",
@@ -47,7 +45,6 @@
   "Creative Boom",
   "Daily Hive",
   "Dosya Haber",
-  "Dtimes",
   "Dublin Live",
   "ELLE",
   "ET BrandEquity",
@@ -113,6 +110,7 @@
   "MoneyDigest",
   "Moneycontrol.com",
   "MySA",
+  "NewsBreak: Local News & Alerts",
   "NewsBytes",
   "Newswav",
   "Nikkei Asia",
@@ -226,7 +224,6 @@
   "朝日新聞",
   "東京大学",
   "東洋経済オンライン",
-  "毎日新聞",
   "流通スーパーニュース",
   "流通ニュース",
   "玩具人 TOY PEOPLE",
@@ -234,28 +231,35 @@
   "産経ニュース",
   "福島民友新聞社",
   "繊研新聞",
-  "西日本新聞me",
   "観光経済新聞",
   "訪日ラボ",
+  "超！アニメディア",
   "아시아경제",
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
  "count": 400,
- "detail_count": 239,
+ "detail_count": 236,
  "digest": {
-  "headline": "ユニクロの米国出店計画と欧米売上躍進の3日間",
+  "headline": "ユニクロ欧米売上が中華圏超え、米国の出店計画も続々",
   "points": [
    {
-    "text": "ユニクロは欧米市場での売上が初めて中華圏を超えたほか、2027年に米国やロサンゼルスなどで新規出店を拡大する計画を発表しました。",
+    "text": "ユニクロの欧米市場での売上が初めて中華圏を超えたほか、上海店舗の刷新など中国市場では選択と集中への戦略転換が進められています。",
     "ids": [
      "a7a34d7ebc0df27f",
-     "07d28c7eac346cbe",
-     "2ebd38a34fcfad28"
+     "29abf2fbd182c17d"
     ]
    },
    {
-    "text": "ファーストリテイリングの11月国内売上高は前年同月比5.3％増と秋冬物が好調だった一方、市場の期待を下回ったことで株価が急落しました。",
+    "text": "ユニクロは2027年に向けて、ポートランドやロサンゼルス、サンディエゴ郡、アトランタなど米国の新地域への出店計画を相次いで発表しました。",
+    "ids": [
+     "96c5da09f9da71d7",
+     "2ebd38a34fcfad28",
+     "629524e38ecb6c8f"
+    ]
+   },
+   {
+    "text": "11月の国内売上高は前年同月比5.3％増と秋冬物が好調だった一方、伸びが市場の期待に届かずファーストリテイリングの株価が急落しました。",
     "ids": [
      "2a697ed00a0a46cf",
      "747d84382b00dac1",
@@ -263,25 +267,73 @@
     ]
    },
    {
-    "text": "全世界の店舗でエコバッグ限定配布の「LifeWear Week」が開催され、スヌーピーを描いたUTの新作コレクションも登場しました。",
+    "text": "「50色ソックス」の価格改定中止が発表され単品290円が継続されるほか、全世界での「LifeWear Week」開催やスヌーピーのUTも登場しています。",
     "ids": [
      "e2fafd098edd4a85",
-     "51e782e490c3a42f",
-     "536a8e9ae1b51e6f"
+     "ef9623030b8a0dfd",
+     "51e782e490c3a42f"
     ]
    },
    {
-    "text": "SNSでは、ユニクロ タックワイドパンツがXで34件投稿されるなど話題を集めています。",
+    "text": "SNSではGUのちいかわコラボが206件投稿されるなど話題を集めています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-02T14:09:15.062801+09:00",
-  "generated_at": "2026-12-05T14:09:20.873889+09:00",
+  "from": "2026-12-02T23:58:35.648161+09:00",
+  "generated_at": "2026-12-05T23:58:39.687407+09:00",
   "article_count": 24,
-  "sig": "627a2a4b9f77"
+  "sig": "573f5d14ee4f"
  },
  "items": [
+  {
+   "id": "96b6f31a23bb62ba",
+   "url": "https://www.chiba-tv.com/plus/detail/2026122292026",
+   "title_original": "ハローキティ×ユニクロ「UT」コラボ新作！ “リボン”にフィーチャーした大人かわいい4種発売",
+   "source": "千葉テレビ放送",
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1501887469421593780/origin_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-05T10:04:38+00:00",
+   "title_ja": "ユニクロ「UT」がハローキティとコラボした新作Tシャツ4種を発売",
+   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」から、ハローキティとコラボレーションした新作コレクションが登場した。アイコニックな「リボン」をテーマにしたデザインで、大人向けにかわいく仕上げられた全4種類がラインナップされている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "26624dd810191a7d",
+   "url": "https://cho-animedia.jp/article/img/2026/12/05/65142/1435405.html",
+   "title_original": "スヌーピーがチャーリー・ブラウンにギュッ♡ ユニクロUTに心あたたまるデザインのコレクション登場 1枚目の写真・画像",
+   "source": "超！アニメディア",
+   "image": "https://cho-animedia.jp/imgs/p/6dvNFzanzyYTavc0094pDajPfMG2wsPExcbH/1435405.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-05T08:34:16+00:00",
+   "title_ja": "ユニクロ「UT」にスヌーピーとチャーリー・ブラウンの新作コレクションが登場",
+   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」に、スヌーピーやチャーリー・ブラウンを描いた新作コレクションが登場。温かみのあるデザインのアイテムを展開しています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "b314cdeafbf2f746",
+   "url": "https://www.sanyonews.jp/article/2007198?kw=2024%3Cbr+%2F%3E%E2%80%9D+target%3D%E2%80%9D_blank%E2%80%9D%3Ehttps%3A%2F%2Fwww.sanyonews.jp%2Far",
+   "title_original": "ユニクロの値上げ発表、SNSでさまざまな声「ずっーとお世話になってきました」「値上げのタイミングに企業の考えが出ます」",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/5/8/e/f/58efadc46fddd6d137456e05e12ecd7c_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-05T04:41:19+00:00",
+   "title_ja": "ユニクロの値上げ発表にSNSで反響。価格改定を巡り多様な意見",
+   "summary_ja": "ユニクロが発表した商品の値上げに対し、SNS上で利用者の様々な声が上がっている。長年利用してきたファンからの応援や感謝の意見がある一方、値上げのタイミングや企業の判断に対する様々な考察が投稿されている。",
+   "category": "業績・経営",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "e2fafd098edd4a85",
    "url": "https://news.yahoo.co.jp/articles/190e6afdf913b4edb94ce8378af0337f50a45f03",
@@ -315,6 +367,22 @@
    "has_detail": true
   },
   {
+   "id": "df4003514d10e932",
+   "url": "https://animeanime.jp/article/2026/12/05/105370.html",
+   "title_original": "「ミッフィー」グランティやおばけミッフィーも！ キュートでスタイリッシュなUTコレクションが登場",
+   "source": "アニメ！アニメ！",
+   "image": "https://animeanime.jp/imgs/ogp_f/963333.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-05T03:30:03+00:00",
+   "title_ja": "ユニクロ「UT」からミッフィーの新作コレクションが登場",
+   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」から、ミッフィーをモチーフにした新作コレクションが登場する。おばけミッフィーなどのデザインもラインナップされる。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
    "id": "7a1bdd0ed83228d9",
    "url": "https://hre-net.com/keizai/ryutu/96334",
    "title_original": "「ユニクロ釧路春採店」、2027年1月11日閉店へ",
@@ -344,7 +412,7 @@
    "category": "サステナビリティ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "2ebd38a34fcfad28",
@@ -379,6 +447,22 @@
    "has_detail": true
   },
   {
+   "id": "ef9623030b8a0dfd",
+   "url": "https://www.sanyonews.jp/photo/detail?article_id=2011460",
+   "title_original": "ユニクロ、「50色ソックス」価格改定の“中止”を発表 これまで通り単品290円＆「まとめ買い」4点990円",
+   "source": "山陽新聞",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-04T22:34:10+00:00",
+   "title_ja": "ユニクロが「50色ソックス」の価格改定中止を発表 単品290円を継続",
+   "summary_ja": "ユニクロは「50色ソックス」で予定していた価格改定を取りやめることを発表しました。これにより、今後も従来通り単品290円、まとめ買い割引で4点990円の販売価格がそのまま維持されることになります。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
    "id": "8a67f98417d92fd2",
    "url": "https://www.koin.com/news/portland/japanese-retailer-set-to-open-two-portland-area-stores-in-2027",
    "title_original": "Japanese retailer set to open two Portland-area stores in 2027",
@@ -408,7 +492,7 @@
    "category": "キャンペーン・セール",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "74a811b73886291e",
@@ -1115,6 +1199,22 @@
    "has_detail": true
   },
   {
+   "id": "76e0694c1841dc11",
+   "url": "https://www.newsbreak.com/the-0ml0-333950837/5043457658708-apparel-brand-uniqlo-is-opening-its-first-georgia-stores-here-s-where",
+   "title_original": "Apparel brand Uniqlo is opening its first Georgia stores. Here’s where.",
+   "source": "NewsBreak: Local News & Alerts",
+   "image": "https://dcusoqhsuupgy.cloudfront.net/cover/G4fme000_cover_with_play_icon.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-02T17:15:43+00:00",
+   "title_ja": "ユニクロが米ジョージア州に初出店へ　出店場所を公表",
+   "summary_ja": "アパレルブランドのユニクロが、アメリカ・ジョージア州で初となる新店舗を開設することが決定した。記事では出店が予定されている具体的な場所について詳しく報じている。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
    "id": "3e1d2e11352a1fa4",
    "url": "https://www.bizjournals.com/atlanta/news/2026/12/02/uniqlo-opening-atlanta-stores.html",
    "title_original": "Japanese retail phenom Uniqlo to open three locations in metro Atlanta malls",
@@ -1128,7 +1228,7 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "95ff15dbe0fd025d",
@@ -6584,102 +6684,6 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "915576212c640fd5",
-   "url": "https://www.asahi.com/articles/ASVC430W2VC4UCVL04PM.html",
-   "title_original": "ケイト・ブランシェットが語る難民映画の支援 なぜユニクロと協業か",
-   "source": "朝日新聞",
-   "image": "https://imgopt.asahi.com/ogp/AS20261104003885_comm.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-07T03:00:00+00:00",
-   "title_ja": "俳優のケイト・ブランシェットが語る難民映画支援とユニクロとの協業理由",
-   "summary_ja": "俳優のケイト・ブランシェットがインタビューに応じ、難民支援を目的とした映画への取り組みや、ユニクロとパートナーシップを組んで協業を行う理由や背景について語った。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "a352d3a82ed9ee4b",
-   "url": "https://peopleasia.ph/gh-mall-and-uniqlo-bring-more-magic-and-fun-to-your-christmas-celebration",
-   "title_original": "GH Mall and UNIQLO bring more magic and fun to your Christmas celebration",
-   "source": "- PeopleAsia",
-   "image": "https://peopleasia.ph/wp-content/uploads/2026/11/GH-Mall-Christmas-Tree-Lighting.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-07T01:09:18+00:00",
-   "title_ja": "ユニクロがGHモールと連携しクリスマスキャンペーンを実施",
-   "summary_ja": "ユニクロが海外のショッピングモール「GH Mall」と協力し、クリスマスシーズンを彩る企画を展開する。ホリデーシーズンに向けた特別な体験や催しを提供する。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "7d29eb424f4b615c",
-   "url": "https://www.nishinippon.co.jp/image/1100269",
-   "title_original": "取材に応じるユニクロの現地事業トップ・潘寧氏＝6日、中国・上海（共同） - 日系企業、中国事業を強化 ユニクロは店舗3倍超目標 - 写真・画像(1/2)",
-   "source": "西日本新聞me",
-   "image": "https://www.nishinippon.co.jp/uploads/image/1957052/sns_PN2026110601001965.-.-.CI0003.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-06T22:24:42+00:00",
-   "title_ja": "ユニクロが中国事業を強化へ 店舗数を現在の3倍以上に拡大目標",
-   "summary_ja": "ユニクロの中国事業トップである潘寧氏が6日に上海で取材に応じ、現地事業を強化する考えを示した。今後の成長に向け、店舗数を現在の3倍以上に増やす目標を掲げる。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 5,
-   "detail_tries": 2
-  },
-  {
-   "id": "1fd927016ac06ab4",
-   "url": "https://businessnewswales.com/uniqlo-announces-plans-to-open-first-welsh-store-in-cardiff",
-   "title_original": "UNIQLO Announces Plans to Open First Welsh Store in Cardiff",
-   "source": "Business News Wales",
-   "image": "https://businessnewswales.com/wp-content/uploads/uniqlo-announces-to-open-in-wales-in-autumn-2027-thumbnail.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T22:20:33+00:00",
-   "title_ja": "ユニクロがウェールズ初の店舗をカーディフに出店へ　拡大計画を発表",
-   "summary_ja": "ユニクロは、ウェールズ第1号店となる新店舗をカーディフにオープンする計画を発表しました。同地域への初進出となり、イギリス国内での店舗ネットワーク拡大に向けた取り組みの一環となります。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "95c3317568fda465",
-   "url": "https://dtimes.jp/post-1453107",
-   "title_original": "花刺繍のフリースが主役の冬の散策コレクション！UNIQLO and Cecilie Bahnsen 2026秋冬コレクション",
-   "source": "Dtimes",
-   "image": "https://dtimes.jp/wp-content/uploads/2026/11/dtimes-engine-5e178373f2d2b2b662ff58929a162563-20261106-9471da.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-06T21:22:00+00:00",
-   "title_ja": "ユニクロがセシリー バンセンとの2026年秋冬コレクションを発表 花刺繍のフリースなどを展開",
-   "summary_ja": "ユニクロがセシリー バンセン（Cecilie Bahnsen）との2026年秋冬コラボレーションコレクションを発表しました。お花モチーフの刺繍をあしらったフリース素材のアイテムなど、冬の散策に向けたラインナップが登場します。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "6b3ea10bef5d9e01",
-   "url": "https://mainichi.jp/articles/20261107/ddl/k26/020/162000c",
-   "title_original": "ユニクロ 旗艦店開店 河原町に全国5店舗目 ／京都",
-   "source": "毎日新聞",
-   "image": "https://cdn.mainichi.jp/vol1/2026/11/07/20261107ddlk26020330000p/0c10.jpg?1",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-06T20:05:19+00:00",
-   "title_ja": "京都・河原町にユニクロの旗艦店がオープン",
-   "summary_ja": "京都市の河原町に、ユニクロの新たな旗艦店が開店しました。全国で5店舗目となる大型店舗の開業となります。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 4,
    "detail_tries": 2
   }
  ]
