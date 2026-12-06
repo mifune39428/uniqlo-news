@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T08:35:12.254017+09:00",
+ "updated_at": "2026-12-06T13:43:56.420958+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -212,6 +212,7 @@
   "号外NET 世田谷区",
   "埼玉栄中学・高等学校",
   "宮田理江",
+  "寝屋川つーしん",
   "山陽新聞",
   "日本経済新聞",
   "日経CNBC online",
@@ -237,46 +238,66 @@
   "헤럴드경제"
  ],
  "count": 400,
- "detail_count": 235,
+ "detail_count": 232,
  "digest": {
-  "headline": "ユニクロ、欧米売上が中華圏を上回る躍進と北米出店計画",
+  "headline": "ファーストリテイリングが世界2位へ浮上、欧米売上が中華圏を初めて上回る躍進",
   "points": [
    {
-    "text": "ユニクロの欧米売上が中華圏を初めて上回ったほか、来年以降アメリカのポートランドやロサンゼルスなど各地での出店計画が発表されました。",
+    "text": "ファーストリテイリングが過去最高益を記録し世界2位へ躍進しました。また、欧米市場での売上が初めて中華圏を超えています。",
     "ids": [
      "a7a34d7ebc0df27f",
+     "699ca0141265df0a"
+    ]
+   },
+   {
+    "text": "ユニクロは来年にかけポートランド周辺への出店や、2027年にロサンゼルスやサンディエゴ郡への出店計画を発表し、米国の新地域へ展開します。",
+    "ids": [
      "96c5da09f9da71d7",
-     "2ebd38a34fcfad28"
+     "2ebd38a34fcfad28",
+     "629524e38ecb6c8f"
     ]
    },
    {
-    "text": "国内11月売上高が市場期待に届かずファーストリテイリング株が下落した一方、「50色ソックス」は価格改定中止で290円の継続が発表されました。",
+    "text": "中国の上海店舗をリニューアルし選択と集中へ戦略転換する一方、上海店舗数3倍超への拡大目標も掲げて事業強化を進めています。",
     "ids": [
-     "ef9623030b8a0dfd",
-     "2a697ed00a0a46cf",
-     "747d84382b00dac1"
+     "29abf2fbd182c17d",
+     "6cbd1f2e5f54729e"
     ]
    },
    {
-    "text": "ハローキティのリボンをテーマにした新作UTや、スヌーピーを描いた心温まるコレクションなどのコラボ新商品が続々と登場しています。",
+    "text": "「50色ソックス」で予定していた価格改定を取りやめ、今後も単品290円およびまとめ買い割引の販売価格を維持すると発表しました。",
     "ids": [
-     "3bc8e5dce48e1fd2",
-     "aab03429ed895ac4",
-     "e2fafd098edd4a85"
+     "ef9623030b8a0dfd"
     ]
    },
    {
-    "text": "SNSでは「ユニクロ タックワイドパンツ」が注目を集め、Xで30件の投稿を記録しました。",
+    "text": "SNSでは、ちいかわ GUがXで200件投稿されています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-03T08:41:36.052292+09:00",
-  "generated_at": "2026-12-06T08:41:37.746535+09:00",
+  "from": "2026-12-03T13:50:20.850459+09:00",
+  "generated_at": "2026-12-06T13:50:22.373322+09:00",
   "article_count": 24,
-  "sig": "a75164a1d4f3"
+  "sig": "1f6770a3584b"
  },
  "items": [
+  {
+   "id": "cf02df961da1cf20",
+   "url": "https://news.yahoo.co.jp/articles/37c5f4e8ed65abd56d05f541728fe1de3da53b76",
+   "title_original": "『PEANUTS』×ユニクロ「UT」コラボ新作が明日発売！ “DJ風スヌーピー”などデザイン（クランクイン！）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00195397-crankinn-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-06T02:45:00+00:00",
+   "title_ja": "PEANUTSとコラボしたユニクロのUT新作が明日発売",
+   "summary_ja": "『PEANUTS』とユニクロのグラフィックTシャツブランド「UT」によるコラボレーション新作コレクションが明日発売されます。DJ風にアレンジされたスヌーピーなど、こだわりのデザインが多数登場します。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "3bc8e5dce48e1fd2",
    "url": "https://www.inside-games.jp/article/2026/12/06/192160.html",
@@ -291,7 +312,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "aab03429ed895ac4",
@@ -307,7 +328,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "676e4509a359dee9",
@@ -323,7 +344,7 @@
    "category": "サステナビリティ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "96b6f31a23bb62ba",
@@ -371,7 +392,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "b314cdeafbf2f746",
@@ -580,6 +601,22 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
+  },
+  {
+   "id": "ffbde8108ca72190",
+   "url": "https://www.neyagawa-np.jp/open-close/uniqlo-20261204.html",
+   "title_original": "ビバモール寝屋川の「ユニクロ」が2027年1月11日で閉店",
+   "source": "寝屋川つーしん",
+   "image": "https://www.neyagawa-np.jp/wp-content/uploads/2026/12/PXL_20261204_025931633.MP_.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-04T10:00:00+00:00",
+   "title_ja": "ビバモール寝屋川のユニクロが2027年1月で閉店へ",
+   "summary_ja": "ビバモール寝屋川に出店しているユニクロが、2027年1月11日をもって営業を終了することが明らかになった。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "5c335e963a347380",
@@ -854,6 +891,22 @@
    "detail_tries": 2
   },
   {
+   "id": "6cbd1f2e5f54729e",
+   "url": "https://www.sanyonews.jp/article/2017010?kw=12",
+   "title_original": "日系企業、中国事業を強化 ユニクロは店舗３倍超目標",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/2/5/3/e/253e22e7b26719090f9a50785c36f968_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-03T16:53:18+00:00",
+   "title_ja": "日系企業が中国事業を強化 ユニクロは店舗数3倍超へ",
+   "summary_ja": "中国市場において日系企業の事業強化が進む中、ユニクロは現地での店舗数を現在の3倍以上に拡大する目標を掲げている。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
    "id": "78b25f3149e465d1",
    "url": "https://wwd.com/sourcing-journal/sj-denim/pacsun-uniqlo-look-expand-store-footprints-in-2027-1239476975",
    "title_original": "Pacsun and Uniqlo Look to Expand Store Footprints in 2027",
@@ -932,6 +985,22 @@
    "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
+  },
+  {
+   "id": "699ca0141265df0a",
+   "url": "https://www.sanyonews.jp/photo/detail?article_id=2001848",
+   "title_original": "ファストリ、世界２位へ ユニクロ好調、過去最高益",
+   "source": "山陽新聞",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-03T08:00:00+00:00",
+   "title_ja": "ファーストリテイリングが世界2位へ浮上、過去最高益",
+   "summary_ja": "ユニクロの好調な業績を背景に、ファーストリテイリングが過去最高益を記録し世界2位へ躍進したことを伝えるニュース。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
+   "detail_tries": 1
   },
   {
    "id": "2a697ed00a0a46cf",
@@ -6608,70 +6677,6 @@
    "published": "2026-11-08T08:25:02+00:00",
    "title_ja": "ユニクロから「おさるのジョージ」デザインの子ども向けパジャマが登場",
    "summary_ja": "ユニクロから、人気キャラクター「おさるのジョージ」をモチーフにした子ども向けパジャマコレクションが登場します。服にはジョージのワッペンがあしらわれるなど、可愛らしいデザインが魅力です。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "1f895f74984857a9",
-   "url": "https://nlab.itmedia.co.jp/research/articles/4086650",
-   "title_original": "「これ以外履けないんです」「廃盤は死活問題」 ユニクロの“黒のレギンスパンツ”が復活 「動きやすさとフィット感が最高」「冗談ではなく50枚は買った」の声 | ファッション ねとらぼリサーチ",
-   "source": "ねとらぼ",
-   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2025/08/1754294708_8a24481edccab8172590418d529d9167.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-08T04:40:00+00:00",
-   "title_ja": "ユニクロの「黒レギンスパンツ」が復活、高いフィット感と動きやすさで話題",
-   "summary_ja": "ユニクロで人気の「黒のレギンスパンツ」が再登場し、愛用者から喜びの声が上がっています。優れたフィット感と動きやすさが評価されており、長年愛用するファンを中心に注目を集めています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "a131a2ba684e30aa",
-   "url": "https://news.yahoo.co.jp/articles/a10aec70e6807bdfd9992c5370dd9ab67d544f10?page=2",
-   "title_original": "「10本以上買っています」 ユニクロの“大好評パンツ”がもうすぐ値上げ 「仕事にもゴルフにも使える」「締め付け感が全くなくて最高です」（ねとらぼ）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261107-10176160-it_nlab-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-07T13:20:00+00:00",
-   "title_ja": "ユニクロで人気を集めるパンツが近々値上げへ　愛用者からは惜しむ声も",
-   "summary_ja": "仕事からゴルフまで幅広く活用でき、締め付け感のない履き心地でリピーターも多いユニクロのパンツが、まもなく値上げされる予定です。愛用者からは複数本所有しているという声も上がっており、価格改定に注目が集まっています。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "fd808b5800501287",
-   "url": "https://news.yahoo.co.jp/articles/69689470c46abfbef6cf4b8a988f6f86b15181b8",
-   "title_original": "リボンからハローキティがひょっこり！？ユニクロ新作「サンリオTシャツ」は、遊び心がキュートな全4デザイン。各1990円（LIMO）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261107-00144782-toushin-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-07T11:31:05+00:00",
-   "title_ja": "ユニクロがサンリオ柄の新作Tシャツ全4種を各1990円で発売",
-   "summary_ja": "ユニクロは、サンリオのキャラクターであるハローキティなどをあしらった新作Tシャツ全4デザインを発売する。リボンからキャラクターが顔を覗かせるような遊び心のあるデザインが特徴で、価格は各1990円となっている。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "74de8dba7b529155",
-   "url": "https://news.yahoo.co.jp/articles/f8b757e900db86c5af11b84a4de818bfc4bdc4af",
-   "title_original": "【ユニクロ and セシリー バンセン】2026秋冬は大人可愛いフリースが登場！（＠BAILA）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261107-00010002-baila-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-07T09:50:02+00:00",
-   "title_ja": "ユニクロとセシリー バンセンのコラボより2026年秋冬の新作フリースが登場",
-   "summary_ja": "ユニクロとデザイナーブランド「セシリー バンセン」によるコラボレーションラインから、2026年秋冬の新作アウターとしてフリースアイテムが登場した。大人らしさと可愛らしさを兼ね備えたデザインが特徴となっている。",
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
