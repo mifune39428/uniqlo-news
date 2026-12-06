@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T13:43:56.420958+09:00",
+ "updated_at": "2026-12-06T23:50:50.556521+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -43,6 +43,7 @@
   "Comic Book Resources",
   "ContentGrip",
   "Creative Boom",
+  "DXマガジン",
   "Daily Hive",
   "Dosya Haber",
   "Dublin Live",
@@ -171,7 +172,6 @@
   "Yahoo!ニュース",
   "Your Oregon News",
   "fashion tech news",
-  "hicbc.com",
   "https://connec2.jp/",
   "https://thainow.jp/",
   "https://www.misslobang.com/",
@@ -238,19 +238,18 @@
   "헤럴드경제"
  ],
  "count": 400,
- "detail_count": 232,
+ "detail_count": 231,
  "digest": {
-  "headline": "ファーストリテイリングが世界2位へ浮上、欧米売上が中華圏を初めて上回る躍進",
+  "headline": "ユニクロ欧米売上が中華圏超え＆国内外の出店拡大へ",
   "points": [
    {
-    "text": "ファーストリテイリングが過去最高益を記録し世界2位へ躍進しました。また、欧米市場での売上が初めて中華圏を超えています。",
+    "text": "ユニクロの欧米市場での売上が、かつての安価なイメージを乗り越えて初めて中華圏を超えた。",
     "ids": [
-     "a7a34d7ebc0df27f",
-     "699ca0141265df0a"
+     "a7a34d7ebc0df27f"
     ]
    },
    {
-    "text": "ユニクロは来年にかけポートランド周辺への出店や、2027年にロサンゼルスやサンディエゴ郡への出店計画を発表し、米国の新地域へ展開します。",
+    "text": "ユニクロはアメリカ・ポートランドやロサンゼルスなど、来年以降の海外新店舗の計画を相次いで発表した。",
     "ids": [
      "96c5da09f9da71d7",
      "2ebd38a34fcfad28",
@@ -258,30 +257,79 @@
     ]
    },
    {
-    "text": "中国の上海店舗をリニューアルし選択と集中へ戦略転換する一方、上海店舗数3倍超への拡大目標も掲げて事業強化を進めています。",
-    "ids": [
-     "29abf2fbd182c17d",
-     "6cbd1f2e5f54729e"
-    ]
-   },
-   {
-    "text": "「50色ソックス」で予定していた価格改定を取りやめ、今後も単品290円およびまとめ買い割引の販売価格を維持すると発表しました。",
+    "text": "「50色ソックス」の価格改定中止が発表され、単品290円などの販売価格がそのまま維持されることになった。",
     "ids": [
      "ef9623030b8a0dfd"
     ]
    },
    {
-    "text": "SNSでは、ちいかわ GUがXで200件投稿されています。",
+    "text": "PEANUTSやハローキティなど、スヌーピーやリボンをモチーフにしたUTの新作コレクションが続々と登場している。",
+    "ids": [
+     "cf02df961da1cf20",
+     "3bc8e5dce48e1fd2",
+     "aab03429ed895ac4"
+    ]
+   },
+   {
+    "text": "ユニクロの極暖ヒートテックカシミヤブレンドタートルネックTは、直近7日のレビューが378件増えている。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-03T13:50:20.850459+09:00",
-  "generated_at": "2026-12-06T13:50:22.373322+09:00",
+  "from": "2026-12-04T00:03:26.247699+09:00",
+  "generated_at": "2026-12-07T00:03:28.573154+09:00",
   "article_count": 24,
-  "sig": "1f6770a3584b"
+  "sig": "a5704fe6ae5c"
  },
  "items": [
+  {
+   "id": "cc77832b726f8670",
+   "url": "https://dxmagazine.jp/news/20261206946413",
+   "title_original": "閉店前に注文しても、その日に受け取れない？ ユニクロ「ORDER & PICK」の時間の境目",
+   "source": "DXマガジン",
+   "image": "https://dxmagazine.jp/cp/wp-content/uploads/2024/06/2393438295.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-06T13:15:52+00:00",
+   "title_ja": "ユニクロ「店舗受取」の注文締め切り時間とは　即日受取の注意点",
+   "summary_ja": "ユニクロの「ORDER & PICK」サービスにおいて、店舗閉店の直前などに注文した場合に当日中に商品を受け取れないケースがある。当日受取を希望する際の注文時間の境目や利用時の注意点を整理している。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
+   "id": "b1c38b4dcb46e007",
+   "url": "https://s.inside-games.jp/article/img/2026/12/06/192185/1794778.html",
+   "title_original": "ユニクロから「スヌーピー」の新作UTが発売！スウェットシャツ、UVカットキャップも揃えた全12アイテム 17枚目の写真・画像",
+   "source": "インサイド",
+   "image": "https://www.inside-games.jp/imgs/p/qCesLc4C5kgKEmOgg5jIu28IuwZxBQQDAgEA/1794778.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-06T10:00:03+00:00",
+   "title_ja": "ユニクロから「スヌーピー」の新作UTが登場　全12アイテムを展開",
+   "summary_ja": "ユニクロは「スヌーピー」デザインの新作UTコレクションを発売する。Tシャツのほか、スウェットシャツやUVカットキャップなど全12種類のアイテムをラインナップする。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "cdb164389e07bb87",
+   "url": "https://cho-animedia.jp/article/img/2026/12/06/65167/1436256.html",
+   "title_original": "「PEANUTS×ユニクロ」3Dメガネ姿のスヌーピーがキュート！ クスッと笑えるシーンをチョイスしたUTが12月7日発売 11枚目の写真・画像",
+   "source": "超！アニメディア",
+   "image": "https://cho-animedia.jp/imgs/p/6dvNFzanzyYTavc0094pDajPfMG2wsPExcbH/1436256.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-06T08:48:57+00:00",
+   "title_ja": "ユニクロがスヌーピー描く「PEANUTS」コラボUTを12月7日に発売",
+   "summary_ja": "ユニクロは「PEANUTS」とコラボレーションした新柄UTコレクションを12月7日に発売する。3Dメガネを掛けたスヌーピーなど、ユーモアのあるシーンをあしらったデザインが展開される。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "cf02df961da1cf20",
    "url": "https://news.yahoo.co.jp/articles/37c5f4e8ed65abd56d05f541728fe1de3da53b76",
@@ -296,6 +344,22 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "5ae99d2b93e0fe61",
+   "url": "https://news.yahoo.co.jp/articles/ac47bf6c617ebc6c740ac6276099770eca86ce2d",
+   "title_original": "ユニクロの「外国人モデル」起用がXで議論 米国生まれPも反応「日本人のモデルさんは増やした方がいい」（ENCOUNT）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-01110893-encount-000-5-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-05T23:44:13+00:00",
+   "title_ja": "ユニクロの外国人モデル起用を巡り議論「日本人モデルを増やすべき」との声も",
+   "summary_ja": "ユニクロの広告における外国人モデルの起用について、SNS上で議論が巻き起こっている。海外出身のプロデューサーも反応し、日本向けの広告では日本人モデルの露出を増やすべきだといった意見が出されている。",
+   "category": "広告・タレント",
+   "brand": "ユニクロ",
+   "importance": 2,
    "has_detail": true
   },
   {
@@ -616,7 +680,7 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "5c335e963a347380",
@@ -904,7 +968,7 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "78b25f3149e465d1",
@@ -1000,7 +1064,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 5,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "2a697ed00a0a46cf",
@@ -6617,70 +6681,6 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "154400e6ff656a42",
-   "url": "https://news.yahoo.co.jp/articles/7042215fea29f48143b0ed0cb93f80e667b92f5c/images/000",
-   "title_original": "「3着も買いました」 ユニクロの“大好評ジャケット”が間もなく値上げ 「もう普通のスーツは要らない」「着ていて疲れにくく、スマートに見えます」 (ねとらぼ)",
-   "source": "Yahoo!ニュース",
-   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26nep1KdW1zIaAqjxvl0ootOZubdRG1rHqYwOGhiAHMYib4JtGL-T7JDuhuL5TvAUZKVR-h5SxPwmbMDzW-D261ILR00ZXaNhD45NeOBya4TGze5mH4su2UxtUvxGNWBt7A==",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-08T12:00:00+00:00",
-   "title_ja": "ユニクロの注目ジャケットが値上げ間近 愛用者から高評価",
-   "summary_ja": "ユニクロの評判のジャケットが近く値上げされる見込みとなり、注目を集めています。疲れにくさとスマートな見た目を兼ね備えており、まとめ買いする愛用者も出るなど支持されています。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "a25aec93010bf8d3",
-   "url": "https://hicbc.com/tv/program/?p=238623&s=0x0C18&e=46866&ed=20261107",
-   "title_original": "サタプラ🈑試して！ツナマヨおにぎり★新企画！ユニクロ秋冬アイテムの裏ワザましまし",
-   "source": "hicbc.com",
-   "image": "https://api2.bangumi.org/repix/monomedia/pgmst/207/media/onair/20250927/b034d056-363c-4314-9303-9afeb1b21a14.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-08T10:40:00+00:00",
-   "title_ja": "「サタプラ」でユニクロ秋冬アイテムの活用法や裏ワザを特集",
-   "summary_ja": "テレビ番組「サタプラ」にて、ユニクロの秋冬アイテムを活用する裏ワザが紹介される企画が放送される。ツナマヨおにぎりの検証企画とともに、日常で使える着こなしや商品の裏ワザなどが取り上げられる予定。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "382c1a96c4598218",
-   "url": "https://www.baby-babys.com/entry/uniqlo-sanrio11-er21",
-   "title_original": "可愛さの破壊力エグすぎ…2500円以下は破格！大ヒットの予感！【ユニクロ】サンリオキャラクターズUT11月下旬～発売！",
-   "source": "│BABYDOT（ベイビードット）",
-   "image": "https://www.baby-babys.com/wp-content/uploads/2023/12/IMG_4192.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-08T09:15:45+00:00",
-   "title_ja": "ユニクロ「サンリオキャラクターズUT」が11月下旬より発売決定",
-   "summary_ja": "ユニクロは、サンリオのキャラクターをデザインした新作グラフィックTシャツ「サンリオキャラクターズUT」を11月下旬から発売します。2,500円以下の手頃な価格帯で展開され、コレクションの登場に期待が高まっています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "68c9cff6e9da7cd7",
-   "url": "https://news.yahoo.co.jp/articles/796e70a9cbd7330fc6594fd5b9efb9ad57dcab64",
-   "title_original": "ユニクロの「おさるのジョージ」子ども向けパジャマコレクションが可愛い！服にはジョージをワッペンでデザイン（インサイド）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261108-00000031-isd-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-08T08:25:02+00:00",
-   "title_ja": "ユニクロから「おさるのジョージ」デザインの子ども向けパジャマが登場",
-   "summary_ja": "ユニクロから、人気キャラクター「おさるのジョージ」をモチーフにした子ども向けパジャマコレクションが登場します。服にはジョージのワッペンがあしらわれるなど、可愛らしいデザインが魅力です。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
