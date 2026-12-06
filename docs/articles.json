@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T23:50:50.556521+09:00",
+ "updated_at": "2026-12-07T08:43:04.620689+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -31,6 +31,7 @@
   "BAILA（バイラ）",
   "Battersea Power Station",
   "Bilyonaryo Business",
+  "Bloomberg",
   "Business Post",
   "BusinessLine",
   "BusinessMirror",
@@ -43,6 +44,7 @@
   "Comic Book Resources",
   "ContentGrip",
   "Creative Boom",
+  "DMKsnowboard",
   "DXマガジン",
   "Daily Hive",
   "Dosya Haber",
@@ -100,13 +102,13 @@
   "LIMO | くらしとお金の経済メディア",
   "Lifestyle Asia Hong Kong",
   "LionhearTV",
+  "Liverpool Echo",
   "MEN'S NON-NO WEB",
   "Malay Mail",
   "Manila Bulletin",
   "Mantan Web",
   "MarkHub24",
   "Marketing-Interactive",
-  "Metro Mode",
   "Modaes",
   "MoneyDigest",
   "Moneycontrol.com",
@@ -240,48 +242,91 @@
  "count": 400,
  "detail_count": 231,
  "digest": {
-  "headline": "ユニクロ欧米売上が中華圏超え＆国内外の出店拡大へ",
+  "headline": "ユニクロ欧米売上が中華圏超え＆国内外の新作情報まとめ",
   "points": [
    {
-    "text": "ユニクロの欧米市場での売上が、かつての安価なイメージを乗り越えて初めて中華圏を超えた。",
+    "text": "ユニクロの欧米市場での売上が初めて中華圏を超えました。また、米ポートランドでの2店舗出店やロサンゼルス・サンディエゴでの出店計画も発表されています。",
     "ids": [
-     "a7a34d7ebc0df27f"
-    ]
-   },
-   {
-    "text": "ユニクロはアメリカ・ポートランドやロサンゼルスなど、来年以降の海外新店舗の計画を相次いで発表した。",
-    "ids": [
+     "a7a34d7ebc0df27f",
      "96c5da09f9da71d7",
-     "2ebd38a34fcfad28",
-     "629524e38ecb6c8f"
+     "2ebd38a34fcfad28"
     ]
    },
    {
-    "text": "「50色ソックス」の価格改定中止が発表され、単品290円などの販売価格がそのまま維持されることになった。",
-    "ids": [
-     "ef9623030b8a0dfd"
-    ]
-   },
-   {
-    "text": "PEANUTSやハローキティなど、スヌーピーやリボンをモチーフにしたUTの新作コレクションが続々と登場している。",
+    "text": "PEANUTSやハローキティなどの新作UTが多数登場するほか、ムーミンコラボのベビー肌着やGUのHondaコラボコレクションも発売されています。",
     "ids": [
      "cf02df961da1cf20",
      "3bc8e5dce48e1fd2",
-     "aab03429ed895ac4"
+     "a8cbb922bca3c68c"
     ]
    },
    {
-    "text": "ユニクロの極暖ヒートテックカシミヤブレンドタートルネックTは、直近7日のレビューが378件増えている。",
+    "text": "全世界の店舗で「LifeWear Week」が開催され、「50色ソックス」の価格改定中止により単品290円の価格が維持されることになりました。",
+    "ids": [
+     "ef9623030b8a0dfd",
+     "51e782e490c3a42f"
+    ]
+   },
+   {
+    "text": "SNSでは「GU ちいかわ GU」が話題となり、Xで3日に141件投稿されました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-04T00:03:26.247699+09:00",
-  "generated_at": "2026-12-07T00:03:28.573154+09:00",
+  "from": "2026-12-04T08:48:43.212244+09:00",
+  "generated_at": "2026-12-07T08:48:44.761291+09:00",
   "article_count": 24,
-  "sig": "a5704fe6ae5c"
+  "sig": "4318ba35e952"
  },
  "items": [
+  {
+   "id": "431fc6e3c2f718cc",
+   "url": "https://news.yahoo.co.jp/articles/37ee4b60a89996135c442fca7ab74aa845de884b",
+   "title_original": "ユニクロ、本日発売「ハローキティ」ボクシーTシャツ。刺繍や水玉リボンをアクセントにした大人シンプル全4種（トラベル Watch）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000005-imptrw-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-06T21:00:00+00:00",
+   "title_ja": "ユニクロ、ハローキティのボクシーTシャツを発売",
+   "summary_ja": "ハローキティをデザインした大人向けのシンプルなボクシーTシャツが本日より発売。刺繍や水玉リボンをあしらった全4種が展開される。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "fff816cb4bcbdfce",
+   "url": "https://dmksnowboard.com/ayumu-hirano-autographed-giveaway-uniqlo-2026",
+   "title_original": "平野歩夢の直筆サイン入りクリアファイルが当たる！ユニクロが公式ドキュメンタリー公開記念キャンペーンを実施中",
+   "source": "DMKsnowboard",
+   "image": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/uniqulo-ayumu-insta.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-06T20:42:01+00:00",
+   "title_ja": "平野歩夢のサイン入りファイルが当たるキャンペーン",
+   "summary_ja": "ユニクロは、公式ドキュメンタリーの公開を記念したプレゼントキャンペーンを実施中。平野歩夢選手の直筆サイン入りクリアファイルが抽選で当たる。",
+   "category": "キャンペーン・セール",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "9b55a1a480295a2c",
+   "url": "https://www.liverpoolecho.co.uk/news/martin-lewis-explains-whether-uniqlos-35000265",
+   "title_original": "Martin Lewis explains whether Uniqlo's £2.95 returns fee is legal",
+   "source": "Liverpool Echo",
+   "image": "https://i2-prod.liverpoolecho.co.uk/article35000279.ece/ALTERNATES/s1200d/0_JS422041160.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-06T16:00:00+00:00",
+   "title_ja": "ユニクロの返品手数料の合法性について専門家が解説",
+   "summary_ja": "イギリスにおいて、ユニクロが導入している2.95英ポンドの返品手数料が法的に問題ないかについて、著名な金融専門家が解説を行っている。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "cc77832b726f8670",
    "url": "https://dxmagazine.jp/news/20261206946413",
@@ -296,7 +341,7 @@
    "category": "その他",
    "brand": "ユニクロ",
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "b1c38b4dcb46e007",
@@ -312,7 +357,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "cdb164389e07bb87",
@@ -328,7 +373,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "cf02df961da1cf20",
@@ -523,6 +568,22 @@
    "has_detail": true
   },
   {
+   "id": "630ef021355f9a95",
+   "url": "http://www.excite.co.jp/news/article/Inside_192145",
+   "title_original": "GUの「Honda」コラボがエモい！80～90年代モトクロスレーサーのユニフォームやCRシリーズがモチーフに",
+   "source": "Excite エキサイト",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-05T03:30:00+00:00",
+   "title_ja": "GUが「Honda」とのコラボコレクションを発売",
+   "summary_ja": "GUが「Honda」とコラボレーションした新作コレクションを発表。80〜90年代のモトクロスレーサーのユニフォームやCRシリーズをモチーフにした、レトロでエモーショナルなアイテムが揃う。",
+   "category": "新商品・コラボ",
+   "brand": "GU",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
    "id": "7a1bdd0ed83228d9",
    "url": "https://hre-net.com/keizai/ryutu/96334",
    "title_original": "「ユニクロ釧路春採店」、2027年1月11日閉店へ",
@@ -601,6 +662,22 @@
    "brand": "ユニクロ",
    "importance": 4,
    "detail_tries": 2
+  },
+  {
+   "id": "73b2986de36c7fb9",
+   "url": "https://www.bloomberg.com/billionaires/profiles/tadashi-yanai",
+   "title_original": "Tadashi Yanai",
+   "source": "Bloomberg",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-04T22:02:50+00:00",
+   "title_ja": "ファーストリテイリングの柳井正氏に関する動向",
+   "summary_ja": "ファーストリテイリングの会長兼社長である柳井正氏に関する海外メディアの記事。グローバル展開を牽引する経営者の動向や企業方針に焦点を当てた内容となっている。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "detail_tries": 1
   },
   {
    "id": "8a67f98417d92fd2",
@@ -697,6 +774,22 @@
    "brand": "グループ",
    "importance": 3,
    "detail_tries": 2
+  },
+  {
+   "id": "42abab3ede2cc660",
+   "url": "https://www.sanyonews.jp/article/1945945?rct=oricon_news&kw=2024%3Cbr",
+   "title_original": "「ユニクロJR新大阪店」増床リニューアルを発表 JR西日本・がんこ寿司とのコラボTシャツが登場へ",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/6/8/5/d/685dda143e2735590b970fa9115ce13a_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-04T08:00:00+00:00",
+   "title_ja": "ユニクロJR新大阪店が増床リニューアル、コラボTシャツも登場",
+   "summary_ja": "ユニクロJR新大阪店が増床してリニューアルオープンすることを発表しました。JR西日本やがんこ寿司とのコラボレーションTシャツも販売される予定です。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
   },
   {
    "id": "df9abfe76faa0f84",
@@ -6585,102 +6678,6 @@
    "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
-  },
-  {
-   "id": "99ca8ed6b1207339",
-   "url": "https://metromode.se/en/mode/uniqlo-och-cecilie-bahnsen-slapper-mysig-fleece-for-dam-och-barn",
-   "title_original": "Uniqlo and Cecilie Bahnsen release cosy fleece for women and children",
-   "source": "Metro Mode",
-   "image": "https://metromode.se/files/2026/11/uniqlo-cecilie-bahnsen-fleece-dam-barn-brygga.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T00:00:00+00:00",
-   "title_ja": "ユニクロがセシリー バンセンとコラボ、ウィメンズとキッズのフリースを発売",
-   "summary_ja": "ユニクロがデザイナーブランドのセシリー バンセンとコラボレーションし、ウィメンズおよびキッズ向けの温かいフリースアイテムを発売した。洗練されたデザインと保温性を兼ね備えたコレクションとなっている。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "f4d85235e03e411a",
-   "url": "https://nijimen.kusuguru.co.jp/topics/651714",
-   "title_original": "『おさるのジョージ』のワッペン付きキルトパジャマがユニクロで11月9日発売！BROWN・BLUEの2色、80〜120サイズで登場",
-   "source": "にじめん",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/c37f8b187585420688a2c9164ed9fe39.png",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-08T23:45:36+00:00",
-   "title_ja": "ユニクロから『おさるのジョージ』キルトパジャマが11月9日発売",
-   "summary_ja": "ユニクロは11月9日より、『おさるのジョージ』のワッペンが付いたキルトパジャマを発売する。ブラウンとブルーの2色を取り揃え、80から120までのサイズを展開する。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "ac98e38d69748f1e",
-   "url": "https://www.inside-games.jp/article/2026/11/09/190569.html",
-   "title_original": "「スヌーピー」の新作UTがユニクロから12月中旬に発売！心温まるシーンをデザインした全6種",
-   "source": "インサイド",
-   "image": "https://www.inside-games.jp/imgs/ogp_f/1796465.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-08T22:30:03+00:00",
-   "title_ja": "ユニクロから「スヌーピー」の新作UTが12月中旬に発売、心温まるシーン描いた全6種",
-   "summary_ja": "ユニクロは「スヌーピー」とコラボレーションした新作UTを12月中旬に発売します。作中の心温まるシーンをデザインした商品など、全6種類がラインナップされます。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "0824459de0fcf063",
-   "url": "https://senken.co.jp/posts/fastretailing-261109",
-   "title_original": "《詳報》ファストリ売上高10兆円への打ち手と課題 柳井会長「毎年5000億円伸ばす」",
-   "source": "繊研新聞",
-   "image": "https://senken.co.jp/production/uploads/file_content/file/428578/facebook_IMG_760.JPG",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-08T21:30:00+00:00",
-   "title_ja": "ファーストリテイリングの柳井会長、売上高10兆円に向け毎年5000億円増収を目指す",
-   "summary_ja": "ファーストリテイリングの柳井正会長が、売上高10兆円の達成に向けた具体的な方針と課題について語りました。毎年5000億円規模で業績を伸ばしていく計画を示しています。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 5,
-   "detail_tries": 2
-  },
-  {
-   "id": "6ab5aa94de331909",
-   "url": "https://www.inside-games.jp/article/2026/11/09/190567.html",
-   "title_original": "「サンリオキャラクターズ」新作UTがユニクロに登場！デコレーションシール風デザインのキッズ向け合計7種",
-   "source": "インサイド",
-   "image": "https://www.inside-games.jp/imgs/ogp_f/1798902.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-08T21:25:02+00:00",
-   "title_ja": "ユニクロに「サンリオキャラクターズ」の新作UTが登場、キッズ向け全7種を発売",
-   "summary_ja": "ユニクロから「サンリオキャラクターズ」の新作UTが登場します。デコレーションシール風のデザインを採用したキッズ向け商品で、合計7種類のラインナップが展開される予定です。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "f4b58569a4aa8342",
-   "url": "https://s.inside-games.jp/article/img/2026/11/08/190564/1798922.html",
-   "title_original": "ユニクロで「ムーミン」グッズが12月上旬に展開！ムーミン谷の仲間たちを描いた、愛らしいベビー用ボディスーツ全6種 3枚目の写真・画像",
-   "source": "インサイド",
-   "image": "https://www.inside-games.jp/imgs/p/qCesLc4C5kgKEmOgg5jIu28IuwZxBQQDAgEA/1798922.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-08T13:00:03+00:00",
-   "title_ja": "ユニクロが12月上旬に「ムーミン」コラボのベビー用ボディスーツを発売",
-   "summary_ja": "ユニクロは12月上旬から、「ムーミン」のキャラクターを描いたベビー用ボディスーツ全6種を展開します。ムーミン谷の仲間たちをあしらった愛らしいデザインが特徴の新作アイテムです。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
   }
  ]
 }
