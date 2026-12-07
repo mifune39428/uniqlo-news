@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T08:43:04.620689+09:00",
+ "updated_at": "2026-12-07T14:01:32.182850+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -129,6 +129,7 @@
   "Pokde.Net",
   "Popbee",
   "PropNewsTime",
+  "RAXUS INC.",
   "RBB TODAY",
   "Rafu Shimpo",
   "Retail & Leisure International",
@@ -222,7 +223,6 @@
   "時事ドットコム",
   "時事通信ニュース",
   "月刊陸上競技",
-  "朝日新聞",
   "東京大学",
   "東洋経済オンライン",
   "流通スーパーニュース",
@@ -242,10 +242,10 @@
  "count": 400,
  "detail_count": 231,
  "digest": {
-  "headline": "ユニクロ欧米売上が中華圏超え＆国内外の新作情報まとめ",
+  "headline": "ユニクロの欧米売上が中華圏超え、国内外の店舗展開と新作情報まとめ",
   "points": [
    {
-    "text": "ユニクロの欧米市場での売上が初めて中華圏を超えました。また、米ポートランドでの2店舗出店やロサンゼルス・サンディエゴでの出店計画も発表されています。",
+    "text": "ユニクロの欧米市場での売上が中華圏の売上高を初めて超えたほか、アメリカ・ポートランドやロサンゼルスへの出店計画が明かされました。",
     "ids": [
      "a7a34d7ebc0df27f",
      "96c5da09f9da71d7",
@@ -253,7 +253,13 @@
     ]
    },
    {
-    "text": "PEANUTSやハローキティなどの新作UTが多数登場するほか、ムーミンコラボのベビー肌着やGUのHondaコラボコレクションも発売されています。",
+    "text": "ユニクロの「50色ソックス」は価格改定が中止され、単品290円およびまとめ買い割引がそのまま維持されます。",
+    "ids": [
+     "ef9623030b8a0dfd"
+    ]
+   },
+   {
+    "text": "PEANUTSやハローキティ、ムーミンなどの新作UTやベビー服が続々と登場するほか、GUからはHondaコラボも発売されています。",
     "ids": [
      "cf02df961da1cf20",
      "3bc8e5dce48e1fd2",
@@ -261,22 +267,21 @@
     ]
    },
    {
-    "text": "全世界の店舗で「LifeWear Week」が開催され、「50色ソックス」の価格改定中止により単品290円の価格が維持されることになりました。",
+    "text": "全世界の店舗でエコバッグの限定配布を含む「LifeWear Week」が開催されています。",
     "ids": [
-     "ef9623030b8a0dfd",
      "51e782e490c3a42f"
     ]
    },
    {
-    "text": "SNSでは「GU ちいかわ GU」が話題となり、Xで3日に141件投稿されました。",
+    "text": "SNSでは「GU ちいかわ GU」が継続人気でXで160件投稿されました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-04T08:48:43.212244+09:00",
-  "generated_at": "2026-12-07T08:48:44.761291+09:00",
+  "from": "2026-12-04T14:06:55.328097+09:00",
+  "generated_at": "2026-12-07T14:06:57.237517+09:00",
   "article_count": 24,
-  "sig": "4318ba35e952"
+  "sig": "1b5bcd1c9e9e"
  },
  "items": [
   {
@@ -293,7 +298,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "fff816cb4bcbdfce",
@@ -376,6 +381,22 @@
    "detail_tries": 2
   },
   {
+   "id": "5431bd5d5bb47c6d",
+   "url": "https://s.inside-games.jp/article/img/2026/12/06/192172/1798921.html",
+   "title_original": "ユニクロで「ムーミン」グッズが発売！ムーミン谷の仲間たちを描いた、愛らしいベビー用ボディスーツ全6種 2枚目の写真・画像",
+   "source": "インサイド",
+   "image": "https://www.inside-games.jp/imgs/p/qCesLc4C5kgKEmOgg5jIu28IuwZxBQQDAgEA/1798921.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-06T03:20:02+00:00",
+   "title_ja": "ユニクロからムーミンのベビー用ボディスーツが発売",
+   "summary_ja": "ユニクロにてムーミンのキャラクターたちを描いたベビー用ボディスーツが発売されました。全6種類の愛らしいデザインが展開されています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
    "id": "cf02df961da1cf20",
    "url": "https://news.yahoo.co.jp/articles/37c5f4e8ed65abd56d05f541728fe1de3da53b76",
    "title_original": "『PEANUTS』×ユニクロ「UT」コラボ新作が明日発売！ “DJ風スヌーピー”などデザイン（クランクイン！）",
@@ -389,6 +410,22 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "b109287020874812",
+   "url": "https://ma.raxus.inc/business-review/player-fast-retailing-global-apparel-ma-history",
+   "title_original": "ファーストリテイリング（9983）のセオリーTOBと\", \"J Brand買収・仏法的再生のM&A全史",
+   "source": "RAXUS INC.",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-06T00:00:00+00:00",
+   "title_ja": "ファーストリテイリングのM&A全史と過去の買収劇",
+   "summary_ja": "ファーストリテイリングによるセオリーのTOBやJ Brand買収、法的再生に至るまでのこれまでのM&Aの歴史を振り返る記事です。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 3,
    "has_detail": true
   },
   {
@@ -581,7 +618,7 @@
    "category": "新商品・コラボ",
    "brand": "GU",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "7a1bdd0ed83228d9",
@@ -677,7 +714,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "8a67f98417d92fd2",
@@ -789,7 +826,7 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "df9abfe76faa0f84",
@@ -6646,38 +6683,6 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "9696fc65e14424d8",
-   "url": "https://s.inside-games.jp/article/img/2026/11/09/190586/1798890.html",
-   "title_original": "ユニクロから「ハローキティ」新作UTが12月上旬に登場！「リボン」にフィーチャーした、大人向けのシンプルな4デザイン 4枚目の写真・画像",
-   "source": "インサイド",
-   "image": "https://www.inside-games.jp/imgs/p/qCesLc4C5kgKEmOgg5jIu28IuwZxBQQDAgEA/1798890.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-09T02:15:02+00:00",
-   "title_ja": "ユニクロからハローキティ新作UTが12月上旬発売　リボンモチーフの大人向け4種",
-   "summary_ja": "ユニクロからハローキティの新作UTコレクションが12月上旬に発売されます。リボンにフィーチャーしたデザインが特徴で、大人が着用しやすいシンプルな全4種類が展開されます。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "19c426df68d30953",
-   "url": "https://www.asahi.com/sdgs/article/17029789",
-   "title_original": "女性の物語は時を超えて誰かに届く ユニクロ「stories she tells」 パートナーは東大",
-   "source": "朝日新聞",
-   "image": "https://p0.potaufeu.asahi.com/076d-p/picture/31537966/a7b8d76045bb000a3d9e872d2540a9dd.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-09T00:02:51+00:00",
-   "title_ja": "ユニクロが東大と連携 「stories she tells」を推進",
-   "summary_ja": "ユニクロが東京大学をパートナーに迎え、女性の物語を未来へ届けるプロジェクト「stories she tells」を展開。女性たちの想いや背景にあるストーリーに焦点を当てる企画となっている。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
