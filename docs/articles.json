@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T02:48:55.793293+09:00",
+ "updated_at": "2026-12-08T14:52:43.976434+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -16,6 +16,7 @@
   "グループ"
  ],
  "sources": [
+  "36Kr",
   "47NEWS",
   "7NEWS",
   "@DIME アットダイム",
@@ -94,7 +95,6 @@
   "KISS.ie",
   "KOIN.com",
   "Kids Well-being",
-  "Korea JoongAng Daily",
   "L'Officiel Philippines",
   "LASISA",
   "LEE",
@@ -132,7 +132,6 @@
   "RAXUS INC.",
   "RBB TODAY",
   "Rafu Shimpo",
-  "Retail & Leisure International",
   "Retail Insider",
   "SAYS",
   "SEVENTIE TWO",
@@ -181,6 +180,7 @@
   "madameFIGARO.jp",
   "purplerevolver.com",
   "stylemagazines.com.au",
+  "tmnotizie.com",
   "www.bleague.jp",
   "www.marketscreener.com",
   "│BABYDOT（ベイビードット）",
@@ -242,49 +242,113 @@
  "count": 400,
  "detail_count": 234,
  "digest": {
-  "headline": "ユニクロ欧米売上が中華圏超え、国内も感謝祭で好調",
+  "headline": "ユニクロの11月国内売上は増、京都の旗艦店オープンへ",
   "points": [
    {
-    "text": "ユニクロの欧米市場での売上が、かつての安価なイメージを乗り越えて初めて中華圏を超えました。",
+    "text": "京都にユニクロの新グローバル旗艦店がオープン予定で、西日本初のUNIQLO COFFEEなどが導入されます。",
     "ids": [
-     "a7a34d7ebc0df27f"
+     "34bd4abdcc227779"
     ]
    },
    {
-    "text": "2026年11月度の国内売上は前年同月比5.3％増となり、開催された「感謝祭」でのカシミヤ製品などが好調でした。",
+    "text": "ユニクロの2026年11月度国内売上高は前年同月比5.3％増を記録し、感謝祭のカシミヤ製品等が好調でした。",
     "ids": [
      "3e579d5b0f202a60"
     ]
    },
    {
-    "text": "PEANUTSやハローキティ、ムーミンなどキャラクターとの新作コラボアイテムやUTが続々と登場しています。",
+    "text": "「UNIQLO : C」の2027年春コレクションが発表され、女性向けや男性向けの新作アイテムが登場しています。",
+    "ids": [
+     "39bfb5b0127fdda9",
+     "089809ccd9292731"
+    ]
+   },
+   {
+    "text": "PEANUTS、ハローキティ、ムーミンなどのキャラクターをあしらった新作UTやコラボアイテムが多数発売されています。",
     "ids": [
      "cf02df961da1cf20",
      "3bc8e5dce48e1fd2",
-     "a8cbb922bca3c68c"
+     "aab03429ed895ac4"
     ]
    },
    {
-    "text": "アメリカ・ポートランドやロサンゼルスへの新規出店計画が発表され、海外展開がさらに進められています。",
+    "text": "ユニクロの極暖ヒートテックカシミヤブレンドタートルネックTは、直近7日でレビューが327件増えました。কারীরなレビューや再販の三角ストールも話題です。",
     "ids": [
-     "96c5da09f9da71d7",
-     "2ebd38a34fcfad28"
-    ]
-   },
-   {
-    "text": "GUと「Honda」のコラボコレクションが発売されたほか、SNSでは「GU ちいかわ GU」がXで127件投稿されています。",
-    "ids": [
-     "630ef021355f9a95"
+     "12854adce4bef444"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-05T03:08:42.799723+09:00",
-  "generated_at": "2026-12-08T03:09:05.084631+09:00",
+  "from": "2026-12-05T15:01:55.936562+09:00",
+  "generated_at": "2026-12-08T15:02:07.471940+09:00",
   "article_count": 24,
-  "sig": "df16476a7181"
+  "sig": "30dfdc5595f2"
  },
  "items": [
+  {
+   "id": "d469a6ef00d664f5",
+   "url": "https://eu.36kr.com/en/p/4102817147684361",
+   "title_original": "8:00 1Kr | Uniqlo Responds to VOGUE Styling Challenge Controversy; Yuanji Cloud Dumplings Lists on Hong Kong Stock Exchange; Global Billionaire Count Surpasses 3,000 for the First Time",
+   "source": "36Kr",
+   "image": "https://img.36krcdn.com/hsossms/20261208/v2_d4e1164b5e7a4a749ab2596233740935@1200352198_oswg82784oswg1053oswg495_img_jpg?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-08T00:34:36+00:00",
+   "title_ja": "ユニクロ、VOGUEスタイリング挑戦の物議にコメント",
+   "summary_ja": "ユニクロがVOGUEのスタイリング挑戦企画をめぐる物議について公式に対応を行いました。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "12fdc098899f6387",
+   "url": "https://www.47news.jp/15345272.html",
+   "title_original": "ユニクロなどが手掛ける「服のチカラプロジェクト」 - 県立ろう学校高等部 生徒一丸で奮闘",
+   "source": "47NEWS",
+   "image": "https://img.cf.47news.jp/public/photo/1b941d04115d8cf99de4e844ebbad7de/photo.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-07T23:46:08+00:00",
+   "title_ja": "ユニクロらが手掛ける服のチカラプロジェクトで生徒が奮闘",
+   "summary_ja": "ユニクロなどが取り組む「服のチカラプロジェクト」に県立ろう学校高等部の生徒が一丸となって参加しています。",
+   "category": "サステナビリティ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "34bd4abdcc227779",
+   "url": "https://www.sanyonews.jp/article/1999527?kw=4",
+   "title_original": "ユニクロ、京都に新グローバル旗艦店・概要発表 「UNIQLO COFFEE」西日本初登場、限定施策が多数【一覧】",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/4/e/3/3/4e330d5d8d47ab4d51959d8ae05f1c2d_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-07T21:12:32+00:00",
+   "title_ja": "京都にユニクロの新グローバル旗艦店がオープンへ",
+   "summary_ja": "京都に誕生するユニクロの新しいグローバル旗艦店の概要が発表されました。西日本初となる「UNIQLO COFFEE」の導入をはじめ、様々な限定施策が展開される予定です。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "13a3b9effaca02e6",
+   "url": "https://www.tmnotizie.com/tag/239464532",
+   "title_original": "Kaws Uniqlo Plush - Kaws Artofit",
+   "source": "tmnotizie.com",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-07T20:58:16+00:00",
+   "title_ja": "KAWSとユニクロのコラボぬいぐるみ情報",
+   "summary_ja": "アートトイブランドを取り扱う媒体で、KAWSとユニクロのコラボレーションによるぬいぐるみアイテムに関する話題が取り上げられています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "12854adce4bef444",
    "url": "https://spur.hpplus.jp/beauty/skb/6lbavA",
@@ -331,7 +395,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "3e579d5b0f202a60",
@@ -345,6 +409,22 @@
    "title_ja": "ユニクロの2026年11月度国内売上は5.3％増、感謝祭でカシミヤ製品などが好調",
    "summary_ja": "国内アパレル大手の2026年11月度売上動向によると、ユニクロは前年同月比5.3％増を記録しました。期間中に開催された「感謝祭」セールの後押しにより、カシミヤセーターをはじめとする主力商品が好調な売上を見せました。",
    "category": "業績・経営",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "39bfb5b0127fdda9",
+   "url": "https://metromode.se/en/mode/uniqlo-c-var-2027-ar-har-vara-favoriter-for-henne",
+   "title_original": "UNIQLO: C Spring 2027 is here – our favourites for her",
+   "source": "Metro Mode",
+   "image": "https://metromode.se/files/2026/12/uniqlo-c-2027-dam.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-07T00:00:00+00:00",
+   "title_ja": "「UNIQLO : C」2027年春コレクションが発表",
+   "summary_ja": "ユニクロの人気コラボレーションライン「UNIQLO : C」の2027年春コレクションが登場しました。編集部が注目する女性向けのおすすめアイテムを紹介しています。",
+   "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
    "has_detail": true
@@ -6601,86 +6681,6 @@
    "title_ja": "齋藤飛鳥と塩﨑太智がヒートテックの日PR発表会に登壇",
    "summary_ja": "ユニクロの「ヒートテックの日」PR発表会が開催され、アフレコで親子役に挑戦した齋藤飛鳥とM!LKの塩﨑太智が登場した。",
    "category": "広告・タレント",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "57297ac647455f68",
-   "url": "https://www.tipranks.com/news/company-announcements/fast-retailing-sets-final-dividend-at-jpy-5-3-per-hdr",
-   "title_original": "Fast Retailing Sets Final Dividend at JPY 5.3 per HDR",
-   "source": "TipRanks",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T10:38:24+00:00",
-   "title_ja": "ファーストリテイリングがHDR1株あたり5.3円の期末配当を決定",
-   "summary_ja": "ファーストリテイリングが香港預託証券（HDR）の期末配当金を1株あたり5.3円に決定した。株主への利益還元に関わる決定であり、経営・投資観点から関心を集めている。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "1cec4646a5ac8fd0",
-   "url": "https://www.tipranks.com/news/company-announcements/fast-retailing-sets-net-hdr-dividend-at-hk0-169686",
-   "title_original": "Fast Retailing Sets Net HDR Dividend at HK$0.169686",
-   "source": "TipRanks",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T10:07:32+00:00",
-   "title_ja": "ファーストリテイリング、HDR配当を1株あたり0.169686香港ドルに設定",
-   "summary_ja": "ファーストリテイリングは、香港預託証券（HDR）の配当金を1株あたり0.169686香港ドルに設定したと発表した。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "dbc5e134595ce660",
-   "url": "https://www.koreajoongangdaily.com/lifestyle/fashion-turns-a-new-page-uniqlo-launches-literary-magazine-as-books-become-cool-again/12953745",
-   "title_original": "Fashion turns a new page: Uniqlo launches literary magazine as books become cool again",
-   "source": "Korea JoongAng Daily",
-   "image": "https://image.koreajoongangdaily.com/12953804.jpg?imageId=12953804&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T09:56:31+00:00",
-   "title_ja": "ユニクロが文学雑誌を刊行 ファッションと読書文化を融合",
-   "summary_ja": "ユニクロが本の魅力を再発見する潮流に合わせて新たな文学雑誌を発行した。ファッションと読書を繋ぐ新しいカルチャーの発信を通じて、ブランドのファン層拡大を目指している。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "9315264691c59d7f",
-   "url": "https://www.wwdjapan.com/articles/2543826",
-   "title_original": "「ユニクロ」京都のグローバル旗艦店 地元客・観光客に京都らしさ訴求",
-   "source": "WWDJAPAN",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-09T08:00:00+00:00",
-   "title_ja": "ユニクロの京都グローバル旗艦店、地元客や観光客に向け「京都らしさ」を訴求",
-   "summary_ja": "ユニクロが京都のグローバル旗艦店にて、地元の顧客や訪れる観光客に向けて京都ならではの要素を取り入れた店舗展開を行っている。地域性を活かした取り組みを通じて、国内外の多様な来店客へのアピールを図る。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "26e0a719f55f39ea",
-   "url": "https://www.rli.uk.com/uniqlo-steps-up-singapore-expansion",
-   "title_original": "Uniqlo Steps up Singapore Expansion",
-   "source": "Retail & Leisure International",
-   "image": "https://www.rli.uk.com/wp-content/uploads/2026/11/7b03e52e-d006-4ebe-ba78-69895b5da6f9.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T08:00:00+00:00",
-   "title_ja": "ユニクロがシンガポールでの店舗拡大を加速",
-   "summary_ja": "ユニクロがシンガポールにおける店舗網の拡大をさらに加速させています。東南アジア市場での存在感を高めるため、現地での出店ペースを上げ、事業の成長を図っています。",
-   "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
