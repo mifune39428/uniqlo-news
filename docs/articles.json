@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T14:52:43.976434+09:00",
+ "updated_at": "2026-12-09T02:23:56.493372+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -133,6 +133,7 @@
   "RBB TODAY",
   "Rafu Shimpo",
   "Retail Insider",
+  "Retail4growth",
   "SAYS",
   "SEVENTIE TWO",
   "SPUR（シュプール）",
@@ -151,6 +152,7 @@
   "The Economic Times",
   "The Journal",
   "The Korea Daily",
+  "The Manila Times",
   "The Sole Supplier",
   "The Times of India",
   "TheBusinessDesk.com",
@@ -185,6 +187,7 @@
   "www.marketscreener.com",
   "│BABYDOT（ベイビードット）",
   "いわき民報社",
+  "ぐんぐるブログ",
   "にじめん",
   "ねとらぼ",
   "ぴあエンタメ情報",
@@ -197,7 +200,6 @@
   "ゴゴ通信",
   "サッカーキング",
   "スポーツナビ",
-  "ダイヤモンド・チェーンストア",
   "ナタリー",
   "ハフポスト",
   "バスケットボールキング",
@@ -221,7 +223,6 @@
   "日経CNBC online",
   "日経ビジネス電子版",
   "時事ドットコム",
-  "時事通信ニュース",
   "月刊陸上競技",
   "東京大学",
   "東洋経済オンライン",
@@ -242,49 +243,90 @@
  "count": 400,
  "detail_count": 234,
  "digest": {
-  "headline": "ユニクロの11月国内売上は増、京都の旗艦店オープンへ",
+  "headline": "ユニクロ新旗艦店や11月売上好調、スヌーピーUTも続々登場",
   "points": [
    {
-    "text": "京都にユニクロの新グローバル旗艦店がオープン予定で、西日本初のUNIQLO COFFEEなどが導入されます。",
+    "text": "京都に西日本初「UNIQLO COFFEE」導入の新グローバル旗艦店オープンが発表され、インド・ベンガルールにも4号店が開業しました。",
     "ids": [
-     "34bd4abdcc227779"
+     "34bd4abdcc227779",
+     "f94967ca72a2f038"
     ]
    },
    {
-    "text": "ユニクロの2026年11月度国内売上高は前年同月比5.3％増を記録し、感謝祭のカシミヤ製品等が好調でした。",
+    "text": "2026年11月度の国内売上は感謝祭でのカシミヤ製品などが好調で前年同月比5.3％増となり、千葉の流山おおたかの森S.C.にはGU新店舗もオープンします。",
     "ids": [
-     "3e579d5b0f202a60"
+     "3e579d5b0f202a60",
+     "f483dcbc5100adee"
     ]
    },
    {
-    "text": "「UNIQLO : C」の2027年春コレクションが発表され、女性向けや男性向けの新作アイテムが登場しています。",
+    "text": "「UNIQLO : C」2027年春コレクションの男女向けアイテムが発表されたほか、スヌーピーなどのPEANUTSやハローキティの新作UTが多数発売されました。",
     "ids": [
      "39bfb5b0127fdda9",
-     "089809ccd9292731"
-    ]
-   },
-   {
-    "text": "PEANUTS、ハローキティ、ムーミンなどのキャラクターをあしらった新作UTやコラボアイテムが多数発売されています。",
-    "ids": [
      "cf02df961da1cf20",
-     "3bc8e5dce48e1fd2",
-     "aab03429ed895ac4"
+     "3bc8e5dce48e1fd2"
     ]
    },
    {
-    "text": "ユニクロの極暖ヒートテックカシミヤブレンドタートルネックTは、直近7日でレビューが327件増えました。কারীরなレビューや再販の三角ストールも話題です。",
-    "ids": [
-     "12854adce4bef444"
-    ]
+    "text": "SNSでGUのちいかわコラボが113件投稿されるなど話題を集め、ウィメンズの極暖ヒートテックカシミヤブレンドタートルネックTはレビューが7日で298件増えました。",
+    "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-05T15:01:55.936562+09:00",
-  "generated_at": "2026-12-08T15:02:07.471940+09:00",
+  "from": "2026-12-06T02:33:00.902350+09:00",
+  "generated_at": "2026-12-09T02:35:50.201691+09:00",
   "article_count": 24,
-  "sig": "30dfdc5595f2"
+  "sig": "b182b0d34f27"
  },
  "items": [
+  {
+   "id": "f94021719245de42",
+   "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/uniqlo-gives-more-filipinos-chance-to-fly-business-class-to-japan/2485593",
+   "title_original": "Uniqlo gives more Filipinos chance to fly business class to Japan",
+   "source": "The Manila Times",
+   "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-08T16:02:00+00:00",
+   "title_ja": "ユニクロ、フィリピンで日本行きビジネスクラス航空券が当たるキャンペーンを実施",
+   "summary_ja": "ユニクロがフィリピンにおいて、利用客を対象に日本へビジネスクラスで渡航できる機会を提供するキャンペーンを開始した。現地で日本への旅行機会を提供する取り組みとして展開されている。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "f483dcbc5100adee",
+   "url": "https://www.gummaumaimono.info/entry/2026/12/08/222605",
+   "title_original": "【新店】GU 流山おおたかの森S.C.店が誕生へ｜流山市内初のジーユー、ユニクロと2ブランドが揃う",
+   "source": "ぐんぐるブログ",
+   "image": "https://cdn.image.st-hatena.com/image/scale/c93f96151ac51a22c1d9940a28c092a86f6c00be/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgumma_umaimono%2F20261208%2F20261208222429.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-08T13:26:05+00:00",
+   "title_ja": "流山市初の「GU 流山おおたかの森S.C.店」がオープンへ",
+   "summary_ja": "千葉県流山市の商業施設「流山おおたかの森S.C.」に、市内初となる「GU」の新店舗が開業する。既存のユニクロと合わせて同施設内に2ブランドが揃うことになる。",
+   "category": "店舗・出店",
+   "brand": "GU",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "f94967ca72a2f038",
+   "url": "https://www.retail4growth.com/news/uniqlo-opens-fourth-store-in-bengaluru-8301",
+   "title_original": "UNIQLO opens fourth store in Bengaluru",
+   "source": "Retail4growth",
+   "image": "https://www.retail4growth.com/public/thumbs/news/2026/12/8301/R4G_Thumbnail_780x480_Uniqloo_440_851.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-08T08:46:54+00:00",
+   "title_ja": "ユニクロがインドのベンガルールに4号店をオープン",
+   "summary_ja": "ユニクロがインドの都市ベンガルールに、同エリアで4店舗目となる新店をオープンしました。現地での店舗網を順調に拡大しており、地域のお客さまに向けたブランド展開をさらに進めています。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "d469a6ef00d664f5",
    "url": "https://eu.36kr.com/en/p/4102817147684361",
@@ -315,7 +357,7 @@
    "category": "サステナビリティ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "34bd4abdcc227779",
@@ -331,7 +373,7 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "13a3b9effaca02e6",
@@ -347,7 +389,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "12854adce4bef444",
@@ -6635,54 +6677,6 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "36e22ea22483e89e",
-   "url": "https://diamond-rm.net/store/newstorereport/562989",
-   "title_original": "なぜ京都・河原町なのか。ユニクロ「新・グローバル旗艦店」のしたたかなねらい",
-   "source": "ダイヤモンド・チェーンストア",
-   "image": "https://diamond-rm.imgix.net/wp-content/uploads/2026/11/1ef3ddeff6b0d1d2f8bdb1fb58087827-3.jpg?auto=format%2Ccompress&ixlib=php-3.3.0",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-09T20:06:39+00:00",
-   "title_ja": "京都・河原町にオープンしたユニクロ「新・グローバル旗艦店」の狙い",
-   "summary_ja": "ユニクロが京都の河原町エリアにオープンした「新・グローバル旗艦店」について、なぜこの場所を選んだのか、その背景にある企業側のねらいや店舗戦略を詳細に分析・解説する。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "9d0c307bdfd7e284",
-   "url": "https://spur.hpplus.jp/fashion/wear/2026-11-09-tw4RTQ",
-   "title_original": "【ユニクロ×セシリー バンセン】再コラボの新作を全型試着！毎日着たいアウターから注目アイテムまで本音レビュー",
-   "source": "SPUR（シュプール）",
-   "image": "https://img-spur.hpplus.jp/image/cb/cb0b586e-bc51-41ff-8631-3857474d171e-1200x629.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-09T13:30:00+00:00",
-   "title_ja": "ユニクロとセシリー バンセンの再コラボ新作が登場 全型試着レビュー公開",
-   "summary_ja": "ユニクロとセシリー バンセンによる再コラボレーションの新作コレクションが登場した。注目を集めるアウターをはじめとする全型アイテムを実際に試着し、仕上がりや着用感を詳しくレビューしている。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "f19c305ddf73701b",
-   "url": "https://sp.m.jiji.com/movie/show/14130",
-   "title_original": "齋藤飛鳥、M!LK塩﨑太智のハイテンションに爆笑 「めっちゃ声がデカいんですね」 アフレコで親子役に挑戦、ユニクロ「ヒートテックの日」PR発表会",
-   "source": "時事通信ニュース",
-   "image": "https://i.ytimg.com/vi/g1wZ6P_pRmY/hqdefault.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-09T12:58:40+00:00",
-   "title_ja": "齋藤飛鳥と塩﨑太智がヒートテックの日PR発表会に登壇",
-   "summary_ja": "ユニクロの「ヒートテックの日」PR発表会が開催され、アフレコで親子役に挑戦した齋藤飛鳥とM!LKの塩﨑太智が登場した。",
-   "category": "広告・タレント",
-   "brand": "ユニクロ",
-   "importance": 3,
    "has_detail": true
   }
  ]
