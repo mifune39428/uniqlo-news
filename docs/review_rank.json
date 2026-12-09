@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T02:28:31.494106+09:00",
+ "updated_at": "2026-12-09T12:02:38.628973+09:00",
  "criteria": {
   "title": "レビュー人気の判断基準",
   "formula": "点数 ＝ 直近7日のレビュー増加数 × 勢い ＋ 見出しに出た回数 × 5",
@@ -19,7 +19,7 @@
  ],
  "history_since": "2026-09-19",
  "history_days": 17,
- "catalog_size": 2945,
+ "catalog_size": 2968,
  "count": 65,
  "items": [
   {
@@ -492,15 +492,20 @@
    "reviews7": 113,
    "capped": false,
    "prev7": 175,
-   "mentions7": 1,
+   "mentions7": 2,
    "mention_titles": [
+    {
+     "t": "【3990円→2990円】ユニクロの“フリースジャケット”を実際に着てみると……「ロンTに羽織るだけであたたかい」「このお値段でこのあたたかさ。最高です！」（ねとらぼ）",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/523c03412ead6b76b8594a31385c3ebe05a94c76"
+    },
     {
      "t": "「満員電車の中でも汗をかかないで快適」 ユニクロ×JW ANDERSONの“フリースジャケット”が5990円→4990円に！ 「ワンランク上のフリース」「外出着として十分に見栄えする」の声（ねとらぼ）",
      "s": "Yahoo!ニュース",
      "u": "https://news.yahoo.co.jp/articles/78a99d7dbe359841fcc4ab0befda8b6b4bfb2197"
     }
    ],
-   "score": 123,
+   "score": 128,
    "momentum": 1.04,
    "new": false,
    "rising": false
@@ -813,8 +818,32 @@
    "rising": false
   },
   {
-   "key": "GU:E360706-000",
+   "key": "GU:E361641-002",
    "rank": 32,
+   "brand": "GU",
+   "name": "マシュマロフィールラウンジセット CHIIKAWA",
+   "genders": [
+    "ウィメンズ"
+   ],
+   "price": 3990,
+   "promo": null,
+   "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/361641002/item/jpgoods_50_361641002_3x4.jpg",
+   "url": "https://www.gu-global.com/jp/ja/products/E361641-002/00?colorDisplayCode=50",
+   "rating": 4.5,
+   "reviews": 54,
+   "reviews7": 29,
+   "capped": false,
+   "prev7": 18,
+   "mentions7": 0,
+   "mention_titles": [],
+   "score": 60,
+   "momentum": 2.07,
+   "new": false,
+   "rising": false
+  },
+  {
+   "key": "GU:E360706-000",
+   "rank": 33,
    "brand": "GU",
    "name": "フリースラウンジセット(長袖＆ロングパンツ)",
    "genders": [
@@ -839,7 +868,7 @@
   },
   {
    "key": "GU:E360547-000",
-   "rank": 33,
+   "rank": 34,
    "brand": "GU",
    "name": "パフィータッチニットオーバーサイズハイネックセーター",
    "genders": [
@@ -863,7 +892,7 @@
   },
   {
    "key": "GU:E360522-000",
-   "rank": 34,
+   "rank": 35,
    "brand": "GU",
    "name": "ヘビーウェイトスウェットジョガーパンツ",
    "genders": [
@@ -888,7 +917,7 @@
   },
   {
    "key": "UQ:E478123-000",
-   "rank": 35,
+   "rank": 36,
    "brand": "ユニクロ",
    "name": "パフテックウォッシャブルパーカ",
    "genders": [
@@ -907,30 +936,6 @@
    "mention_titles": [],
    "score": 54,
    "momentum": 1.12,
-   "new": false,
-   "rising": false
-  },
-  {
-   "key": "GU:E360897-000",
-   "rank": 36,
-   "brand": "GU",
-   "name": "パッファーボストンバッグ",
-   "genders": [
-    "ウィメンズ"
-   ],
-   "price": 1990,
-   "promo": 1990,
-   "image": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360897/item/goods_00_360897_3x4.jpg",
-   "url": "https://www.gu-global.com/jp/ja/products/E360897-000/00?colorDisplayCode=00",
-   "rating": 4.6,
-   "reviews": 281,
-   "reviews7": 41,
-   "capped": false,
-   "prev7": 21,
-   "mentions7": 0,
-   "mention_titles": [],
-   "score": 53,
-   "momentum": 1.29,
    "new": false,
    "rising": false
   },

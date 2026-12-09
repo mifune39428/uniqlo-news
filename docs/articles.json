@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T02:23:56.493372+09:00",
+ "updated_at": "2026-12-09T11:59:57.970857+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -146,7 +146,6 @@
   "THE FIRST TIMES",
   "THE MAGIC RAIN",
   "TRILL",
-  "TRP | The Rakyat Post",
   "The Business Journals",
   "The Courier Mail",
   "The Economic Times",
@@ -172,6 +171,7 @@
   "WhatNow",
   "Who What Wear",
   "Wisevoter",
+  "Yahoo",
   "Yahoo Life UK",
   "Yahoo!ニュース",
   "Your Oregon News",
@@ -196,6 +196,7 @@
   "インサイド",
   "ウォーカープラス",
   "オリコンニュース",
+  "クーリエ・ジャポン",
   "コラボカフェ",
   "ゴゴ通信",
   "サッカーキング",
@@ -214,7 +215,6 @@
   "企業家倶楽部",
   "信濃毎日新聞デジタル",
   "千葉テレビ放送",
-  "号外NET 世田谷区",
   "埼玉栄中学・高等学校",
   "宮田理江",
   "寝屋川つーしん",
@@ -227,7 +227,6 @@
   "東京大学",
   "東洋経済オンライン",
   "流通スーパーニュース",
-  "流通ニュース",
   "玩具人 TOY PEOPLE",
   "環境ビジネスオンライン",
   "産経ニュース",
@@ -243,42 +242,144 @@
  "count": 400,
  "detail_count": 234,
  "digest": {
-  "headline": "ユニクロ新旗艦店や11月売上好調、スヌーピーUTも続々登場",
+  "headline": "ユニクロのセオリー新作やポケモンUT発表、京都の新旗艦店情報まとめ",
   "points": [
    {
-    "text": "京都に西日本初「UNIQLO COFFEE」導入の新グローバル旗艦店オープンが発表され、インド・ベンガルールにも4号店が開業しました。",
+    "text": "ユニクロはセオリーとの新作コラボダウン2型を1月1日に発売するほか、2027年春の「UNIQLO : C」コレクションも発表されました。",
+    "ids": [
+     "0b8a03045e8c7568",
+     "39bfb5b0127fdda9"
+    ]
+   },
+   {
+    "text": "京都に西日本初の「UNIQLO COFFEE」を導入する新しいグローバル旗艦店がオープンするほか、インドやフィリピンなど海外展開も進んでいます。",
     "ids": [
      "34bd4abdcc227779",
+     "f94021719245de42",
      "f94967ca72a2f038"
     ]
    },
    {
-    "text": "2026年11月度の国内売上は感謝祭でのカシミヤ製品などが好調で前年同月比5.3％増となり、千葉の流山おおたかの森S.C.にはGU新店舗もオープンします。",
+    "text": "2026年11月度の国内売上高は前年同月比5.3％増を記録し、期間中に開催された「感謝祭」のカシミヤ製品などが好調な結果となりました。",
     "ids": [
-     "3e579d5b0f202a60",
-     "f483dcbc5100adee"
+     "3e579d5b0f202a60"
     ]
    },
    {
-    "text": "「UNIQLO : C」2027年春コレクションの男女向けアイテムが発表されたほか、スヌーピーなどのPEANUTSやハローキティの新作UTが多数発売されました。",
+    "text": "ポケモンをテーマにした新作UTコレクションが2027年4月に発売決定したほか、スヌーピーなどの新作アイテムも続々と登場しています。",
     "ids": [
-     "39bfb5b0127fdda9",
-     "cf02df961da1cf20",
-     "3bc8e5dce48e1fd2"
+     "f40b8ef536354408",
+     "f29eea1470d84a65"
     ]
    },
    {
-    "text": "SNSでGUのちいかわコラボが113件投稿されるなど話題を集め、ウィメンズの極暖ヒートテックカシミヤブレンドタートルネックTはレビューが7日で298件増えました。",
+    "text": "SNSでは「ユニクロ ポケモン UT」が急上昇し、Xで15件の投稿がありました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-06T02:33:00.902350+09:00",
-  "generated_at": "2026-12-09T02:35:50.201691+09:00",
+  "from": "2026-12-06T12:06:29.258039+09:00",
+  "generated_at": "2026-12-09T12:06:30.663042+09:00",
   "article_count": 24,
-  "sig": "b182b0d34f27"
+  "sig": "cb86d6195a99"
  },
  "items": [
+  {
+   "id": "6ef45de8e6c4fc90",
+   "url": "https://news.yahoo.co.jp/articles/701fc54917dbd13a0e17f7807564b240719eb42e",
+   "title_original": "「絶対買う！」ユニクロ×ポケモンの新作ラインナップに「デザインよすぎんか」「かわいすぎる」とファン反響（マグミクス）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00389594-magmix-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-09T02:50:00+00:00",
+   "title_ja": "ユニクロとポケモンの新作コラボ発表にファンの反響相次ぐ",
+   "summary_ja": "ユニクロがポケモンとの新作コラボラインナップを発表し、ファンからデザインや可愛さを評価する反響が集まっています。新作コレクションの登場に期待が高まっています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "0b8a03045e8c7568",
+   "url": "https://news.yahoo.co.jp/articles/97cfa2208913fbd79f48db3ca0c32f9613af88a0",
+   "title_original": "ユニクロ×セオリー、新作コラボダウン2型を1月1日発売。防風・撥水と美しい光沢を両立、都会の洗練デザインに（トラベル Watch）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00000011-imptrw-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-09T02:43:00+00:00",
+   "title_ja": "ユニクロがセオリーとの新作コラボダウン2型を1月1日に発売",
+   "summary_ja": "ユニクロがセオリーとの新作コラボダウン2型を1月1日に発売します。防風性と撥水性を備え、美しい光沢と洗練された都会的なデザインを兼ね備えた注目の防寒アウターです。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "f40b8ef536354408",
+   "url": "http://www.excite.co.jp/news/article/game_watch_1503212424012513869",
+   "title_original": "ユニクロ「UT」×「ポケモン」新コレクションが2027年4月に発売決定ポケモンたちの生態や魅力をテーマにしたグラフィックTシャツが登場",
+   "source": "Excite エキサイト",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-09T01:49:00+00:00",
+   "title_ja": "ユニクロUTとポケモンの新作が2027年4月に発売決定",
+   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」とポケモンの新コレクションが、2027年4月に発売決定しました。ポケモンの生態や魅力をテーマにしたデザインのTシャツがラインナップされます。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "a779c5693ffa3157",
+   "url": "https://news.yahoo.co.jp/articles/d5674a3cfbbce44812155889d8ac52a39018a3fa",
+   "title_original": "ユニクロから『ポケモン』新作UTが4月下旬発売！図鑑みたいなイーブイの進化図、暗闇から覗くゲンガーなど“生態調査・研究”テーマの全10デザイン（インサイド）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00000010-isd-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-09T01:15:02+00:00",
+   "title_ja": "ユニクロ『ポケモン』新作UTが4月下旬発売「生態調査・研究」テーマの全10柄",
+   "summary_ja": "ユニクロは、「ポケモン」の生態調査や研究をテーマにした新作UTを4月下旬に発売する。イーブイの進化図やゲンガーなどが描かれた全10種類のデザインがラインナップされる。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "1963fd54d11156c7",
+   "url": "https://essential-japan.com/news/uniqlo-reveals-first-look-at-new-pokemon-ut-collection-arriving-april-2027",
+   "title_original": "UNIQLO Reveals First Look at New Pokémon UT Collection Arriving April 2027",
+   "source": "Essential Japan",
+   "image": "https://cdn.essential-japan.com/wp-content/uploads/2026/12/Uniqlo-x-Pokemon-UT-Apr-2027-Collection-0.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-09T00:58:00+00:00",
+   "title_ja": "ユニクロが2027年4月発売の「ポケモン」新作UTコレクションを初公開",
+   "summary_ja": "ユニクロは、2027年4月に発売を予定している「ポケモン」との新しいUTコレクションの情報を初めて公開した。人気キャラクターをデザインした新たなTシャツシリーズが登場する。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "50c314a2cd95afd9",
+   "url": "https://courrier.jp/news/archives/467712",
+   "title_original": "なぜ世界的デザイナーは高級ブランドを去り、ユニクロを選んだのか | シンプルな服づくりに秘められた哲学",
+   "source": "クーリエ・ジャポン",
+   "image": "https://courrier.jp/media/2026/12/05025513/GettyImages-2248010356-e1796374617460-1600x900.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-08T21:50:59+00:00",
+   "title_ja": "世界的デザイナーが高級メゾンを離れユニクロを選ぶ理由",
+   "summary_ja": "多くの有名デザイナーが高級ブランドからユニクロへと活動の場を移している背景や、同社のシンプルな服作りに込められた哲学について迫る記事です。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "f94021719245de42",
    "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/uniqlo-gives-more-filipinos-chance-to-fly-business-class-to-japan/2485593",
@@ -390,6 +491,22 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
+  },
+  {
+   "id": "75db11d22a21dc90",
+   "url": "https://shopping.yahoo.com/style/clothing/articles/uniqlo-affordable-riff-steve-mcqueen-174315988.html",
+   "title_original": "Uniqlo’s Affordable Riff on Steve McQueen’s Go-To Jacket Gets a Heritage Update at No Extra Charge",
+   "source": "Yahoo",
+   "image": "https://s.yimg.com/lo/mysterio/api/f302745c27a5a20cc463a646a061031f5c3b2ab1002cbbb558294b7dafe43c46/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgear_patrol_593%2Fc978326e4fdf87937e7ca40435fd8d87.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-07T17:43:15+00:00",
+   "title_ja": "スティーブ・マックイーン愛用ジャケットのユニクロ版が登場",
+   "summary_ja": "映画俳優スティーブ・マックイーンが愛用したジャケットに着想を得たユニクロのアウターが、価格据え置きのままヘリテージ仕様へとアップデートされます。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "12854adce4bef444",
@@ -6566,118 +6683,6 @@
    "brand": "ユニクロ",
    "importance": 2,
    "detail_tries": 2
-  },
-  {
-   "id": "aefee61537bc5a80",
-   "url": "https://www.therakyatpost.com/fun/2026/11/10/meet-pikachu-at-uniqlo-the-exchange-trx-this-13-and-14-november",
-   "title_original": "Meet Pikachu At UNIQLO The Exchange TRX This 13 And 14 November",
-   "source": "TRP | The Rakyat Post",
-   "image": "https://www.therakyatpost.com/wp-content/uploads/2026/11/pikachu_meet_greet_cover.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T03:54:31+00:00",
-   "title_ja": "ユニクロ The Exchange TRX店で11月13日・14日にピカチュウイベント開催",
-   "summary_ja": "マレーシアの店舗「ユニクロ The Exchange TRX」にて、11月13日と14日の2日間にわたり、ピカチュウに会えるスペシャルイベントが開催されることが発表された。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "2c04b67ed7a148f2",
-   "url": "https://www.ryutsuu.biz/sales/s111041.html",
-   "title_original": "カジュアル衣料4社／10月の既存店売上高はユニクロ5.5％減、しまむら4.0％増",
-   "source": "流通ニュース",
-   "image": "https://www.ryutsuu.biz/common/img/cat-sales.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-10T03:00:01+00:00",
-   "title_ja": "カジュアル衣料4社 10月売上高 ユニクロ5.5%減",
-   "summary_ja": "カジュアル衣料主要4社の10月既存店売上高が発表され、ユニクロは前年同月比5.5%の減少となりました。",
-   "category": "業績・経営",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "ef5aff10aed2350f",
-   "url": "https://newswav.com/article/pok%C3%A9mon-fans-meet-pikachu-and-grab-the-exclusive-utme-at-uniqlo-trx-A2611_j7i4b1",
-   "title_original": "Pokémon Fans, Meet Pikachu and Grab The Exclusive UTme at UNIQLO TRX!",
-   "source": "Newswav",
-   "image": "https://thestoly.com/wp-content/uploads/2026/11/Offer-post-58-150x150.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T02:51:21+00:00",
-   "title_ja": "ユニクロTRX店、ピカチュウの限定UTme!発売",
-   "summary_ja": "ユニクロのTRX店にて、ポケモンファンの注目を集めるピカチュウをデザインした限定の「UTme!」コレクションが登場しました。自分だけのオリジナルアイテムが作成できる企画として、現地のファンに訴求しています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "45ff093049bb1482",
-   "url": "https://be.fashionnetwork.com/en-be/galeries/photos/UNIQLO-C,70221.html",
-   "title_original": "UNIQLO : C - Fashion Week - Collection - Womenswear - Spring-Summer 2025 - Paris",
-   "source": "FashionNetwork France",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T00:15:39+00:00",
-   "title_ja": "パリ・ファッションウィークでUNIQLO : Cを発表",
-   "summary_ja": "パリ・ファッションウィークにて、ウィメンズウェアの「UNIQLO : C」2025年春夏コレクションが発表されました。デザイナーとの協業による洗練された最新のデザインやアイテムが世界に向けて披露されています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "603d8aa1d57cc8d9",
-   "url": "https://www.wwdjapan.com/articles/2546142",
-   "title_original": "ユニクロの靴下とサイゼリヤのミラノ風ドリア：記者談話室vol.243",
-   "source": "WWDJAPAN",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-09T22:35:48+00:00",
-   "title_ja": "WWDJAPANの記者談話室が語るユニクロの靴下とサイゼリヤの定番メニュー",
-   "summary_ja": "WWDJAPANの記者コラム「記者談話室」において、ユニクロの靴下とサイゼリヤのミラノ風ドリアをテーマにした談話が展開されています。ファッション業界の視点から、身近なヒット商品や定番アイテムの魅力について語られています。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "7737ea789327afdd",
-   "url": "https://setagaya.goguynet.jp/2026/11/10/uniqlo-2",
-   "title_original": "【世田谷区】10月にリニューアルオープンしたユニクロ世田谷千歳台店に行ってみました。",
-   "source": "号外NET 世田谷区",
-   "image": "https://setagaya.goguynet.jp/wp-content/uploads/sites/145/2026/11/IMG_0596.jpeg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-09T22:35:06+00:00",
-   "title_ja": "10月にリニューアルオープンしたユニクロ世田谷千歳台店の現地訪問レポート",
-   "summary_ja": "2026年10月にリニューアルオープンを迎えたユニクロ世田谷千歳台店への訪問レポートです。新しく生まれ変わった店舗の様子や魅力、現地の雰囲気などを地域のニュースとして伝えています。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "dc7b37e672f9c7fd",
-   "url": "https://senken.co.jp/posts/uniqlo-261110",
-   "title_original": "ユニクロ、南仏カンヌに新店 映画祭の街で地元企業やアーティストと協業",
-   "source": "繊研新聞",
-   "image": "https://senken.co.jp/production/uploads/file_content/file/428645/facebook_760570.png",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-09T21:27:00+00:00",
-   "title_ja": "ユニクロが南仏カンヌに新店オープン 地元アーティストらと協業",
-   "summary_ja": "ユニクロがフランス南部の都市カンヌに新しい店舗をオープンした。映画祭で知られる同地にて、地元の企業やアーティストとコラボレーションした企画を展開していく。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
   }
  ]
 }
