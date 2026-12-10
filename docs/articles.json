@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T04:36:42.022705+09:00",
+ "updated_at": "2026-12-10T20:56:42.743760+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -85,7 +85,6 @@
   "Insider Media Ltd",
   "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
   "Irish Examiner",
-  "J-CAST ニュース",
   "JAPAN HOUSE Los Angeles",
   "JGA 日本ゴルフ協会",
   "JOE.ie",
@@ -101,13 +100,12 @@
   "LionhearTV",
   "Liverpool Echo",
   "MEN'S NON-NO WEB",
-  "Malay Mail",
   "Manila Bulletin",
-  "Mantan Web",
   "MarkHub24",
   "Marketing-Interactive",
   "Metro Mode",
   "Modaes",
+  "Modern Notoriety",
   "MoneyDigest",
   "Moneycontrol.com",
   "MySA",
@@ -119,12 +117,10 @@
   "Oggi.jp",
   "Options, The Edge",
   "OregonLive.com",
-  "PR EDGE",
   "PR Newswire",
   "PR TIMES",
   "PRESIDENT Online（プレジデントオンライン）",
   "Pirates and Princesses",
-  "Pokde.Net",
   "Popbee",
   "PropNewsTime",
   "RAXUS INC.",
@@ -134,6 +130,7 @@
   "SAYS",
   "SEVENTIE TWO",
   "SPUR（シュプール）",
+  "Saiga NAK",
   "San Diego Union-Tribune",
   "Siliconera",
   "Smartkarma",
@@ -158,6 +155,7 @@
   "Tomorrow's News Today - Atlanta",
   "TradingView",
   "Trend Hunter",
+  "UOMO",
   "Unisba Media",
   "Vietnam.vn",
   "WSB-TV",
@@ -172,12 +170,12 @@
   "Yahoo!ニュース",
   "Your Oregon News",
   "fashion headline",
-  "fashion tech news",
   "https://connec2.jp/",
   "https://thainow.jp/",
   "https://www.misslobang.com/",
   "lasisa.net",
   "madameFIGARO.jp",
+  "openPR.com",
   "purplerevolver.com",
   "stylemagazines.com.au",
   "tmnotizie.com",
@@ -238,45 +236,195 @@
   "헤럴드경제"
  ],
  "count": 400,
- "detail_count": 232,
+ "detail_count": 236,
  "digest": {
-  "headline": "ユニクロのセオリー新作ダウンやポケモンUT発売など最新情報",
+  "headline": "セオリーコラボやポケモン新作UT発表、京都新旗艦店概要も",
   "points": [
    {
-    "text": "ユニクロはセオリーと共同開発した新作ダウンを2027年1月1日に発売します。防風性と撥水性に加え、美しいシルエットを実現した注目の防寒アウターです。",
+    "text": "ユニクロがセオリーと共同開発した新作コラボダウンが1月1日に発売。バイカラーデザインで松下洸平さんや綾瀬はるかさんも着用します。",
     "ids": [
-     "1328b73c3640ce63",
+     "0371b144f18be539",
      "0b8a03045e8c7568",
-     "e13c28d46cd8ea06"
+     "1328b73c3640ce63"
     ]
    },
    {
-    "text": "ポケモンをテーマにした新作UTコレクションが2027年4月下旬に発売されます。生態調査をテーマにしたデザインが全10種類ラインナップされます。",
+    "text": "ポケモンの生態や魅力をデザインに落とし込んだ新作「UT」コレクションの発売が決定。ピカチュウやゲンガーなどが描かれた全10種が登場。",
     "ids": [
      "43a6ac5adc8e55fe",
-     "0c0aee0a71a89562",
-     "a779c5693ffa3157"
+     "3e6a214cccf4bcd3",
+     "80cc8e0bbf50b1bb"
     ]
    },
    {
-    "text": "京都に西日本初となる「UNIQLO COFFEE」を導入した新グローバル旗艦店がオープンするほか、国内の11月度売上は感謝祭が後押しし5.3%増となりました。",
+    "text": "京都に開業する新しいグローバル旗艦店の概要が発表され、西日本初となる「UNIQLO COFFEE」の導入や限定施策が展開されます。",
     "ids": [
-     "34bd4abdcc227779",
-     "3e579d5b0f202a60"
+     "34bd4abdcc227779"
     ]
    },
    {
-    "text": "SNSでは「ユニクロ ポケモン UT」が話題となり、Xで3日に22件投稿されました。",
+    "text": "全米で12月中旬にハローキティ新作UTが発売されるほか、「PEACE FOR ALL」のホリデー限定ギフトバッグも登場しています。",
+    "ids": [
+     "e14fcb9f81f1fbef",
+     "c17f92e5c400eeaa"
+    ]
+   },
+   {
+    "text": "SNSでは「ユニクロ ポケモン UT」がXで3日に38件投稿されています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-07T04:45:04.873542+09:00",
-  "generated_at": "2026-12-10T04:45:06.315871+09:00",
+  "from": "2026-12-07T21:05:53.192437+09:00",
+  "generated_at": "2026-12-10T21:06:08.604286+09:00",
   "article_count": 24,
-  "sig": "ecc447a3fbcc"
+  "sig": "213255ed019e"
  },
  "items": [
+  {
+   "id": "cf0a6fbf77d905c4",
+   "url": "https://www.chiba-tv.com/plus/detail/amp/2026122308194",
+   "title_original": "『PEANUTS』×ユニクロ「UT」コラボ新作！ スヌーピーの心温まるシーンを描いた6種展開",
+   "source": "千葉テレビ放送株式会社",
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1503684267290346817/origin_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-10T09:04:28+00:00",
+   "title_ja": "ユニクロ「UT」が『ピーナッツ』とコラボ　スヌーピー描く新作6種",
+   "summary_ja": "ユニクロの「UT」から『PEANUTS（ピーナッツ）』とのコラボレーション新作アイテムが登場する。スヌーピーたちの心温まるシーンをあしらった全6種類のデザインが展開される。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "f7a9125e2b8f507b",
+   "url": "https://www.openpr.com/news/4712373/women-s-apparel-market-to-reach-usd-1-050-0-billion-by-2035-with",
+   "title_original": "Women's Apparel Market to Reach USD 1,050.0 Billion by 2035, with Inditex, H&M and Fast Retailing in Focus",
+   "source": "openPR.com",
+   "image": "https://cdn.open-pr.com/L/c/Lc10230208_g.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-10T05:45:32+00:00",
+   "title_ja": "2035年の婦人服市場予測でファーストリテイリングなどに注目",
+   "summary_ja": "2035年までに世界の婦人服市場が1兆500億ドル規模へ成長すると予測する市場レポートが公開されました。主要企業としてファーストリテイリングやインディテックス、H&Mなどが挙げられています。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "5d523567d136b1f4",
+   "url": "https://soranews24.com/2026/12/10/pokemon-and-uniqlo-team-up-for-a-new-line-of-natural-environment-poke-t-shirts-photos",
+   "title_original": "Pokémon and Uniqlo team up for a new line of natural-environment Poké-T-shirts [Photos]",
+   "source": "SoraNews24",
+   "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/2_9cf46f.jpg?w=1000&h=525&crop=1",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-10T05:00:16+00:00",
+   "title_ja": "ユニクロがポケモンとコラボ、自然環境を表現した新作ポケTシャツを発表",
+   "summary_ja": "ユニクロとポケモンがコラボレーションした新しいTシャツラインが登場します。自然環境をテーマにしたデザインのポケTシャツを展開する予定で、コレクションの写真とともに発表されています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "80cc8e0bbf50b1bb",
+   "url": "https://www.chiba-tv.com/plus/detail/2026122306987",
+   "title_original": "「ユニクロ」×「ポケモン」の新作UTが2027年4月下旬発売！ピカチュウやイーブイを描いたMEN・KIDS全10種類",
+   "source": "千葉テレビ放送株式会社",
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1503616269323715838/origin_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-10T04:35:22+00:00",
+   "title_ja": "ユニクロとポケモンの新作UTが2027年4月下旬発売、ピカチュウなど全10種",
+   "summary_ja": "ユニクロがポケモンとの新作コラボUTを2027年4月下旬に発売します。ピカチュウやイーブイなどのイラストを施したメンズおよびキッズ向けのTシャツで、全10種類のラインナップが用意されています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "f9f66a0d8ca7e8eb",
+   "url": "https://saiganak.com/product/uniqlo-pokemon-ut-collaboration-announcement-dec2026/amp",
+   "title_original": "New \"UNIQLO\" × \"Pokémon\" UT Collection to Launch in Late April 2027! A Total of 10 Designs for Men and Kids Featuring Pikachu and Eevee",
+   "source": "Saiga NAK",
+   "image": "https://i0.wp.com/uploads.saigacdn.com/2026/12/uniqlo-pokemon-ut-collaboration-announcement-dec2026-00.jpg?resize=1200,630",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-10T03:37:28+00:00",
+   "title_ja": "ユニクロがポケモンとの新作UTコレクションを2027年4月下旬に発売へ",
+   "summary_ja": "ユニクロは「ポケモン」とコラボレーションした新作UTコレクションを2027年4月下旬に発売する。ピカチュウやイーブイなどをあしらったメンズおよびキッズ向けの全10デザインを展開予定。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "ae4e09252b5082c2",
+   "url": "https://news.yahoo.co.jp/articles/16311d7c587a9c78f90f38a12a46cc974cb34dc1",
+   "title_original": "ユニクロ＞セオリーとのコラボダウン発売へ ウィメンズ・ダウンコート1万9900円 ビジュアル公開（毎日キレイ）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000005-maikirei-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-10T03:03:00+00:00",
+   "title_ja": "ユニクロがセオリーとのコラボダウンを発売へ　ビジュアルも公開",
+   "summary_ja": "ユニクロがブランド「セオリー」とコラボレーションしたウィメンズ向けダウンコートの発売を発表し、メインビジュアルを公開した。価格は1万9900円となっている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "0371b144f18be539",
+   "url": "https://www.webuomo.jp/fashion/uniqlo_gu/2026-12-09-UaBieg",
+   "title_original": "【差がつく大人のユニクロダウン】松下洸平、綾瀬はるかも着用。「Uniqlo and Theory」コラボダウンはバイカラー！【1月1日発売】",
+   "source": "UOMO",
+   "image": "https://img.webuomo.jp/article/sns/image/04/04dccef7-ca52-46d7-94e1-7bfc46b9b41a-1200x630.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-10T02:00:00+00:00",
+   "title_ja": "ユニクロとセオリーのコラボダウンが1月1日発売、松下洸平や綾瀬はるかも着用",
+   "summary_ja": "「Uniqlo and Theory」コラボレーションの新作ダウンジャケットが1月1日に発売されます。バイカラーデザインが特徴で、俳優の松下洸平さんや綾瀬はるかさんも着用する注目の大人向けアイテムとなっています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "c17f92e5c400eeaa",
+   "url": "https://baila.hpplus.jp/fashion/petitprice/85939",
+   "title_original": "【UNIQLO（ユニクロ）】「PEACE FOR ALL」からホリデー限定ギフトバッグが登場！ 大切な人に平和への想いを贈ろう",
+   "source": "BAILA（バイラ）",
+   "image": "https://img-baila.hpplus.jp/ogp/image/03/03a95628-eef9-4da0-97fc-8db21124d3ff-1280x672.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-10T00:00:00+00:00",
+   "title_ja": "ユニクロの「PEACE FOR ALL」からホリデー限定ギフトバッグが登場",
+   "summary_ja": "ユニクロのチャリティTシャツプロジェクト「PEACE FOR ALL」から、ホリデーシーズン限定デザインのギフトバッグが登場しました。平和への想いを込めた贈り物として活用できるアイテムとなっています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "5fbae765b61944d1",
+   "url": "https://modernnotoriety.com/pokemon-uniqlo-ut-ecology-release-date",
+   "title_original": "Pokémon & UNIQLO UT Reunite For \"Ecology\" Collection",
+   "source": "Modern Notoriety",
+   "image": "https://modernnotoriety.com/wp-content/uploads/2026/12/pokemon-uniqlo-ut-ecology-release-date.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-09T20:18:31+00:00",
+   "title_ja": "ユニクロUTがポケモンと再コラボ、「エコロジー」テーマの新作コレクションを発表",
+   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」が、ポケモンとの新たなコラボレーションコレクションを展開することが決定した。今回のコレクションは「ポケモンの生態（エコロジー）」をテーマにしたデザインが特徴となっている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "54becad124d43ad4",
    "url": "https://news.yahoo.co.jp/articles/1440a2aeb80e106396f761cadd33c36a5053c2af",
@@ -339,7 +487,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "e13c28d46cd8ea06",
@@ -355,7 +503,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "43a6ac5adc8e55fe",
@@ -403,7 +551,7 @@
    "category": "キャンペーン・セール",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "e3a1643c58c47936",
@@ -451,14 +599,14 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "cc0e4c20e8322128",
    "url": "http://www.excite.co.jp/news/article/Fashion_headline_488238",
    "title_original": "ダウンウエアを都市の服として再考する。ユニクロとTheoryが描く、機能性とシルエットの関係",
    "source": "Excite エキサイト",
-   "image": "",
+   "image": "https://s.eximg.jp/exnews/feed/Fashion_headline/e6/Fashion_headline_488238/Fashion_headline_488238_1.jpg",
    "lang": "ja",
    "region": "jp",
    "published": "2026-12-09T09:00:00+00:00",
@@ -467,7 +615,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "has_detail": true
   },
   {
    "id": "1328b73c3640ce63",
@@ -483,7 +631,23 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "has_detail": true
+  },
+  {
+   "id": "3e6a214cccf4bcd3",
+   "url": "https://www.toy-people.com/en/?p=117531",
+   "title_original": "Uniqlo x \"Pokemon\" UT Collection Arrives in Spring 2027 With 10 Tees Inspired by Pokemon Ecology",
+   "source": "玩具人 TOY PEOPLE",
+   "image": "https://img.toy-people.com/member/179680206379.png",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-09T07:41:20+00:00",
+   "title_ja": "ユニクロUT×ポケモン新作が2027年春に発売決定、ポケモンの生態を描いたTシャツ全10種",
+   "summary_ja": "ユニクロはポケモンとの新作コラボ「UT」コレクションを2027年春に発売する。ポケモンの生態からインスピレーションを受けたデザインとなっており、全10種類のTシャツラインナップが登場する予定だ。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
   },
   {
    "id": "0c0aee0a71a89562",
@@ -538,7 +702,7 @@
    "url": "http://www.excite.co.jp/news/article/game_watch_1503212424012513869",
    "title_original": "ユニクロ「UT」×「ポケモン」新コレクションが2027年4月に発売決定ポケモンたちの生態や魅力をテーマにしたグラフィックTシャツが登場",
    "source": "Excite エキサイト",
-   "image": "",
+   "image": "https://s.eximg.jp/exnews/feed/game_watch/65/game_watch_1503212424012513869/game_watch_1503212424012513869_1.jpg",
    "lang": "ja",
    "region": "jp",
    "published": "2026-12-09T01:49:00+00:00",
@@ -1402,7 +1566,7 @@
    "url": "https://www.insidermedia.com/news/midlands/university-of-warwick-signs-three-year-partnership-with-uniqlo",
    "title_original": "University of Warwick signs three-year partnership with UNIQLO",
    "source": "Insider Media Ltd",
-   "image": "",
+   "image": "https://www.insidermedia.com/uploads/news/images/Representatives_from_UNIQLO_and_its_parent_company_Fast_Retailing_visited_WMG_to_consolidate_the_collaboration.jpg",
    "lang": "en",
    "region": "global",
    "published": "2026-12-04T06:00:40+00:00",
@@ -6515,166 +6679,6 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "5dcce637525c7d48",
-   "url": "https://fashiontechnews.zozo.com/en/articles/uniqlo_americancasual",
-   "title_original": "A Modern Take on Coveralls, Fleece, and Sweatshirts: How UNIQLO Is Evolving American Casual Staples",
-   "source": "fashion tech news",
-   "image": "https://images.microcms-assets.io/assets/1775a3633c8b428d9f011c6a758a8a5c/d5b28b8966084256a3953a4111c6735d/UCC.png?h=630&w=1200&fit=crop",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T01:00:00+00:00",
-   "title_ja": "ユニクロがアメカジ定番商品をモダンに進化　カバーオールやフリースなどを刷新",
-   "summary_ja": "ユニクロは、カバーオールやフリース、スウェットといったアメリカンカジュアルの定番アイテムをモダンに刷新し、進化させています。現代的な視点を取り入れることで、従来の定番スタイルを新たな形で展開しています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "e9961b87adf78abf",
-   "url": "https://www.smartkarma.com/insights/uniqlo-raises-and-lowers-prices-as-it-dreams-of-10-trillion-revenues",
-   "title_original": "Uniqlo raises and lowers prices as it dreams of ¥10 trillion revenues",
-   "source": "Smartkarma",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T00:37:03+00:00",
-   "title_ja": "売上高10兆円を目指すファーストリテイリングの価格戦略",
-   "summary_ja": "壮大な売上目標の達成に向けて、ファーストリテイリングが商品の価格改定や戦略的な見直しを進めている動向を伝えています。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "943588ce7ee24b46",
-   "url": "https://www.sanyonews.jp/article/2010540?rct=oricon_news&kw=2024%3Cbr+%2F%3E%E2%80%9D+target%3D%E2%80%9D_blank%E2%80%9D%3Ehttps%3A%2F%2Fwww.sanyonews.jp%2Far",
-   "title_original": "【きょうから】ジーユー×エンジニアド ガーメンツ、コラボ新作10・26発売 コート＆ジャケット、グッズなど全8型",
-   "source": "山陽新聞",
-   "image": "https://static.sanyonews.jp/image/article/size1/6/e/0/6/6e068905c87d15aa362494a849606922_1.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-10T23:15:24+00:00",
-   "title_ja": "ジーユーが「エンジニアド ガーメンツ」とのコラボ新作全8型を発売",
-   "summary_ja": "ジーユーが「エンジニアド ガーメンツ」との最新コラボレーション商品を発売します。コートやジャケット、各種グッズなど全8型のラインナップが展開される注目のコレクションです。",
-   "category": "新商品・コラボ",
-   "brand": "GU",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "0d49135a567d7340",
-   "url": "https://predge.jp/364700",
-   "title_original": "服を届ける力を物語にも ユニクロ初の公募エッセイ誌が2027年秋創刊へ",
-   "source": "PR EDGE",
-   "image": "https://predge.jp/wp-content/uploads/2026/11/predge2611-uniqlo-01-1024x683.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-10T22:00:27+00:00",
-   "title_ja": "ユニクロが初の公募エッセイ誌を2027年秋に創刊へ",
-   "summary_ja": "ユニクロが初となる公募形式のエッセイ誌を2027年秋に創刊する。服を届ける力をテーマにエッセイを公募し、ストーリーを収めた冊子として刊行する新たな取り組みだ。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "7c983bea7804289e",
-   "url": "https://www.inside-games.jp/article/2026/11/11/190707.html",
-   "title_original": "ユニクロから「おさるのジョージ」子ども向けパジャマが発売！ワッペンのデザインにも注目",
-   "source": "インサイド",
-   "image": "https://www.inside-games.jp/imgs/ogp_f/1790661.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-10T21:30:02+00:00",
-   "title_ja": "ユニクロが「おさるのジョージ」の子ども向けパジャマを発売",
-   "summary_ja": "ユニクロから人気キャラクター「おさるのジョージ」のデザインを取り入れた子ども向けパジャマが発売される。ワッペンのデザインなど、商品ならではの注目ポイントが紹介されている。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "d0170e2d5be36a50",
-   "url": "https://www.malaymail.com/amp/news/life/2026/11/10/pikachu-i-choose-you-pokemon-fans-can-meet-the-yellow-superstar-at-uniqlo-trx-in-kl-this-weekend/242712",
-   "title_original": "Pikachu, I choose you! Pokémon fans can meet the yellow superstar at Uniqlo TRX in KL this weekend",
-   "source": "Malay Mail",
-   "image": "https://www.malaymail.com/malaymail/uploads/images/2026/11/10/373361.jpg?v=1794318900",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T15:16:44+00:00",
-   "title_ja": "クアラルンプールのユニクロTRX店で今週末にピカチュウイベントが開催",
-   "summary_ja": "クアラルンプールの「ユニクロTRX店」にて、今週末にピカチュウが登場するイベントが開催される。マレーシアのポケモンファンがキャラクターと触れ合える機会が用意されている。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "91ff1bcada27ef16",
-   "url": "https://essential-japan.com/news/uniqlo-reveals-new-studio-ghibli-collection-featuring-four-classic-anime-movies",
-   "title_original": "UNIQLO Reveals New Studio Ghibli Collection Featuring Four Classic Anime Movies",
-   "source": "Essential Japan",
-   "image": "https://cdn.essential-japan.com/wp-content/uploads/2026/11/DsLrYKLp-ghibliuniqlo2maincustom.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T14:28:08+00:00",
-   "title_ja": "ユニクロがスタジオジブリとの新作コラボを発表 名作アニメ4作品を題材に",
-   "summary_ja": "ユニクロがスタジオジブリとの新しいコラボレーションコレクションを発表しました。今回のコレクションでは、スタジオジブリの不朽の名作アニメ映画4作品をモチーフにした限定アイテムがラインナップされています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "f3e2d80b1f3e3c62",
-   "url": "https://www.j-cast.com/news/provider/biznews365/91d240e5ccfd0c6662067e15369b5dd3",
-   "title_original": "塩崎太智(M!LK)＆齋藤飛鳥 登壇！ ユニクロ「ヒートテックの日」PR 発表会 塩崎「たくさんヒートテックに助けてもらいました」",
-   "source": "J-CAST ニュース",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-10T14:23:00+00:00",
-   "title_ja": "ユニクロ「ヒートテックの日」PR発表会にM!LKの塩崎太智と齋藤飛鳥が登壇",
-   "summary_ja": "ユニクロが開催した「ヒートテックの日」PR発表会に、M!LKの塩崎太智と齋藤飛鳥が登壇した。塩崎はこれまでにヒートテックに助けられてきたエピソードなどを明かした。",
-   "category": "広告・タレント",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "157e9463125a81c0",
-   "url": "https://mantan-web.jp/movie/1-nxEhQilYI.html",
-   "title_original": "【動画】齋藤飛鳥＆M！LK塩崎太智、ユニクロ「ヒートテック」を触り比べ",
-   "source": "Mantan Web",
-   "image": "https://i.ytimg.com/vi/1-nxEhQilYI/hqdefault.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-10T13:45:00+00:00",
-   "title_ja": "齋藤飛鳥とM!LK塩崎太智がユニクロのヒートテックを触り比べ",
-   "summary_ja": "齋藤飛鳥とM!LKの塩崎太智が、ユニクロの「ヒートテック」を触り比べる動画が公開された。冬の定番インナーであるヒートテックの質感を二人が確かめている。",
-   "category": "広告・タレント",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "51b275e75fd1d639",
-   "url": "https://pokde.net/lifestyle/shopping/pikachu-meet-and-greet-uniqlo-trx",
-   "title_original": "Pikachu Meet and Greet Coming To UNIQLO The Exchange TRX On 13 & 14 November",
-   "source": "Pokde.Net",
-   "image": "https://cdn.pokde.net/wp-content/uploads/2026/11/10211804/utpikachumngcover.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T13:22:17+00:00",
-   "title_ja": "マレーシアのユニクロ店舗でピカチュウ撮影会イベントを開催",
-   "summary_ja": "マレーシアの店舗「ユニクロ The Exchange TRX」にて、11月13日と14日にピカチュウとのグリーティングイベントが開催される。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 2,
    "has_detail": true
   }
  ]
