@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T14:04:35.296183+09:00",
+ "updated_at": "2026-12-12T07:36:54.312102+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -32,6 +32,7 @@
   "Apparel Resources",
   "BAILA（バイラ）",
   "Battersea Power Station",
+  "BigGo Finance",
   "Bilyonaryo Business",
   "Bloomberg",
   "Business Post",
@@ -117,6 +118,7 @@
   "Oggi.jp",
   "Options, The Edge",
   "OregonLive.com",
+  "Oui Speak Fashion (OSF)",
   "PR Newswire",
   "PR TIMES",
   "PRESIDENT Online（プレジデントオンライン）",
@@ -127,11 +129,11 @@
   "RBB TODAY",
   "Rafu Shimpo",
   "Retail4growth",
-  "SAYS",
   "SEVENTIE TWO",
   "SPUR（シュプール）",
   "Saiga NAK",
   "San Diego Union-Tribune",
+  "Seoul Economic Daily",
   "Siliconera",
   "Smartkarma",
   "SoraNews24",
@@ -235,46 +237,95 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 400,
- "detail_count": 237,
+ "count": 399,
+ "detail_count": 239,
  "digest": {
-  "headline": "ユニクロのセオリーコラボダウンやポケモン新作UTが発表",
+  "headline": "ユニクロの韓国売上高が2兆ウォン突破、セオリーコラボダウン等も発表",
   "points": [
    {
-    "text": "ユニクロはTheoryと再びタッグを組み、美しいシルエットや防風性を備えた新作コラボダウンを2027年元日に発売する。",
+    "text": "ユニクロの韓国事業における年間売上高が初めて2兆ウォンを突破し、営業利益も前年同期から71％急増するなど好調な業績が報じられました。",
+    "ids": [
+     "366185947355967a",
+     "df522ce5992015a4",
+     "202699a1435d9aea"
+    ]
+   },
+   {
+    "text": "ユニクロとセオリーによるコラボレーション新作ダウンが2027年1月1日に発売されるほか、ポケモンをデザインした新作Tシャツも発表されました。",
     "ids": [
      "e14d87df0cb18a96",
-     "ee9d42e8bb86d553",
-     "0b8a03045e8c7568"
-    ]
-   },
-   {
-    "text": "ユニクロのUTコレクションは、ポケモンの生態などをテーマにした新作Tシャツ全10種類を2027年春に発売する予定である。",
-    "ids": [
      "9f8017a74b0896df",
-     "3e6a214cccf4bcd3",
-     "80cc8e0bbf50b1bb"
+     "0371b144f18be539"
     ]
    },
    {
-    "text": "ファーストリテイリングの柳井康治氏が難民支援活動への思いを語ったほか、シンガポールでの大型店オープンなども報じられた。",
+    "text": "ファーストリテイリングの柳井康治氏が映画を通じた難民支援への思いを語り、シンガポールのノースポイント・シティには大型店がオープンしました。",
     "ids": [
      "60ba4a59585d7e76",
-     "2f141a6da53c095f"
+     "2f141a6da53c095f",
+     "4e420c5e2080f256"
     ]
    },
    {
-    "text": "SNSではユニクロのポケモンUTが話題となり、Xで40件の投稿を記録した。",
+    "text": "SNSでは「ユニクロ 極暖ヒートテックカシミヤブレンド」がXで5件投稿され注目を集めています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-08T14:10:18.362531+09:00",
-  "generated_at": "2026-12-11T14:10:20.060794+09:00",
+  "from": "2026-12-09T07:42:18.009238+09:00",
+  "generated_at": "2026-12-12T07:42:19.461722+09:00",
   "article_count": 24,
-  "sig": "517188e540ee"
+  "sig": "715d29f4d440"
  },
  "items": [
+  {
+   "id": "366185947355967a",
+   "url": "https://ouispeakfashion.com/jp/uniqlo-korea-fy2026-sales-top-2-trillion-won",
+   "title_original": "ユニクロ（UNIQLO）、韓国事業の売上高が初めて2兆ウォンを突破",
+   "source": "Oui Speak Fashion (OSF)",
+   "image": "https://i0.wp.com/ouispeakfashion.com/jp/wp-content/uploads/2026/12/uniqlo-myeongdong-global-flagship-seoul.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-11T15:46:06+00:00",
+   "title_ja": "ユニクロ、韓国事業の年間売上高が初の2兆ウォン超え",
+   "summary_ja": "ユニクロの韓国国内における年間売上高が、初めて2兆ウォンを突破したことを伝える記事です。現地市場での堅調な売上拡大が報じられています。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "df522ce5992015a4",
+   "url": "https://finance.biggo.com/news/08310ca1-ba84-4dc7-870a-9f2dc9805829",
+   "title_original": "Uniqlo's South Korean Operator Tops 2 Trillion Won in Annual Sales for First Time, Operating Profit Jumps 71%",
+   "source": "BigGo Finance",
+   "image": "https://img.biggo.com/Mru0Z4z7zvhjUljeIDs3DAmMins3kIOAoEUC2QwIxtY/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzA4MzEwY2ExLWJhODQtNGRjNy04NzBhLTlmMmRjOTgwNTgyOV8xNzk2OTgyMjI4X2RlZmF1bHQuanBn.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-11T09:36:04+00:00",
+   "title_ja": "韓国のユニクロ運営会社、年間売上が初の2兆ウォン超え　営業利益は71％増",
+   "summary_ja": "韓国でユニクロ事業を展開する運営会社の年間売上高が、初めて2兆ウォンを突破したことが判明しました。営業利益も前年同期から71％急増しており、韓国市場におけるユニクロの業績が好調に推移していることが窺えます。",
+   "category": "業績・経営",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "202699a1435d9aea",
+   "url": "https://en.sedaily.com/business/2026/12/11/uniqlo-korea-sales-top-2-trillion-won-for-first-time",
+   "title_original": "Uniqlo's Korea Sales Top 2 Trillion Won for First Time",
+   "source": "Seoul Economic Daily",
+   "image": "https://wimg.sedaily.com/news/cms/2026/12/11/news-p.v1.20261211.770ca4550ead4c69aedc7958c7e3c59a_P1.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-11T09:28:14+00:00",
+   "title_ja": "ユニクロの韓国市場における売上高が初めて2兆ウォンを突破",
+   "summary_ja": "韓国におけるユニクロの年間売上高が、初めて2兆ウォンを超えたことが報じられました。現地におけるブランドの需要の高さと事業拡大を示しており、売上規模が過去最高水準に達していることを伝えています。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "2f141a6da53c095f",
    "url": "https://www.8days.sg/seeanddo/thingstodo/northpoint-city-uniqlo-new-stores-christmas-advertorial-2026-866841",
@@ -353,7 +404,7 @@
    "category": "サステナビリティ",
    "brand": "グループ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "9f8017a74b0896df",
@@ -6609,70 +6660,6 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "32db2718265edede",
-   "url": "https://www.sanyonews.jp/article/1983635?kw=%E4%BA%AC",
-   "title_original": "ユニクロ、ベビー取り扱い店舗で「ベビー肌着」全ラインナップ購入可能に",
-   "source": "山陽新聞",
-   "image": "https://static.sanyonews.jp/image/article/size1/3/e/f/4/3ef41262f25317220eb95e050d7e70bf_1.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-11T22:09:10+00:00",
-   "title_ja": "ユニクロ、ベビー取り扱い店舗で「ベビー肌着」全ラインナップを販売開始",
-   "summary_ja": "ユニクロは、ベビー用品の取り扱いがある店舗において「ベビー肌着」の全ラインナップを購入できるようにしました。顧客は対象店舗にて、すべてのベビー肌着商品を実際に確認して購入できるようになります。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "310f1c1309c30162",
-   "url": "https://www.nikkei.com/article/DGXZQOCD091CD0Z01C26A1000000",
-   "title_original": "「明治チョコ」100年、ブランドは文学だ! ユニクロも文芸誌",
-   "source": "日本経済新聞",
-   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3848842009112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=e82c2b37c8f18305153c50af06f44c64",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-11T20:00:00+00:00",
-   "title_ja": "明治チョコ100周年に見るブランドの発信力　ユニクロの文芸誌展開にも注目",
-   "summary_ja": "明治チョコレートの誕生100年を機にブランド発信のあり方が注目される中、ユニクロによる文芸誌の発行など、独自の文化や世界観を伝える企業の試みが紹介されています。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "8f855b868ecab365",
-   "url": "https://www.sanyonews.jp/article/2011130",
-   "title_original": "【GU】ジーユー、ポケモンとの新作「スペシャルコレクション」 “森の中”をモチーフにフリースやニットジャケットなど8型を展開",
-   "source": "山陽新聞",
-   "image": "https://static.sanyonews.jp/image/article/size1/0/3/5/3/0353149b6d7cd6721cde55eb86a16b12_1.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-11T19:47:03+00:00",
-   "title_ja": "GU、ポケモンとの新作コレクションを発表",
-   "summary_ja": "GUは、ポケモンをモチーフにしたフリースやニットジャケットなど全8型の新作コレクションを展開します。",
-   "category": "新商品・コラボ",
-   "brand": "GU",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "0f483a532b286433",
-   "url": "https://says.com/my/lifestyle/pikachu-is-coming-to-uniqlo-the-exchange-trx-for-a-free-meet-greet-this-week",
-   "title_original": "Pikachu Is Coming To UNIQLO The Exchange TRX For A Free Meet & Greet This Week",
-   "source": "SAYS",
-   "image": "https://media.says.com/2026/11/URr22V0K-Tammys-cover-image.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T11:28:58+00:00",
-   "title_ja": "ユニクロマレーシア店舗にピカチュウが登場、今週無料イベントを開催",
-   "summary_ja": "マレーシアの商業施設「The Exchange TRX」にあるユニクロ店舗にて、ピカチュウが登場するグリーティングイベントが今週開催されます。参加費は無料で、現地店舗でキャラクターと直接交流できる催しとなっています。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 2,
    "has_detail": true
   }
  ]
