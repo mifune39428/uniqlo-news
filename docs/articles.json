@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T20:56:42.743760+09:00",
+ "updated_at": "2026-12-11T14:04:35.296183+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -19,6 +19,7 @@
   "36Kr",
   "47NEWS",
   "7NEWS",
+  "8 Days",
   "@DIME アットダイム",
   "AFPBB News",
   "AFR",
@@ -40,7 +41,6 @@
   "CLASSY.[クラッシィ]",
   "Chain Store Age",
   "Chatelaine",
-  "Chosunbiz",
   "CoStar",
   "Comic Book Resources",
   "ContentGrip",
@@ -71,6 +71,7 @@
   "GMA Network",
   "Glitz",
   "Global South Opportunities",
+  "GoNintendo",
   "Good Housekeeping",
   "Great Deals Singapore",
   "HardwareZone Singapore",
@@ -111,7 +112,6 @@
   "MySA",
   "NewsBreak: Local News & Alerts",
   "NewsBytes",
-  "Newswav",
   "Nikkei Asia",
   "Nova.ie",
   "Oggi.jp",
@@ -158,6 +158,7 @@
   "UOMO",
   "Unisba Media",
   "Vietnam.vn",
+  "Vogue Japan",
   "WSB-TV",
   "WWD",
   "WWDJAPAN",
@@ -201,7 +202,6 @@
   "バスケットボールキング",
   "ファッションプレス",
   "ファミ通",
-  "マグミクス",
   "ムーミン公式サイト | Moomin Official Website",
   "リアルエコノミー",
   "中国新聞デジタル",
@@ -236,51 +236,157 @@
   "헤럴드경제"
  ],
  "count": 400,
- "detail_count": 236,
+ "detail_count": 237,
  "digest": {
-  "headline": "セオリーコラボやポケモン新作UT発表、京都新旗艦店概要も",
+  "headline": "ユニクロのセオリーコラボダウンやポケモン新作UTが発表",
   "points": [
    {
-    "text": "ユニクロがセオリーと共同開発した新作コラボダウンが1月1日に発売。バイカラーデザインで松下洸平さんや綾瀬はるかさんも着用します。",
+    "text": "ユニクロはTheoryと再びタッグを組み、美しいシルエットや防風性を備えた新作コラボダウンを2027年元日に発売する。",
     "ids": [
-     "0371b144f18be539",
-     "0b8a03045e8c7568",
-     "1328b73c3640ce63"
+     "e14d87df0cb18a96",
+     "ee9d42e8bb86d553",
+     "0b8a03045e8c7568"
     ]
    },
    {
-    "text": "ポケモンの生態や魅力をデザインに落とし込んだ新作「UT」コレクションの発売が決定。ピカチュウやゲンガーなどが描かれた全10種が登場。",
+    "text": "ユニクロのUTコレクションは、ポケモンの生態などをテーマにした新作Tシャツ全10種類を2027年春に発売する予定である。",
     "ids": [
-     "43a6ac5adc8e55fe",
+     "9f8017a74b0896df",
      "3e6a214cccf4bcd3",
      "80cc8e0bbf50b1bb"
     ]
    },
    {
-    "text": "京都に開業する新しいグローバル旗艦店の概要が発表され、西日本初となる「UNIQLO COFFEE」の導入や限定施策が展開されます。",
+    "text": "ファーストリテイリングの柳井康治氏が難民支援活動への思いを語ったほか、シンガポールでの大型店オープンなども報じられた。",
     "ids": [
-     "34bd4abdcc227779"
+     "60ba4a59585d7e76",
+     "2f141a6da53c095f"
     ]
    },
    {
-    "text": "全米で12月中旬にハローキティ新作UTが発売されるほか、「PEACE FOR ALL」のホリデー限定ギフトバッグも登場しています。",
-    "ids": [
-     "e14fcb9f81f1fbef",
-     "c17f92e5c400eeaa"
-    ]
-   },
-   {
-    "text": "SNSでは「ユニクロ ポケモン UT」がXで3日に38件投稿されています。",
+    "text": "SNSではユニクロのポケモンUTが話題となり、Xで40件の投稿を記録した。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-07T21:05:53.192437+09:00",
-  "generated_at": "2026-12-10T21:06:08.604286+09:00",
+  "from": "2026-12-08T14:10:18.362531+09:00",
+  "generated_at": "2026-12-11T14:10:20.060794+09:00",
   "article_count": 24,
-  "sig": "213255ed019e"
+  "sig": "517188e540ee"
  },
  "items": [
+  {
+   "id": "2f141a6da53c095f",
+   "url": "https://www.8days.sg/seeanddo/thingstodo/northpoint-city-uniqlo-new-stores-christmas-advertorial-2026-866841",
+   "title_original": "Northpoint City Has New Stores, A Bigger UNIQLO & More Reasons To Shop This X’mas",
+   "source": "8 Days",
+   "image": "https://dam.mediacorp.sg/image/upload/s--fU37Pjc_--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/8days/image/2026/12/08/featimg_4.jpg?itok=XbGt_piF",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-11T02:00:00+00:00",
+   "title_ja": "シンガポールのノースポイント・シティにユニクロが大型店をオープン",
+   "summary_ja": "シンガポールの商業施設「ノースポイント・シティ」に、店舗面積を拡大したユニクロがオープンした。クリスマスシーズンに合わせたリニューアルとなり、より広い売り場で多様な商品ラインナップを展開する。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "0b917e22f7608218",
+   "url": "https://news.yahoo.co.jp/articles/720946a66123e50b1dba4d341dbe2da56a753aaa",
+   "title_original": "「ユニクロの新ダウン」着丈は2センチ短く、身幅は広く なぜ？ ユニクロに聞きました（ねとらぼ）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10181519-it_nlab-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-10T23:45:00+00:00",
+   "title_ja": "ユニクロの新ダウンが着丈短く身幅広く変更された理由を開発陣に取材",
+   "summary_ja": "ユニクロの新作ダウンジャケットで、従来より着丈が2センチ短く身幅が広く変更された理由について企業を取材。トレンド感のあるシルエットへの刷新や、重ね着しやすさなどの着用感を追及した開発の意図が明かされている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "4e420c5e2080f256",
+   "url": "https://news.yahoo.co.jp/articles/0258163d30c8161da3f2b6238da7d190a116b9e4?page=3",
+   "title_original": "世界で4兆円稼いでも｢100円の値上げ｣は怖かった…ユニクロ･柳井会長が｢靴下の価格改定｣だけは撤回した理由",
+   "source": "Yahoo!ニュース",
+   "image": "https://s.yimg.jp/images/news-web/versions/20261211-2270bee/all/images/ogp_default.png",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-10T23:15:36+00:00",
+   "title_ja": "ファストリ柳井会長が語る靴下の価格改定への思い",
+   "summary_ja": "世界で大きな売上を誇るファーストリテイリングの柳井会長が、過去に靴下の価格改定に関する判断の背景や当時の葛藤について語った内容を伝えるビジネス記事。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "e14d87df0cb18a96",
+   "url": "https://www.vogue.co.jp/article/2026-12-11-uniqlo-theory",
+   "title_original": "ユニクロとTheoryがコラボ！新しいダウンが2027年1月1日発売",
+   "source": "Vogue Japan",
+   "image": "https://media.vogue.co.jp/photos/6b1aa1519e86642d8d50bd95/16:9/w_1280,c_limit/%E6%A8%AA%E5%9E%8BKV.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-10T22:00:00+00:00",
+   "title_ja": "ユニクロとTheoryのコラボダウン、2027年元日発売",
+   "summary_ja": "ユニクロとセオリー（Theory）による新しいコラボレーションダウンが、2027年1月1日に発売されることが決定しました。大注目のアウターコレクションが登場します。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "60ba4a59585d7e76",
+   "url": "https://news.yahoo.co.jp/articles/8db898303cb91a610ab87a5a1c85b69f838d5adf/images/000",
+   "title_original": "《ユニクロ柳井康治》「海外に出店すると必ず聞かれる質問がある」 …分断の時代に“映画で難民支援”の道を選んだ理由",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ46Vc_fTvjA_-DbDBqXFtg2JKINr77MlzAJqJupX_Wq2EmD-Q8pmGwFzmAtPqgDJVY9dtOyNC4KLLDsxMTJf9kxQwNr5aBoxU8tIZtq3FObCP",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-10T20:30:37+00:00",
+   "title_ja": "ユニクロが映画を通じた難民支援に取り組む理由を明かす",
+   "summary_ja": "ファーストリテイリングの柳井康治氏が海外出店時のエピソードに触れつつ、分断が進む現代社会において映画を通じた難民支援活動を選ぶ理由について語っています。",
+   "category": "サステナビリティ",
+   "brand": "グループ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "9f8017a74b0896df",
+   "url": "https://gonintendo.com/contents/68106-uniqlo-releasing-10-new-pokemon-t-shirts-in-april-2027",
+   "title_original": "Uniqlo releasing 10 new Pokemon t-shirts in April 2027",
+   "source": "GoNintendo",
+   "image": "https://gonintendo.com/attachments/image/90063/file/medium-c7ad23880e26a851b4794ff67c704926.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-10T19:29:17+00:00",
+   "title_ja": "ユニクロ、2027年4月にポケモンの新作Tシャツ10種を発売",
+   "summary_ja": "ユニクロは、人気キャラクターのポケモンをデザインした新しいTシャツ10種類を2027年4月に発売することを明らかにしました。世界中で注目を集めるコレクションです。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "ee9d42e8bb86d553",
+   "url": "https://popbee.com/en/fashion/uniqlo-and-theory-launch-refined-down-jackets-and-coats-for-2027",
+   "title_original": "Afraid Down Jackets Look Bulky? UNIQLO Teams Up With Theory Again, and This Long Down Coat Is Worth Waiting For!",
+   "source": "Popbee",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fen.popbee.com%2Fimage%2Fsites%2F2%2F2026%2F12%2F1-31-1.png?w=1200&cbr=1&q=90&format=png&fit=max",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-10T13:10:11+00:00",
+   "title_ja": "ユニクロがTheoryと再びコラボ、ロングダウンコートを発表",
+   "summary_ja": "ユニクロが「Theory」と再びタッグを組み、着膨れしない工夫が施された待望のロングダウンコートを発表しました。洗練されたデザインと機能性が注目を集めています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "cf0a6fbf77d905c4",
    "url": "https://www.chiba-tv.com/plus/detail/amp/2026122308194",
@@ -295,7 +401,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "f7a9125e2b8f507b",
@@ -343,7 +449,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "f9f66a0d8ca7e8eb",
@@ -375,7 +481,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "0371b144f18be539",
@@ -6567,118 +6673,6 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "a1912eed50040d78",
-   "url": "https://newswav.com/article/uniqlo-and-studio-ghibli-announce-new-live-for-today-my-dear-ut-collection-A2611_AjpomM",
-   "title_original": "UNIQLO and Studio Ghibli Announce New LIVE FOR TODAY, MY DEAR UT Collection",
-   "source": "Newswav",
-   "image": "https://www.jetset.my/wp-content/uploads/2026/11/UT_1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T11:20:00+00:00",
-   "title_ja": "ユニクロとスタジオジブリが新たなUTコレクションを発表",
-   "summary_ja": "ユニクロとスタジオジブリがコラボレーションした「LIVE FOR TODAY, MY DEAR UT」コレクションを発表しました。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "256d47eb9f890bde",
-   "url": "https://www.vietnam.vn/ja/uniqlo-chinh-thuc-khai-truong-cua-hang-dau-tien-tai-ha-long-chao-don-khach-hang-voi-trai-nghiem-mua-sam-chuan-nhat",
-   "title_original": "ユニクロはハロン湾に初の店舗を正式にオープンし、本格的な日本のショッピング体験でお客様をお迎えします。",
-   "source": "Vietnam.vn",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/11/1794395913214_chinh-thuc-khai-truong-cua-hang-uniqlo-aeon-mall-ha-long-ngay-1111-2-jpg.webp",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-11T09:46:00+00:00",
-   "title_ja": "ユニクロがハロン湾エリアに初の店舗を正式オープン",
-   "summary_ja": "ユニクロがベトナムのハロン湾地域において、初となる店舗を正式にオープンしました。日本式の本格的なショッピング体験を現地で提供し、多くのお客様を出迎えます。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "a5d708af1bb891b6",
-   "url": "https://www.vietnam.vn/en/uniqlo-chinh-thuc-khai-truong-cua-hang-dau-tien-tai-ha-long-chao-don-khach-hang-voi-trai-nghiem-mua-sam-chuan-nhat",
-   "title_original": "UNIQLO officially opens its first store in Ha Long, welcoming customers with an authentic Japanese shopping experience.",
-   "source": "Vietnam.vn",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/11/1794395913214_chinh-thuc-khai-truong-cua-hang-uniqlo-aeon-mall-ha-long-ngay-1111-2-jpg.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T09:46:00+00:00",
-   "title_ja": "ユニクロがベトナムのハロンに初店舗をオープン",
-   "summary_ja": "ユニクロがベトナムのハロン地区において、同地域では初となる店舗を正式にオープンしました。本格的な日本式のショッピング体験を現地で提供し、顧客を迎えます。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "fa0d61fc093f130d",
-   "url": "https://magmix.jp/post/385009",
-   "title_original": "ジブリ×ユニクロコラボ新作が発売決定！ “日本は発売未定”の特別デザインに注目集まる",
-   "source": "マグミクス",
-   "image": "https://magmix.jp/wp-content/uploads/2027/11/261111_yunikurojiburi_00.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-11T09:10:00+00:00",
-   "title_ja": "ユニクロとスタジオジブリの新作コラボが発売決定、一部デザインは日本未定",
-   "summary_ja": "ユニクロとスタジオジブリによる新たなコラボレーション商品の発売が決定しました。海外などで発表された特別デザインについて、日本での発売が未定となっているアイテムに注目が集まっています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "e6e359d93c4608bd",
-   "url": "https://news.yahoo.co.jp/articles/ef9cccbd95bc696f5c9fbcabe156a1d8039073bf",
-   "title_original": "ジブリ×ユニクロコラボ決定「やったーと思ったら…」日本”発売未定”の特別デザインに「なぜ…」「またかよ」（マグミクス）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261111-00385009-magmix-000-7-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-11T09:10:00+00:00",
-   "title_ja": "ジブリとユニクロのコラボ発表、国内未発売のデザインに反響",
-   "summary_ja": "スタジオジブリとユニクロのコラボレーション商品の展開が決定した。一方で、特定の特別デザインが日本での発売未定とされていることについてファンの間で注目を集めている。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "09d2338d17a1e547",
-   "url": "https://biz.chosun.com/jp/jp-retail/2026/11/11/ZN27KMT6HBFCNM2BDGCLOVRAPM",
-   "title_original": "ユニクロ江南店を倍増し月渓に新店出す",
-   "source": "Chosunbiz",
-   "image": "https://biz.chosun.com/resizer/v2/GFQTONTDHBSGEMRTHE2DIMJRMI.jpg?auth=8be1afcfb5c10e8a6418aa068fc3d96ee2c815f3f999d0cb6049b03d312427b5&width=648&height=340&smart=true",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-11T05:46:44.985000+00:00",
-   "title_ja": "ユニクロが韓国・江南店を拡大増床し月渓エリアに新店舗を出店",
-   "summary_ja": "ユニクロが韓国における店舗網の展開を強化し、江南店の店舗規模を倍増させるとともに月渓エリアへ新店舗を出店することが報じられた。現地での店舗展開を推進する動きとして注目される。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "1639f8af9dc7b72d",
-   "url": "https://biz.chosun.com/en/en-retail/2026/11/11/BK442BNVIRADRFG2EBJVM3UFO4/?outputType=amp",
-   "title_original": "Uniqlo to reopen larger Gangnam store and open Wolgye branch in Seoul",
-   "source": "Chosunbiz",
-   "image": "https://biz.chosun.com/resizer/v2/GFQTONTDHBSGEMRTHE2DIMJRMI.jpg?auth=8be1afcfb5c10e8a6418aa068fc3d96ee2c815f3f999d0cb6049b03d312427b5&width=648&height=340&smart=true",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T05:46:33.200000+00:00",
-   "title_ja": "ユニクロ、韓国のソウルで江南店を拡大再オープン＆月渓店を新規出店へ",
-   "summary_ja": "ユニクロが韓国・ソウルでの店舗戦略を推進しています。既存の江南店を大型化してリニューアルオープンするほか、新たにソウル市内に月渓店を開設する計画が明らかになりました。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
    "has_detail": true
   }
  ]
