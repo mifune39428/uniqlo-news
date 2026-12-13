@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T21:51:48.804686+09:00",
+ "updated_at": "2026-12-13T16:10:31.872957+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -42,13 +42,13 @@
   "CLASSY.[クラッシィ]",
   "Chain Store Age",
   "Chatelaine",
+  "Chosunbiz",
   "CoStar",
   "Comic Book Resources",
   "ContentGrip",
   "Creative Boom",
   "DMKsnowboard",
   "DXマガジン",
-  "Daily Hive",
   "Dosya Haber",
   "Dublin Live",
   "ELLE",
@@ -106,7 +106,6 @@
   "MEN'S NON-NO WEB",
   "Manila Bulletin",
   "MarkHub24",
-  "Marketing-Interactive",
   "Metro Mode",
   "Modaes",
   "Modern Notoriety",
@@ -136,7 +135,6 @@
   "Saiga NAK",
   "San Diego Union-Tribune",
   "Seoul Economic Daily",
-  "Siliconera",
   "Smartkarma",
   "SoraNews24",
   "Sugar & Cream",
@@ -237,54 +235,86 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 397,
- "detail_count": 239,
+ "count": 390,
+ "detail_count": 234,
  "digest": {
-  "headline": "ユニクロとセオリーのコラボダウン発表や韓国での売上過去最高を記録",
+  "headline": "ユニクロとセオリーのコラボ復活や韓国事業の売上高突破など",
   "points": [
    {
-    "text": "ユニクロと「セオリー」のコラボレーションによる新作ロングダウンコートなどが2027年1月1日に発売される。",
+    "text": "ユニクロとセオリーのコラボレーションによる綺麗めなロングダウンなどの防寒アウターが、2027年1月1日に発売される。",
     "ids": [
      "68b4903e9b96388a",
-     "0371b144f18be539",
-     "ae4e09252b5082c2"
+     "e14d87df0cb18a96",
+     "ee9d42e8bb86d553"
     ]
    },
    {
-    "text": "韓国におけるユニクロの年間売上高が過去最高を更新し、史上初めて2兆ウォンを突破したことが判明した。",
+    "text": "韓国におけるユニクロの年間売上高が、過去最高を更新し史上初めて2兆ウォンを突破したことが判明し、営業利益も大幅に増加した。",
     "ids": [
      "32e607f9c2d5b353",
      "df522ce5992015a4",
-     "202699a1435d9aea"
+     "b0c1f4b53848d744"
     ]
    },
    {
-    "text": "ポケモンやボストン美術館の浮世絵、ピーナッツなどをモチーフにしたユニクロの新しいUTコレクションの発売が発表された。",
+    "text": "サンエックスの『すみっコぐらし』などのコラボUTや、GUのポケモンモチーフの新作コレクションの発売が発表された。",
     "ids": [
-     "9f8017a74b0896df",
-     "ec523b996193a761",
-     "cf0a6fbf77d905c4"
+     "9e1eefef6f16a7ba",
+     "19c35c768e0ef179",
+     "9f8017a74b0896df"
     ]
    },
    {
-    "text": "ファーストリテイリングの柳井康治氏が映画を通じた難民支援への取り組みについて語り、柳井会長は過去の靴下の価格改定に言及した。",
+    "text": "ファーストリテイリングのグループ活動として、映画を通じた難民支援への取り組みや靴下の価格改定に関する背景が語られた。",
     "ids": [
      "60ba4a59585d7e76",
      "4e420c5e2080f256"
     ]
    },
    {
-    "text": "ユニクロ パフテックが話題を集め、Xで3日に54件投稿された。",
+    "text": "SNSではユニクロのパフテックが話題となり、Xで53件の投稿が確認された。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-09T21:58:08.853090+09:00",
-  "generated_at": "2026-12-12T21:58:10.592868+09:00",
-  "article_count": 24,
-  "sig": "3f5fc9730baf"
+  "from": "2026-12-10T16:15:50.397059+09:00",
+  "generated_at": "2026-12-13T16:15:52.402382+09:00",
+  "article_count": 21,
+  "sig": "042070eced35"
  },
  "items": [
+  {
+   "id": "9e1eefef6f16a7ba",
+   "url": "https://www.chiba-tv.com/plus/detail/2026122316186",
+   "title_original": "サンエックス×ユニクロ「UT」コラボが明日発売！ 『すみっコぐらし』のラウンジウェアなど全3種",
+   "source": "千葉テレビ放送株式会社",
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1504665726969316671/origin_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-13T02:04:27+00:00",
+   "title_ja": "サンエックスとユニクロの「UT」コラボが明日発売",
+   "summary_ja": "サンエックスとユニクロの「UT」によるコラボレーション企画が明日より発売開始となります。『すみっコぐらし』のラウンジウェアなど全3種類が展開される予定です。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "19c35c768e0ef179",
+   "url": "https://www.sanyonews.jp/article/2011130?kw=.scuq",
+   "title_original": "【GU】ジーユー、ポケモンとの新作「スペシャルコレクション」 “森の中”をモチーフにフリースやニットジャケットなど8型を展開",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/0/3/5/3/0353149b6d7cd6721cde55eb86a16b12_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-12T16:24:58+00:00",
+   "title_ja": "GU、ポケモンモチーフの新作コレクション8型を発売",
+   "summary_ja": "GUがポケモンとコラボレーションした新作スペシャルコレクションを発表しました。森の中をテーマにしたフリースやニットジャケットなど8型を展開します。",
+   "category": "新商品・コラボ",
+   "brand": "GU",
+   "importance": 4,
+   "detail_tries": 1
+  },
   {
    "id": "68b4903e9b96388a",
    "url": "https://news.yahoo.co.jp/articles/856ce959f6fa425a0b62e694e404c9c05fc377a2",
@@ -315,7 +345,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "ec523b996193a761",
@@ -424,6 +454,22 @@
    "published": "2026-12-11T08:23:03+00:00",
    "title_ja": "ユニクロの韓国市場における2026年度売上高が15億ドルを突破",
    "summary_ja": "ユニクロの2026年度における韓国市場での売上高が、15億ドルを突破したことが分かりました。現地市場での需要の強さを示しており、同地域における事業展開が順調に推移していることをうかがわせます。",
+   "category": "業績・経営",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "b0c1f4b53848d744",
+   "url": "https://biz.chosun.com/en/en-retail/2026/12/11/RLU4YG5DZZG3NJJ473AA4SJ3I4",
+   "title_original": "Uniqlo's Korea sales top 2 trillion won as operating profit rises 71%",
+   "source": "Chosunbiz",
+   "image": "https://biz.chosun.com/resizer/v2/MUYGMNRXGY2GCYRQGZSDOYTGGY.jpg?auth=4f495babeea966703fd4de46402388cfd4d677209e25d96c94cc64469acd9dd9&width=572&height=300&smart=true",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-11T05:30:37.225000+00:00",
+   "title_ja": "ユニクロ、韓国売上が2兆ウォン突破　営業利益71%増",
+   "summary_ja": "ユニクロは韓国市場での売上が2兆ウォンを超え、前年同期比で営業利益が71%増加したと発表し、同地域での成長を示しました。",
    "category": "業績・経営",
    "brand": "ユニクロ",
    "importance": 4,
@@ -571,7 +617,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "f7a9125e2b8f507b",
@@ -6476,166 +6522,6 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "fa06332655830dd6",
-   "url": "https://news.yahoo.co.jp/articles/12becaec748c61fe8de95a6a4ddb9c3d966e9d38?page=2",
-   "title_original": "【ユニクロ感謝祭】「発表キター！」11月20日スタート！豪華ノベルティ2種に「行くだけであんぱん！？」SNS歓喜（LASISA）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261113-10169522-lasisa-000-31-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-13T05:30:00+00:00",
-   "title_ja": "ユニクロが11月20日から「ユニクロ感謝祭」を開催　2種類の豪華ノベルティも用意",
-   "summary_ja": "ユニクロは11月20日より「ユニクロ感謝祭」を開始することを発表した。来場者向けのあんぱんを含む2種類の豪華なノベルティが用意されており、SNSなどでも大きな反響を呼んでいる。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "926ff1ce5ec122a1",
-   "url": "https://www.lifestyleasia.com/kl/style/fashion/uniqlo-and-cecilie-bahnsen-return-with-a-softer-side-of-winter-for-fall-winter-2026",
-   "title_original": "UNIQLO and Cecilie Bahnsen return with a softer side of winter for Fall/Winter 2026",
-   "source": "Lifestyle Asia Hong Kong",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-13T02:40:49+00:00",
-   "title_ja": "ユニクロがセシリー・バンセンとのコラボを再び発表　2026年秋冬向け",
-   "summary_ja": "ユニクロがデザイナーのセシリー・バンセンとの再コラボレーションを発表しました。2026年秋冬コレクションとして、冬の装いに柔らかな魅力を加えるアイテム群を展開します。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "d8d79c02923d86ac",
-   "url": "https://www.marketing-interactive.com/uniqlo-sg-and-studio-ghibli-stitch-together-a-little-magic",
-   "title_original": "UNIQLO SG and Studio Ghibli stitch together a little magic",
-   "source": "Marketing-Interactive",
-   "image": "https://marketing-interactive-assets.b-cdn.net/article_images/uniqlo-sg-and-studio-ghibli-stitch-together-a-little-magic/1794375241_chatgpt%20%284%29.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-13T01:10:14+00:00",
-   "title_ja": "ユニクロシンガポールがスタジオジブリとの特別コラボ企画を展開",
-   "summary_ja": "ユニクロシンガポールがスタジオジブリとのコラボレーション施策を実施します。ジブリ作品の世界観を取り入れたデザインや企画を通じて、現地の利用者に特別な体験を提供します。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "a4fc5d68069519f4",
-   "url": "https://infashionbusiness.com/home/news_details/7725",
-   "title_original": "UNIQLO X Cecilie Bahnsen Debut ‘Shapes Of Poetry’ Spring/summer 2026 Collection",
-   "source": "IFAB MEDIA",
-   "image": "https://infashionbusiness.com/admin_assets/images/products/infashion-1777030305.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-13T00:47:54+00:00",
-   "title_ja": "ユニクロ、セシリー・バンセンとの2026年春夏コラボコレクションを発表",
-   "summary_ja": "ユニクロがデザイナーのセシリー・バンセンと手掛ける2026年春夏コレクション「Shapes Of Poetry」を発表しました。詩的なシルエットを取り入れた注目のコラボアイテムを展開します。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "eeff0a1ca9cbc070",
-   "url": "https://limo.media/articles/-/146360",
-   "title_original": "さりげない「花の刺しゅう」が素敵！ユニクロ新作〈ジャケット・ベスト・ハット〉2990円から！ふんわりシルエットで大人女性の普段使いに ユニクロ×セシリー・バンセン新作発売予定2026年11月20日（金）が待ちきれない！ | 概要 | LIMO | くらしとお金の経済メディア",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://limo.ismcdn.jp/mwimgs/d/4/1200w/img_d41ee77b6ebcabae23f639f5f24fb754216857.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-13T00:20:00+00:00",
-   "title_ja": "ユニクロが「セシリー・バンセン」とのコラボ新作を11月20日に発売",
-   "summary_ja": "ユニクロはデザイナーのセシリー・バンセンとコラボレーションした新作コレクションを2026年11月20日に発売します。花柄の刺しゅうを施したフリースジャケットやベスト、ハットなどを2990円から展開予定です。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "61a5ff9512805ca5",
-   "url": "https://dailyhive.com/vancouver/vancouver-cafe-uniqlo-collab-little-pisces",
-   "title_original": "Metro Vancouver cafe gets its own 'dream' Uniqlo collab",
-   "source": "Daily Hive",
-   "image": "https://images-dh-production-baselayer.dailyhive.com/uploads/2026/11/vancouver-cafe-uniqlo.jpg?format=auto",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-12T21:40:42+00:00",
-   "title_ja": "カナダ・バンクーバーの地元カフェがユニクロと夢のコラボを展開",
-   "summary_ja": "カナダのメトロバンクーバーにあるカフェが、ユニクロとのコラボレーション企画を実現させたことがわかりました。地元の人気カフェとユニクロが手を組み、オリジナルのコラボレーションアイテムなどを展開する試みとして注目を集めています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "44f6c6958c11da7b",
-   "url": "https://news.yahoo.co.jp/articles/19dd36b21bf2e86c3cf584693bd537871eec5bec",
-   "title_original": "「ユニクロって韓国の会社じゃないの？」アメリカのジムで聞かれた“まさかの質問”…DHCまで「韓国製」と誤解されてしまう“残念すぎる現実”（文春オンライン）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261113-00093281-bunshun-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-12T21:21:16+00:00",
-   "title_ja": "米国でユニクロが韓国企業と誤認される事例、海外での認知に課題",
-   "summary_ja": "アメリカのジムなどでユニクロをはじめとする日本ブランドが韓国企業や韓国製と誤認されている実態について伝えられています。海外市場において日本の有名ブランドの認知やイメージがどのように受け取られているかが浮き彫りになりました。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "172dc85ad7a3305d",
-   "url": "https://www.sanyonews.jp/article/1983686?kw=2024%3Cbr",
-   "title_original": "ユニクロ「アルカキット錦糸町店」、ギンビスと「UTme!」で限定コラボ 「たべっ子どうぶつ」デザインなど展開",
-   "source": "山陽新聞",
-   "image": "https://static.sanyonews.jp/image/article/size1/e/f/5/b/ef5b142bd7e9ddbaab952328e42707f1_1.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-12T21:10:12+00:00",
-   "title_ja": "ユニクロアルカキット錦糸町店がギンビスとUTme!でコラボ たべっ子どうぶつ柄を展開",
-   "summary_ja": "ユニクロアルカキット錦糸町店が製菓メーカーのギンビスと協力し、オリジナルTシャツを作成できる「UTme!」にて「たべっ子どうぶつ」などの限定デザインを展開する。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "77e34a7df8bb303a",
-   "url": "https://news.yahoo.co.jp/articles/9b478d2c78d751d9a7124f27fcb89045c3419da1/images/000",
-   "title_original": "ユニクロ、感謝祭ノベルティは全5色「パッカブルビッグトートバッグ」。撥水加工とキャリーオン機能付き (トラベル Watch)",
-   "source": "Yahoo!ニュース",
-   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26gXeBvz4bb7fxyB0T-t6KhUeRsKcJzhQBhuPLsRYSfpt-wNYDpeMECFSDpjb5uN8LTlPAEOjtp8-E2KgErfRqM4hUlQnA0QHgAmGtTljxbLPzdwYJGASm7lYF80MLg_YCA==",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-12T21:00:00+00:00",
-   "title_ja": "ユニクロ感謝祭のノベルティはビッグトート",
-   "summary_ja": "ユニクロ感謝祭の限定ノベルティとして、全5色のパッカブルビッグトートバッグが登場。撥水加工やキャリーオン機能付きです。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "e23d9e0e470c472e",
-   "url": "https://www.siliconera.com/4-new-hello-kitty-t-shirts-head-to-uniqlo-next-month",
-   "title_original": "4 New Hello Kitty T-shirts Head to Uniqlo Next Month",
-   "source": "Siliconera",
-   "image": "https://www.siliconera.com/wp-content/uploads/2026/11/4-new-hello-kitty-t-shirts-head-to-uniqlo-next-month.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-12T19:00:00+00:00",
-   "title_ja": "ユニクロから「ハローキティ」の新作Tシャツ4種が翌月に発売へ",
-   "summary_ja": "ユニクロから「ハローキティ」とコラボレーションした新作Tシャツ4種が翌月に発売されることが明らかになりました。人気キャラクターをデザインした新たなコレクションとして注目を集めています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
