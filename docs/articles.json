@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T11:51:13.505331+09:00",
+ "updated_at": "2026-12-15T08:48:41.069336+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -80,7 +80,6 @@
   "IFAB MEDIA",
   "ITmedia",
   "India Retailing",
-  "Indian Retailer",
   "Indian Television Dot Com",
   "Insider Media Ltd",
   "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
@@ -126,11 +125,14 @@
   "RAXUS INC.",
   "RBB TODAY",
   "Rafu Shimpo",
+  "Record China",
   "Retail4growth",
   "SEVENTIE TWO",
   "SPUR（シュプール）",
   "Saiga NAK",
   "San Diego Union-Tribune",
+  "San-xネット",
+  "Secret Atlanta",
   "Seoul Economic Daily",
   "Sirabee",
   "Smartkarma",
@@ -157,7 +159,6 @@
   "TradingView",
   "Trend Hunter",
   "UOMO",
-  "Unisba Media",
   "Vietnam.vn",
   "Vogue Japan",
   "WSB-TV",
@@ -209,6 +210,7 @@
   "信濃毎日新聞デジタル",
   "千葉テレビ放送",
   "千葉テレビ放送株式会社",
+  "地域ニュースサイト号外NET",
   "宮田理江",
   "寝屋川つーしん",
   "山陽新聞",
@@ -230,52 +232,110 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 384,
- "detail_count": 228,
+ "count": 385,
+ "detail_count": 230,
  "digest": {
-  "headline": "韓国ユニクロの売上高が2兆ウォン突破、ファストリは業界2位へ浮上",
+  "headline": "ファーストリテイリングが業界2位へ浮上、国内外で新展開が相次ぐ",
   "points": [
    {
-    "text": "韓国におけるユニクロの年間売上高が史上初めて2兆ウォンを突破し、営業利益も大幅に増加するなど現地事業が好調に推移しています。",
+    "text": "ファーストリテイリングがH&Mを上回りファストファッション業界2位へ浮上し、韓国事業の年間売上高が2兆ウォンを突破するなど国内外で業績が好調です。",
     "ids": [
+     "943fd148f61de72e",
      "20770cc69e0a3ae1",
-     "df522ce5992015a4",
-     "b0c1f4b53848d744"
-    ]
-   },
-   {
-    "text": "ファーストリテイリングがH&Mを上回り、ファストファッション業界の2位に浮上しました。",
-    "ids": [
      "3983e833d9d29907"
     ]
    },
    {
-    "text": "ユニクロの「UT」とポケモンによる新コレクションや、GUのポケモンモチーフの新作など、コラボ商品の発表が相次いでいます。",
+    "text": "ユニクロが米アトランタへの初出店を予定する一方、大阪府のビバモール寝屋川店が2027年1月11日に閉店するなど店舗網の動きも見られます。",
+    "ids": [
+     "fc1170222f609264",
+     "70a39f2403baf71b"
+    ]
+   },
+   {
+    "text": "ポケモンやサンエックス、ボストン美術館の浮世絵など多彩なコラボUTや、1月1日に復活するセオリーとのコラボアイテムが発表されています。",
     "ids": [
      "0658565f8da464aa",
-     "19c35c768e0ef179",
-     "36d40558cdd6706a"
+     "9e1eefef6f16a7ba",
+     "68b4903e9b96388a"
     ]
    },
    {
-    "text": "ファーストリテイリングの柳井会長が東レとの協業について語ったほか、ユニクロ公式が推奨するヒートテックを長持ちさせるケア方法が注目されています。",
-    "ids": [
-     "c43c5380653ee23c",
-     "012f74e532cc4cf1"
-    ]
-   },
-   {
-    "text": "SNSではGUのジョジョ スウェットがXで17件投稿されるなど話題を集めています。",
+    "text": "SNSでは「ユニクロ ミッフィー UT」がXで3日に9件投稿されるなど話題を集めています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-11T11:57:40.396606+09:00",
-  "generated_at": "2026-12-14T11:57:42.119085+09:00",
+  "from": "2026-12-12T08:56:29.949975+09:00",
+  "generated_at": "2026-12-15T08:56:33.819312+09:00",
   "article_count": 21,
-  "sig": "f6c70ed1764c"
+  "sig": "0f8d4dca9cb3"
  },
  "items": [
+  {
+   "id": "fc1170222f609264",
+   "url": "https://secretatlanta.co/uniqlo-japanese-clothing-brand-atlanta-georgia",
+   "title_original": "Japanese apparel brand UNIQLO to open 1st Atlanta locations",
+   "source": "Secret Atlanta",
+   "image": "https://offloadmedia.feverup.com/secretatlanta.co/wp-content/uploads/2026/12/14164841/Swig_14_8f313d-scaled.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-14T21:52:09+00:00",
+   "title_ja": "ユニクロが米アトランタに初出店へ、地域初の店舗展開",
+   "summary_ja": "日本のアパレルブランド「ユニクロ」が、米ジョージア州アトランタで初となる店舗を開設することが明らかになった。同地域への初出店により、北米での展開を推進する。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "70a39f2403baf71b",
+   "url": "https://neyagawa.goguynet.jp/2026/12/15/uniqlo_vivamall",
+   "title_original": "【寝屋川市】「ユニクロ ビバモール寝屋川店」が2027年1月11日で閉店 オンライン購入の受け取り店舗からも除外",
+   "source": "地域ニュースサイト号外NET",
+   "image": "https://neyagawa.goguynet.jp/wp-content/uploads/sites/35/2026/12/viva_yunikuro-1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-14T21:21:16+00:00",
+   "title_ja": "ユニクロ ビバモール寝屋川店が2027年1月11日に閉店へ",
+   "summary_ja": "大阪府寝屋川市の「ユニクロ ビバモール寝屋川店」が2027年1月11日に閉店する。閉店に伴い、オンラインストアで購入した商品の店舗受け取りサービス対象からも外れることになる。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "3fab2bbc7088ad47",
+   "url": "http://www.excite.co.jp/news/article/Nijimen_0000000000685503",
+   "title_original": "GU×サンリオキャラクターズ、販売開始予定日が1月18日（月）に変更！ハローキティ＆シナモロールのハートモチーフコレクション",
+   "source": "Excite エキサイト",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-14T11:39:00+00:00",
+   "title_ja": "GUとサンリオのコラボコレクション、発売予定日が1月18日に変更",
+   "summary_ja": "GUとサンリオキャラクターズによるコラボ「ハートモチーフコレクション」の販売開始予定日が、1月18日（月）に変更されました。ハローキティやシナモロールをあしらったアイテムが展開される予定です。",
+   "category": "新商品・コラボ",
+   "brand": "GU",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "943fd148f61de72e",
+   "url": "https://www.recordchina.co.jp/b1001015-s39-c20-d0202.html",
+   "title_original": "ユニクロ、韓国で売上高2兆ウォン突破、営業利益71％増＝韓国ネット「便利」「時代変わった」",
+   "source": "Record China",
+   "image": "https://assets.recordchina.co.jp/newRc/m1200/20261214/b94d5fa0f0cbc229a9425c41e64686c5.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-14T11:00:02+00:00",
+   "title_ja": "ユニクロの韓国業績が伸長し売上高2兆ウォンを突破",
+   "summary_ja": "ユニクロの韓国市場における業績が大幅に改善し、売上高が2兆ウォンを突破するとともに営業利益も前年比71％増加した。現地のインターネット上では利便性の高さや時代の変化を評価する声が寄せられている。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "8cce6ddcc50ae393",
    "url": "https://news.yahoo.co.jp/articles/28043e57ff9c6d9c9f90e1f87d72784d96fc9713",
@@ -290,7 +350,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "20770cc69e0a3ae1",
@@ -306,7 +366,7 @@
    "category": "業績・経営",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "d3dcca2d7e95d57d",
@@ -322,7 +382,23 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
+  },
+  {
+   "id": "5b76e448acfc2d21",
+   "url": "https://www.san-x.co.jp/ja/blog/2026-12-post-0045010",
+   "title_original": "ユニクロからサンエックスユニバースのラウンジウェアが登場☆",
+   "source": "San-xネット",
+   "image": "https://www.san-x.co.jp/uploads/1796949901457-vw299dvn0bj/gazo1.webp",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-14T01:00:05+00:00",
+   "title_ja": "ユニクロからサンエックスのラウンジウェアが登場",
+   "summary_ja": "ユニクロからサンエックスのキャラクターが集結した「サンエックスユニバース」のラウンジウェアが登場する。人気キャラクターがデザインされた注目のコレクションとなっている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "0658565f8da464aa",
@@ -338,6 +414,22 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "9765334449b9b65b",
+   "url": "https://www.seventietwo.com/ja/business/SVTFashionBeautyIndex_Jbeautytech_20261214",
+   "title_original": "「J-ビューティ・テック」のMTGとヤーマンが株価上昇率のトップ3に ファストリは時価総額が7255億円増｜「SVT インデックス」12月14日",
+   "source": "SEVENTIE TWO",
+   "image": "https://www.seventietwo.com/uploads/2026/02/840-18.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-14T00:00:00+00:00",
+   "title_ja": "ファストリの時価総額が7255億円増加、12月14日株価指標で急伸",
+   "summary_ja": "12月14日時点の「SVTインデックス」において、ファーストリテイリングの時価総額が7255億円増加したことが報告されました。美容家電関連企業とともに株価の上昇率で上位にランクインしています。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 3,
    "has_detail": true
   },
   {
@@ -402,7 +494,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "3983e833d9d29907",
@@ -6336,86 +6428,6 @@
    "title_ja": "ユニクロがハローキティの新作UTを12月上旬発売 リボンのデザイン4種",
    "summary_ja": "ユニクロは「ハローキティ」の新作UTコレクションを12月上旬から販売します。トレードマークであるリボンをモチーフにし、大人が着用しやすいシンプルで落ち着いた4種類のデザインが用意されています。",
    "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "0741e30a3446f3dd",
-   "url": "https://www.wwdjapan.com/articles/2451312",
-   "title_original": "「ユニクロ」×「セシリー バンセン」や「ファミリア」のクリスマスコレクション 来週発売のファッションアイテム10選【11/16〜11/22】",
-   "source": "WWDJAPAN",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-14T12:32:10+00:00",
-   "title_ja": "ユニクロ×セシリー バンセンなど注目の新作が11月16日から順次発売へ",
-   "summary_ja": "ユニクロとセシリー バンセンのコラボレーションをはじめ、注目のファッションアイテムが11月16日から順次発売される。クリスマスシーズンに向けたコレクションなど話題の新作が登場する。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "4cf18fe6d79bf766",
-   "url": "https://news.yahoo.co.jp/expert/articles/491ca68e999771ad9ad7aab40155eb398948e505",
-   "title_original": "マックは絶好調、ユニクロは苦戦…物価高でも「売れる店・売れない店」を分ける日本人の消費の変化（渡辺広明） - エキスパート",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/watanabehiroaki/02765984/title-1794656960064.jpeg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-14T11:51:01+00:00",
-   "title_ja": "物価高の中で売れる店・売れない店の差が拡大。ユニクロ等の消費動向を分析",
-   "summary_ja": "物価高が加速するなかで消費者の行動が変化しており、好調な企業と苦戦する企業の明暗が分かれている。ユニクロの業績動向や物価高における日本人の購買行動の変化について専門家が解説している。",
-   "category": "業績・経営",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "c077e01d7c023e4a",
-   "url": "https://news.yahoo.co.jp/articles/babe6d63711f0f309611e5c26ba53f980d37e880",
-   "title_original": "【ユニクロ and セシリー バンセン】フリースが主役の大人可愛い全4型を試着レビュー（＠BAILA）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261114-00010001-baila-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-14T08:50:01+00:00",
-   "title_ja": "「ユニクロ and セシリー バンセン」のフリース全4型をレビュー",
-   "summary_ja": "コラボライン「ユニクロ and セシリー バンセン」から登場したフリース全4型の試着レビュー記事が公開されました。大人可愛いデザインが特徴で、主役級の存在感を放つアイテムの魅力が詳しく紹介されています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "ff3ca09f11a8d010",
-   "url": "https://indianretailer.com/franchisetv/news/tag/uniqlo-new-store-opening",
-   "title_original": "UNIQLO new store opening",
-   "source": "Indian Retailer",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-14T07:54:51+00:00",
-   "title_ja": "ユニクロが新たな店舗のオープンを発表",
-   "summary_ja": "ユニクロが新たな店舗をオープンすることが報じられた。同ブランドによる店舗網の拡大に向けた取り組みの一環として、新店舗の出店オープンが進められている。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "a3b6e285b4cdfe34",
-   "url": "https://media.unisba.ac.id/dd2474ea/34e11807LBcgDzgbAyoxN1I",
-   "title_original": "熊本県最大の「ユニクロ」に大行列 向かい側にはGUも 「ゆめタウン光の森」にリニューアルオープン 菊陽町 Davos (zY121Wkcf7)",
-   "source": "Unisba Media",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-14T03:31:38+00:00",
-   "title_ja": "熊本県菊陽町の「ゆめタウン光の森」に県内最大のユニクロがリニューアル出店",
-   "summary_ja": "熊本県菊陽町の商業施設「ゆめタウン光の森」にて、県内最大規模となるユニクロがリニューアルオープンしました。オープン当日には大勢の客が行列を作り、向かい側にはジーユーも出店するなど、賑わいを見せています。",
-   "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
