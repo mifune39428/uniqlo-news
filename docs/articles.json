@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T08:48:41.069336+09:00",
+ "updated_at": "2026-12-16T02:29:05.659107+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -47,13 +47,11 @@
   "DMKsnowboard",
   "DXマガジン",
   "Dosya Haber",
-  "Dublin Live",
   "ELLE",
   "ET BrandEquity",
   "EVOKE",
   "Essential Japan",
   "Excite エキサイト",
-  "Extra.ie",
   "FASHION Magazine",
   "Fashion Times UK",
   "Fashion United",
@@ -83,7 +81,6 @@
   "Indian Television Dot Com",
   "Insider Media Ltd",
   "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-  "Irish Examiner",
   "JAPAN HOUSE Los Angeles",
   "JGA 日本ゴルフ協会",
   "JOE.ie",
@@ -92,6 +89,7 @@
   "KISS.ie",
   "KOIN.com",
   "Kids Well-being",
+  "Korea JoongAng Daily",
   "L'Officiel Philippines",
   "LASISA",
   "LEE",
@@ -135,6 +133,7 @@
   "Secret Atlanta",
   "Seoul Economic Daily",
   "Sirabee",
+  "SmartNews",
   "Smartkarma",
   "SoraNews24",
   "Sugar & Cream",
@@ -233,45 +232,141 @@
   "헤럴드경제"
  ],
  "count": 385,
- "detail_count": 230,
+ "detail_count": 231,
  "digest": {
-  "headline": "ファーストリテイリングが業界2位へ浮上、国内外で新展開が相次ぐ",
+  "headline": "ユニクロ最新情報：業界2位浮上や国内外の展開まとめ",
   "points": [
    {
-    "text": "ファーストリテイリングがH&Mを上回りファストファッション業界2位へ浮上し、韓国事業の年間売上高が2兆ウォンを突破するなど国内外で業績が好調です。",
+    "text": "ファーストリテイリングがH&Mを抜き、ファストファッション業界2位へ浮上しました。また、米アトランタへの初出店や韓国での売上高2兆ウォン突破など国内外で展開を広げています。",
     "ids": [
+     "fc1170222f609264",
      "943fd148f61de72e",
-     "20770cc69e0a3ae1",
      "3983e833d9d29907"
     ]
    },
    {
-    "text": "ユニクロが米アトランタへの初出店を予定する一方、大阪府のビバモール寝屋川店が2027年1月11日に閉店するなど店舗網の動きも見られます。",
+    "text": "ユニクロはセオリーとのコラボダウンやスタジオジブリ、ポケモンなどの新作コレクションを発表しました。さらに、軽さと保温性を両立した「ライトダウンボリュームジャケット」も登場しています。",
     "ids": [
-     "fc1170222f609264",
-     "70a39f2403baf71b"
+     "91d86970758916eb",
+     "a24ac7e7da4bb365",
+     "0658565f8da464aa"
     ]
    },
    {
-    "text": "ポケモンやサンエックス、ボストン美術館の浮世絵など多彩なコラボUTや、1月1日に復活するセオリーとのコラボアイテムが発表されています。",
+    "text": "GUとサンリオキャラクターズによるコラボコレクションの発売予定日が変更されたほか、ファーストリテイリングの時価総額が急伸し株価指標で上位にランクインしました。",
     "ids": [
-     "0658565f8da464aa",
-     "9e1eefef6f16a7ba",
-     "68b4903e9b96388a"
+     "3fab2bbc7088ad47",
+     "9765334449b9b65b"
     ]
    },
    {
-    "text": "SNSでは「ユニクロ ミッフィー UT」がXで3日に9件投稿されるなど話題を集めています。",
+    "text": "ユニクロ ミッフィー UTがXで3日に6件投稿されました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-12T08:56:29.949975+09:00",
-  "generated_at": "2026-12-15T08:56:33.819312+09:00",
-  "article_count": 21,
-  "sig": "0f8d4dca9cb3"
+  "from": "2026-12-13T02:42:40.217906+09:00",
+  "generated_at": "2026-12-16T02:42:45.319327+09:00",
+  "article_count": 22,
+  "sig": "49330a9b0a36"
  },
  "items": [
+  {
+   "id": "91d86970758916eb",
+   "url": "https://news.yahoo.co.jp/articles/27c3b16042930a58da69cfa69aceb35cb2cdd4da/images/002",
+   "title_original": "【ユニクロ×セオリー】このダウンは買い！高機能＆洗練デザインのコラボダウンを2027年1月1日（金）より発売 (＠BAILA)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4_RUr5aFjgyph_EdEnMsHCBcxsgkPJ26NTkgPEVTouEtqIaA3JWMtsFA5cp8QeoFNx7pFTu8dyTrlU8l2rGFEkx-O4OiQSsZvtbuw77URV2T",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-15T10:50:15+00:00",
+   "title_ja": "ユニクロがセオリーとのコラボダウンを2027年1月1日に発売",
+   "summary_ja": "ユニクロはセオリーとのコラボレーションによるダウンウェアを2027年1月1日より発売する。高い機能性と洗練されたデザインを兼ね備えたアイテムとして注目を集めている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "a0b072301699639b",
+   "url": "https://www.koreajoongangdaily.com/business/uniqlo-receives-ministerial-commendation-for-contributions-to-child-welfare/13023942",
+   "title_original": "Uniqlo receives ministerial commendation for contributions to child welfare",
+   "source": "Korea JoongAng Daily",
+   "image": "https://image.koreajoongangdaily.com/13023961.jpg?imageId=13023961&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-15T08:25:52+00:00",
+   "title_ja": "ユニクロが児童福祉への貢献で大臣表彰を受賞",
+   "summary_ja": "ユニクロが児童福祉の分野における社会貢献活動が評価され、韓国の長官表彰を受賞しました。地域社会への取り組みが認められた形です。",
+   "category": "サステナビリティ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "a24ac7e7da4bb365",
+   "url": "https://popbee.com/en/fashion/uniqlo-x-studio-ghibli-ut-collection-2026-release-date-designs-and-prices",
+   "title_original": "A Christmas Gift for Studio Ghibli Fans: UNIQLO's New 9-Piece Collaboration Holds Childhood Memories in Every Item!",
+   "source": "Popbee",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fen.popbee.com%2Fimage%2Fsites%2F2%2F2026%2F12%2F1-6.png?w=1200&cbr=1&q=90&format=png&fit=max",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-15T08:11:21+00:00",
+   "title_ja": "ユニクロがスタジオジブリとの新作コラボを発表",
+   "summary_ja": "ユニクロがスタジオジブリとコラボレーションした全9アイテムの新しいコレクションを発表しました。懐かしい思い出がつまった特別なデザインが展開されます。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "5eddb68d1769dc2b",
+   "url": "https://news.yahoo.co.jp/articles/ea556c0adf2e3f5b7e96c5edefb91f4042c08d00",
+   "title_original": "【陸上】ユニクロ・阿部円海が現役引退 「感謝の気持ちでいっぱいです」（月刊陸上競技）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00010001-getsuriku-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-15T07:10:03+00:00",
+   "title_ja": "ユニクロ陸上部の阿部円海が現役引退を発表",
+   "summary_ja": "ユニクロ陸上部に所属する阿部円海が現役を引退することを表明しました。これまでの温かい支援と応援に対して、感謝の気持ちを伝えています。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "8742ee045a4380a6",
+   "url": "https://www.smartnews.com/news/article/5023455269842069162-%E6%9D%B1%E4%BA%AC%E4%BA%94%E8%BC%AA%E5%85%A5%E8%B3%9E%E3%81%AE%E5%BA%83%E4%B8%AD%E7%92%83%E6%A2%A8%E4%BD%B3%E3%80%81%E3%83%A6%E3%83%8B%E3%82%AF%E3%83%AD%E3%82%92%EF%BC%99%E3%82%AB%E6%9C%88%E3%81%A7%E9%80%80%E9%83%A8",
+   "title_original": "東京五輪入賞の広中璃梨佳、ユニクロを９カ月で退部 | スマートニュース",
+   "source": "SmartNews",
+   "image": "https://smartnews-se-public-img-prd.s3.ap-northeast-1.amazonaws.com/thumbnail/5023436323457864041/c4650751b1b2c12796192176da12c88a.jpeg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-15T07:03:00+00:00",
+   "title_ja": "東京五輪入賞の広中璃梨佳がユニクロ女子陸上部を9カ月で退部",
+   "summary_ja": "東京五輪で入賞を果たした女子陸上選手の広中璃梨佳が、加入からわずか9カ月でユニクロ女子陸上競技部を退部したことが判明しました。トップ選手の短期間での退部として注目されています。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "e77d22139247b376",
+   "url": "https://www.mensnonno.jp/fashion/new-topics/826167",
+   "title_original": "[Gallery]【ユニクロの新作ダウン】750フィルパワーなのに約400g！驚きの軽さを誇る本格派／ライトダウンボリュームジャケット",
+   "source": "MEN'S NON-NO WEB",
+   "image": "https://www.mensnonno.jp/wp-content/uploads/2026/12/mnd23388-1-e1797317318462.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-15T06:51:27+00:00",
+   "title_ja": "ユニクロの新作「ライトダウンボリュームジャケット」が登場、約400gの軽量仕様",
+   "summary_ja": "ユニクロから新作「ライトダウンボリュームジャケット」が登場した。750フィルパワーの本格派な保温性を確保しつつ、本体重量約400グラムという軽さを実現したダウンウェアとなっている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "fc1170222f609264",
    "url": "https://secretatlanta.co/uniqlo-japanese-clothing-brand-atlanta-georgia",
@@ -302,7 +397,7 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "3fab2bbc7088ad47",
@@ -318,7 +413,7 @@
    "category": "新商品・コラボ",
    "brand": "GU",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "943fd148f61de72e",
@@ -6335,102 +6430,6 @@
    "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
-  },
-  {
-   "id": "22588567cbf13828",
-   "url": "https://extra.ie/2026/11/15/news/irish-news/uniqlo-dublin",
-   "title_original": "Popular clothing brand Uniqlo set to open first store in Ireland",
-   "source": "Extra.ie",
-   "image": "https://extra.ie/wp-content/uploads/2026/11/uniqlo.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T17:24:50+00:00",
-   "title_ja": "ユニクロがアイルランドへの初出店を発表し現地初の店舗をオープンへ",
-   "summary_ja": "人気ファッションブランドのユニクロが、アイルランド初となる1号店をオープン予定であることが分かりました。海外市場の拡大を進めるユニクロによる、同国への新規進出動向を伝えるニュースです。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "5478a0ea974d77fa",
-   "url": "https://www.dublinlive.ie/news/uniqlo-set-open-first-irish-34914856",
-   "title_original": "Uniqlo set to open first Irish store on College Green",
-   "source": "Dublin Live",
-   "image": "https://i2-prod.dublinlive.ie/article34914780.ece/ALTERNATES/s1200d/0_Uniqlo-is-set-to-move-into-23-27-College-Green.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T15:27:03+00:00",
-   "title_ja": "ユニクロがアイルランド初の店舗をダブリンのカレッジ・グリーンに出店へ",
-   "summary_ja": "ユニクロがアイルランド初出店となる新店舗をダブリンのカレッジ・グリーンに開設することが判明した。欧州市場におけるさらなる店舗網の拡大と認知度向上を目指す取り組みの一環である。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "ca3b45f9f44c0eb4",
-   "url": "https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-41937861.html",
-   "title_original": "Uniqlo secures city centre location in Dublin - reports",
-   "source": "Irish Examiner",
-   "image": "https://www.irishexaminer.com/cms_media/module_img/10585/5292771_5_org_iStock-1069672520_1_.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T12:25:00+00:00",
-   "title_ja": "ユニクロがダブリン中心部に店舗物件を確保か",
-   "summary_ja": "アイルランドのダブリン中心部において、ユニクロが店舗物件を確保したと現地メディアが報じた。同国への本格的な出店や海外事業の拡大に向けた具体的な動きとして今後の動向が注目されている。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "53b0e688eef15403",
-   "url": "https://nijimen.kusuguru.co.jp/topics/658542",
-   "title_original": "スヌーピーがケーキのろうそくを吹き消す姿も♪ ユニクロ WOMEN「ピーナッツ UT」6種が12月中旬販売予定！各1,990円（税込）",
-   "source": "にじめん",
-   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/da1d3c8714034b78850d967ad17623f0.png",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-15T10:20:28+00:00",
-   "title_ja": "ユニクロ、ピーナッツの新作UTを12月中旬に発売へ",
-   "summary_ja": "ユニクロは、スヌーピーなどをデザインしたウィメンズの「ピーナッツ UT」全6種を12月中旬に発売予定です。価格は各1990円（税込）となります。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "dc083487368553a5",
-   "url": "https://www.sanyonews.jp/article/1955730",
-   "title_original": "GU、フランチェスコ・リッソ監修の2026年秋冬コレクションを発表 多様なライフスタイルに寄り添う6つのコンセプト",
-   "source": "山陽新聞",
-   "image": "https://static.sanyonews.jp/image/article/size1/1/0/5/a/105a4051309093d24c9b7d4e50aab201_1.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-15T09:15:39+00:00",
-   "title_ja": "GU、フランチェスコ・リッソ監修の2026年秋冬を発表",
-   "summary_ja": "GUは、フランチェスコ・リッソ氏が監修する2026年秋冬コレクションの発表を行いました。多様なライフスタイルに合わせた6つのコンセプトを展開します。",
-   "category": "新商品・コラボ",
-   "brand": "GU",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "0062243856a90fb6",
-   "url": "https://news.yahoo.co.jp/articles/06dbdf4a8bb747744f016a4bc6e5917edfee6d1a",
-   "title_original": "「ハローキティ」新作UTがユニクロから12月上旬に発売！「リボン」にフィーチャーした、大人向けのシンプルな4デザイン",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261115-00000027-isd-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-15T03:20:02+00:00",
-   "title_ja": "ユニクロがハローキティの新作UTを12月上旬発売 リボンのデザイン4種",
-   "summary_ja": "ユニクロは「ハローキティ」の新作UTコレクションを12月上旬から販売します。トレードマークであるリボンをモチーフにし、大人が着用しやすいシンプルで落ち着いた4種類のデザインが用意されています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
   }
  ]
 }
