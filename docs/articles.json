@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T02:29:05.659107+09:00",
+ "updated_at": "2026-12-16T17:14:03.513192+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -24,7 +24,6 @@
   "AFR",
   "ALBA Net",
   "Academia Mag",
-  "Alvinology",
   "Anime News Network",
   "AnimeMojo.com",
   "Anmo Sugoi",
@@ -106,8 +105,10 @@
   "MoneyDigest",
   "Moneycontrol.com",
   "MySA",
+  "National Retail Federation | NRF",
   "NewsBreak: Local News & Alerts",
   "NewsBytes",
+  "Newswav",
   "Nikkei Asia",
   "Nova.ie",
   "Oggi.jp",
@@ -139,6 +140,7 @@
   "Sugar & Cream",
   "Sustainable Japan",
   "THE MAGIC RAIN",
+  "TORSO JACK",
   "TRILL",
   "The Business Journals",
   "The Courier Mail",
@@ -181,10 +183,12 @@
   "tmnotizie.com",
   "www.bleague.jp",
   "www.marketscreener.com",
+  "www.razonysaber.com",
   "│BABYDOT（ベイビードット）",
   "いわき民報社",
   "ぐんぐるブログ",
   "にじめん",
+  "ねとらぼ",
   "ぴあエンタメ情報",
   "まいどなニュース",
   "アニメ！アニメ！",
@@ -204,7 +208,6 @@
   "中国新聞デジタル",
   "中日新聞Web",
   "亜州日報",
-  "京都新聞デジタル",
   "企業家倶楽部",
   "信濃毎日新聞デジタル",
   "千葉テレビ放送",
@@ -231,21 +234,28 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 385,
+ "count": 386,
  "detail_count": 231,
  "digest": {
-  "headline": "ユニクロ最新情報：業界2位浮上や国内外の展開まとめ",
+  "headline": "ファーストリテイリングがH&Mを抜き業界2位へ浮上、国内外で新コラボも続々発表",
   "points": [
    {
-    "text": "ファーストリテイリングがH&Mを抜き、ファストファッション業界2位へ浮上しました。また、米アトランタへの初出店や韓国での売上高2兆ウォン突破など国内外で展開を広げています。",
+    "text": "ファーストリテイリングがH&Mを上回り、ファストファッション業界の2位に浮上しました。また時価総額が増加するなど好調な業績を見せています。",
     "ids": [
-     "fc1170222f609264",
-     "943fd148f61de72e",
-     "3983e833d9d29907"
+     "3983e833d9d29907",
+     "9765334449b9b65b"
     ]
    },
    {
-    "text": "ユニクロはセオリーとのコラボダウンやスタジオジブリ、ポケモンなどの新作コレクションを発表しました。さらに、軽さと保温性を両立した「ライトダウンボリュームジャケット」も登場しています。",
+    "text": "ユニクロの韓国事業における年間売上高が2兆ウォンを突破し、現地での児童福祉への貢献で大臣表彰を受賞しました。さらに米アトランタへの初出店も決定しています。",
+    "ids": [
+     "943fd148f61de72e",
+     "fc1170222f609264",
+     "a0b072301699639b"
+    ]
+   },
+   {
+    "text": "ユニクロがセオリーとのコラボダウンやスタジオジブリとの新作を発表したほか、ポケモンやミッフィーなどの多彩なUTコレクションが展開されています。",
     "ids": [
      "91d86970758916eb",
      "a24ac7e7da4bb365",
@@ -253,24 +263,81 @@
     ]
    },
    {
-    "text": "GUとサンリオキャラクターズによるコラボコレクションの発売予定日が変更されたほか、ファーストリテイリングの時価総額が急伸し株価指標で上位にランクインしました。",
-    "ids": [
-     "3fab2bbc7088ad47",
-     "9765334449b9b65b"
-    ]
-   },
-   {
-    "text": "ユニクロ ミッフィー UTがXで3日に6件投稿されました。",
+    "text": "SNSでは「ユニクロ きのこ組ユニクロTシャツ」が継続人気を集め、32件の投稿が寄せられています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-13T02:42:40.217906+09:00",
-  "generated_at": "2026-12-16T02:42:45.319327+09:00",
-  "article_count": 22,
-  "sig": "49330a9b0a36"
+  "from": "2026-12-13T17:26:57.133774+09:00",
+  "generated_at": "2026-12-16T17:27:01.107067+09:00",
+  "article_count": 24,
+  "sig": "c4a0f59f8cbf"
  },
  "items": [
+  {
+   "id": "85aba2bf9690c387",
+   "url": "https://nlab.itmedia.co.jp/research/articles/4150883",
+   "title_original": "冬でも半袖が必要な人へ！ ユニクロの“半袖極暖ヒートテック”が復活！ 「昔買ったものを10年くらい使ってました」「6枚買いました」「長袖は苦手なので冬はこれ一択」の声 | ウェア ねとらぼリサーチ",
+   "source": "ねとらぼ",
+   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1797404223_cab3cfec12010ef2e905054e90bf69c4.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-16T07:40:00+00:00",
+   "title_ja": "ユニクロの「半袖極暖ヒートテック」が復活販売で話題に",
+   "summary_ja": "ユニクロで冬場でも重宝される「半袖極暖ヒートテック」が復活し、ユーザーの間で話題となっている。長袖が苦手な層や重ね着を楽しみたい層から愛用されていたアイテムで、待望の再登場に歓喜の声が上がっている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "c5b274f9dd24f6cd",
+   "url": "https://torso-jack.com/uniqlo-peaceforall-holidaygiftcampaign",
+   "title_original": "この冬は大切な人に“平和への想い”を贈ろう！ユニクロ「PEACE FOR ALL」ホリデーギフトキャンペーン開催中",
+   "source": "TORSO JACK",
+   "image": "https://torso-jack.com/wp-content/uploads/2026/12/main-19.jpeg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-16T03:23:43+00:00",
+   "title_ja": "ユニクロ「PEACE FOR ALL」ホリデーギフトキャンペーンが開催中",
+   "summary_ja": "ユニクロが平和を願うチャリティTシャツプロジェクト「PEACE FOR ALL」のホリデーギフトキャンペーンを開催している。冬の贈り物として平和への想いを届ける取り組みとなっている。",
+   "category": "サステナビリティ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "3adb975181f386c7",
+   "url": "https://news.yahoo.co.jp/expert/articles/3838a64a0f77c89a2def5e84fa24f0939088ddce",
+   "title_original": "「ゴジラ」、濱口竜介、ユニクロ支援の短編。オスカー候補入りに一歩近づいた日本関連作は？（猿渡由紀） - エキスパート",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/saruwatariyuki/02788613/title-1797383216569.jpeg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-16T01:10:11+00:00",
+   "title_ja": "ユニクロ支援の短編映画などが米アカデミー賞候補に急接近",
+   "summary_ja": "米アカデミー賞の候補入りに近づく日本関連作品が取り上げられ、その中でユニクロが支援する短編映画の動きが報じられている。「ゴジラ」や濱口竜介監督の関連作とともに、ユニクロによる文化支援施策が関心を集めている。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "cbe19f1c61eb5116",
+   "url": "https://news.yahoo.co.jp/articles/ffa8b3c1bc3dab2230c9fc8481a7872f1403c5b9/images/000",
+   "title_original": "【ヤフコメで話題】「ユニクロの品質やデザインに対する評価」「昔の服と現代の既製服の違い」 - ファッションの価値観を巡る議論",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4yMZh8gX-9_94YqblbDCKuI_z_Uv2qvRiP4B-NS1q-PwhQZndmJoUXNJvKSaOq8LS2WfMQFj28gKLDUElmBdThQ3jpAQ1q4Q8c_ZiU0p6sQjgq_bi5B6yu4vlE6Wu176hA==",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-15T22:26:14+00:00",
+   "title_ja": "ユニクロの品質やデザインの評価を巡りネットで議論 ファッションの価値観に注目",
+   "summary_ja": "ユニクロの品質やデザインに対する評価や、過去の服と現代における既製服の違いなどを巡り、インターネット上でファッションの価値観に関する議論が広がっています。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "detail_tries": 1
+  },
   {
    "id": "91d86970758916eb",
    "url": "https://news.yahoo.co.jp/articles/27c3b16042930a58da69cfa69aceb35cb2cdd4da/images/002",
@@ -285,7 +352,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "a0b072301699639b",
@@ -365,6 +432,70 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "603f384905f30461",
+   "url": "https://newswav.com/article/free-treats-and-limited-edition-designs-uniqlo-celebrates-its-118-mall-open-A2612_SP9uGw",
+   "title_original": "Free Treats And Limited-Edition Designs: UNIQLO Celebrates Its 118 Mall Opening",
+   "source": "Newswav",
+   "image": "https://thestoly.com/wp-content/uploads/2026/12/Offer-post-69-150x150.png",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-15T04:34:23+00:00",
+   "title_ja": "ユニクロが118 Mall店オープンを記念し限定デザインや無料プレゼントを実施",
+   "summary_ja": "ユニクロが「118 Mall」での新規店舗オープンを記念したイベントを開催。来店客に向けた無料の限定スイーツ配布や、限定デザイン商品の展開などを通してオープンを盛り上げている。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "a22416e36bfbd16b",
+   "url": "https://www.razonysaber.com/en/2026/sports/ririka-hironaka-salida-uniqlo-diciembre-2026-en",
+   "title_original": "Ririka Hironaka to leave Uniqlo’s athletics team and company at year-end",
+   "source": "www.razonysaber.com",
+   "image": "https://www.razonysaber.com/fotos/ririka-hironaka-salida-uniqlo-diciembre-2026-arc-93f31e93.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-15T04:30:41+00:00",
+   "title_ja": "陸上女子の廣中璃梨佳が年内でユニクロ陸上競技部とユニクロを退社へ",
+   "summary_ja": "ユニクロ陸上競技部に所属する女子陸上選手の廣中璃梨佳が、年末をもって同陸上部およびユニクロ社を退社することが発表された。これまでの活動を締めくくり、年内でチームを離れることとなる。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "e86d47b0f9d2e31f",
+   "url": "https://www.markhub24.com/post/uniqlo-and-consumer-demand-for-functional-everyday-clothing",
+   "title_original": "Uniqlo and Consumer Demand for Functional Everyday Clothing",
+   "source": "MarkHub24",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-15T03:30:20+00:00",
+   "title_ja": "ユニクロと機能的な日常着に対する消費者需要の動向",
+   "summary_ja": "ユニクロと機能的な日常着に対する消費者の需要に関する記事です。消費者が日常着に求める機能性や実用性の高まりにおいて、ユニクロの製品がどのような消費者ニーズに対応しているかについて取り上げています。",
+   "category": "業績・経営",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
+   "id": "4958f1697bda1ada",
+   "url": "https://nrf.com/podcast/how-fast-retailing-balances-creativity-culture-and-technology",
+   "title_original": "How Fast Retailing balances creativity, culture and technology",
+   "source": "National Retail Federation | NRF",
+   "image": "https://a-us.storyblok.com/f/1021220/3410x2582/0aaa3355ef/uniqlo_nyc.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-15T00:00:00+00:00",
+   "title_ja": "ファーストリテイリングが追求する創造性とテクノロジーの両立（全米小売協会記事）",
+   "summary_ja": "全米小売協会（NRF）による解説記事。ファーストリテイリングが企業文化やクリエイティビティの向上と、最新テクノロジーの導入をどのようにバランスよく推進しているかを取り上げている。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
    "has_detail": true
   },
   {
@@ -6317,118 +6448,6 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "76e082bbad43cb5d",
-   "url": "https://www.vietnam.vn/en/ty-phu-nhat-ban-co-gan-70-ty-usd-4h-chieu-roi-van-phong-ve-an-com-voi-vo",
-   "title_original": "The Japanese billionaire, with nearly $70 billion, leaves the office at 4 PM to have dinner with his wife.",
-   "source": "Vietnam.vn",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/16/1794816263182_tadashi-yanaiforbes-cropped-1794637913002.jpeg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-16T07:41:00+00:00",
-   "title_ja": "ファーストリテイリング柳井会長のライフスタイルを紹介",
-   "summary_ja": "ファーストリテイリングの経営トップである柳井正氏の日常や、夕方4時に退社して妻と夕食を共にする生活スタイルについて報じている。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "8d9868a75c2507b0",
-   "url": "https://news.yahoo.co.jp/articles/b92ac9f794d19e220645f1e821176708851c1bf8",
-   "title_original": "ユニクロの「スヌーピー」キッズコレクションに注目！“ミュージックタイム”がテーマのスウェットシャツ、UVカットキャップ全8種",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261116-00000018-isd-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-16T03:10:03+00:00",
-   "title_ja": "ユニクロが「スヌーピー」キッズコレクション発表 スウェットなど全8種",
-   "summary_ja": "ユニクロから「ミュージックタイム」をテーマにしたスヌーピーのキッズコレクションが登場します。ラインナップにはスウェットシャツやUVカットキャップなど全8種類のアイテムが揃っています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "658a0c83fdbf657b",
-   "url": "https://soranews24.com/2026/11/16/studio-ghibli-and-uniqlo-reveal-brand-new-t-shirt-collaboration-pics",
-   "title_original": "Studio Ghibli and Uniqlo reveal brand-new T-shirt collaboration [Pics]",
-   "source": "SoraNews24",
-   "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/11/0_90455f.jpg?w=1200&h=630&crop=1",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-16T03:00:29+00:00",
-   "title_ja": "ユニクロとスタジオジブリが新作コラボTシャツを発表 画像も公開",
-   "summary_ja": "ユニクロがスタジオジブリとの新たなコラボレーションTシャツを発表しました。新作Tシャツのデザイン画像が公開されており、ジブリ作品の世界観を楽しめるコレクションとなっています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "1f6e4b5dff42367d",
-   "url": "https://www.moneydigest.sg/uniqlo-is-giving-away-mini-fleece-charms-and-foldable-travel-bags-from-20-november",
-   "title_original": "UNIQLO Is Giving Away Mini Fleece Charms and Foldable Travel Bags From 20 November",
-   "source": "MoneyDigest",
-   "image": "https://www.moneydigest.sg/wp-content/uploads/2026/11/res-Unknown-218.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-16T02:35:22+00:00",
-   "title_ja": "ユニクロ、11月20日よりミニフリースチャーム等をプレゼント",
-   "summary_ja": "ユニクロは11月20日より、ミニフリースチャームや折りたたみ式トラベルバッグのプレゼント企画を実施することを発表しました。購入者向けの特別なキャンペーンとなります。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "0887fe7ce821e054",
-   "url": "https://news.yahoo.co.jp/articles/b66fc7d1009c2ad037076ad5ddebe7b3127770b2",
-   "title_original": "「スヌーピー」の新作UTが可愛い！スウェットシャツ、UVカットキャップも揃えた全12アイテム（インサイド）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261116-00000010-isd-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-16T02:20:02+00:00",
-   "title_ja": "スヌーピーの新作UTが登場 スウェットやキャップなど全12種を展開",
-   "summary_ja": "ユニクロからスヌーピーデザインの新作UTコレクションが登場します。スウェットシャツやUVカット機能付きキャップなどもラインナップされ、全12種類のアイテムが展開されます。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "bce83effefeed783",
-   "url": "https://alvinology.com/2026/11/16/uniqlo-and-studio-ghibli-launch-new-live-for-today-my-dear-ut-collection-in-singapore-this-december",
-   "title_original": "UNIQLO and Studio Ghibli Launch New ‘LIVE FOR TODAY, MY DEAR’ UT Collection in Singapore This December",
-   "source": "Alvinology",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-16T01:30:00+00:00",
-   "title_ja": "ユニクロがスタジオジブリとの新作コラボUTをシンガポールで12月に発売へ",
-   "summary_ja": "ユニクロは、スタジオジブリとコラボレーションした新作UTコレクション「LIVE FOR TODAY, MY DEAR」を、12月にシンガポールで発売することを発表した。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "9899ac200dfb97a9",
-   "url": "https://www.kyoto-np.co.jp/articles/-/1823008",
-   "title_original": "ユニクロがなぜ京都市に旗艦店を出店したのか「ここだけ」のレアな光景と世界を見据えた「京都戦略」",
-   "source": "京都新聞デジタル",
-   "image": "https://kyoto-np.ismcdn.jp/mwimgs/0/0/1200wm/img_001b21c14a3336ea49fb54611317cdb22253641.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-15T19:50:00+00:00",
-   "title_ja": "ユニクロが京都市に旗艦店を出店した背景と世界を見据えた京都戦略",
-   "summary_ja": "ユニクロが京都市内に旗艦店を開設した理由と、同店限定で見られる特徴的な光景を紹介しています。世界市場への展開を見据えたユニクロ独自の京都戦略について解説がなされています。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
    "has_detail": true
   }
  ]
