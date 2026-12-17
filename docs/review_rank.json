@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T05:34:48.724838+09:00",
+ "updated_at": "2026-12-17T12:51:15.298000+09:00",
  "criteria": {
   "title": "レビュー人気の判断基準",
   "formula": "点数 ＝ 直近7日のレビュー増加数 × 勢い ＋ 見出しに出た回数 × 5",
@@ -19,7 +19,7 @@
  ],
  "history_since": "2026-09-19",
  "history_days": 17,
- "catalog_size": 2995,
+ "catalog_size": 3001,
  "count": 53,
  "items": [
   {
@@ -446,8 +446,48 @@
    "rising": false
   },
   {
-   "key": "UQ:E461003-000",
+   "key": "UQ:E486624-000",
    "rank": 18,
+   "brand": "ユニクロ",
+   "name": "ダウンパーカ",
+   "genders": [
+    "キッズ"
+   ],
+   "price": 7990,
+   "promo": 7990,
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486624/item/jpgoods_09_486624_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E486624-000/00?colorDisplayCode=09",
+   "rating": 4.2,
+   "reviews": 7,
+   "reviews7": 1,
+   "capped": false,
+   "prev7": 0,
+   "mentions7": 13,
+   "mention_titles": [
+    {
+     "t": "画像・写真 | ユニクロ「感謝祭」、“オフ価格”アイテム紹介 2000円引き「シームレスダウンパーカ」など 13枚目",
+     "s": "オリコンニュース",
+     "u": "https://www.oricon.co.jp/news/2494484/photo/13"
+    },
+    {
+     "t": "機能性も見た目も妥協したくない人へ。この冬買いたい「ユニクロ」の高機能ダウン「ハイブリッドダウンパーカ」",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/8aa8bbc678d0787e1ac5567b7ddbc2e951c3afb9"
+    },
+    {
+     "t": "迷ったら定番人気の黒を。この冬買いたい「ユニクロ」の高機能ダウン「シームレスダウンパーカ」 (MEN’S NON-NO WEB)",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/294fb743c9337814a8fc963add997e5efb224d5a/images/000"
+    }
+   ],
+   "score": 66,
+   "momentum": 1.29,
+   "new": false,
+   "rising": false
+  },
+  {
+   "key": "UQ:E461003-000",
+   "rank": 19,
    "brand": "ユニクロ",
    "name": "ヒートテッククルーネックT/9分袖",
    "genders": [
@@ -471,7 +511,7 @@
   },
   {
    "key": "UQ:E450195-000",
-   "rank": 19,
+   "rank": 20,
    "brand": "ユニクロ",
    "name": "フリースジャケット",
    "genders": [
@@ -502,46 +542,6 @@
    ],
    "score": 62,
    "momentum": 1.02,
-   "new": false,
-   "rising": false
-  },
-  {
-   "key": "UQ:E486624-000",
-   "rank": 20,
-   "brand": "ユニクロ",
-   "name": "ダウンパーカ",
-   "genders": [
-    "キッズ"
-   ],
-   "price": 7990,
-   "promo": 7990,
-   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486624/item/jpgoods_09_486624_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E486624-000/00?colorDisplayCode=09",
-   "rating": 4.2,
-   "reviews": 7,
-   "reviews7": 1,
-   "capped": false,
-   "prev7": 0,
-   "mentions7": 12,
-   "mention_titles": [
-    {
-     "t": "機能性も見た目も妥協したくない人へ。この冬買いたい「ユニクロ」の高機能ダウン「ハイブリッドダウンパーカ」",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/8aa8bbc678d0787e1ac5567b7ddbc2e951c3afb9"
-    },
-    {
-     "t": "迷ったら定番人気の黒を。この冬買いたい「ユニクロ」の高機能ダウン「シームレスダウンパーカ」 (MEN’S NON-NO WEB)",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/294fb743c9337814a8fc963add997e5efb224d5a/images/000"
-    },
-    {
-     "t": "「女性ですが、毎年買い替えてます！」 ユニクロの“メンズダウンパーカ”が大人気 「冬はまじでこれがないと生きていけない」「軽くて動きやすく寒さ知らず」 (ねとらぼ)",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa29kNXI4X2lJejlpbnpPN1gxWnZuczRMckc0V0p0cE1Pckx5elpuWEgwQnJXNlJja2ZDWWc1d2U4TTllQmNSZ3dIcTVYTGlzNWpEbWRzcVlydzlyNk1wQlFZUmdJWTJxd19RYlIteWtoUFBzcW5NZ20yeEp2ak1vNW9QVTktT2k4UDEzbWJR?oc=5"
-    }
-   ],
-   "score": 61,
-   "momentum": 1.29,
    "new": false,
    "rising": false
   },

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T05:32:24.243261+09:00",
+ "updated_at": "2026-12-17T12:49:18.737524+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -87,7 +87,6 @@
   "Kstyle",
   "L'Officiel Philippines",
   "LASISA",
-  "LEE",
   "LIMO | くらしとお金の経済メディア",
   "Lifestyle Asia Hong Kong",
   "LionhearTV",
@@ -156,6 +155,7 @@
   "TradingView",
   "Trend Hunter",
   "UOMO",
+  "UP TO DATE",
   "Vietnam.vn",
   "Vogue Japan",
   "WSB-TV",
@@ -170,10 +170,10 @@
   "Yahoo!ニュース",
   "Your Oregon News",
   "fashion headline",
-  "https://connec2.jp/",
   "https://thainow.jp/",
   "lasisa.net",
   "madameFIGARO.jp",
+  "mi-mollet（ミモレ）",
   "openPR.com",
   "stylemagazines.com.au",
   "tmnotizie.com",
@@ -209,7 +209,6 @@
   "千葉テレビ放送",
   "千葉テレビ放送株式会社",
   "地域ニュースサイト号外NET",
-  "宮田理江",
   "寝屋川つーしん",
   "山陽新聞",
   "日本経済新聞",
@@ -234,42 +233,105 @@
  "count": 382,
  "detail_count": 226,
  "digest": {
-  "headline": "ファーストリテイリングが純利益5425億円を記録、韓国でも好調",
+  "headline": "ファーストリテイリング純利益増と国内外の最新動向",
   "points": [
    {
-    "text": "ファーストリテイリングの2026年度決算が発表され、純利益が前年同期比25.3％増の5425億円となりました。",
+    "text": "ファーストリテイリングの2026年度決算で、純利益が前年同期比25.3％増の5425億円となりました。",
     "ids": [
      "6d885b6ae907ef01"
     ]
    },
    {
-    "text": "韓国におけるユニクロの年間売上高が2,400億円（2兆ウォン）の大台を突破し、営業利益も大幅な増加を記録しました。",
+    "text": "ユニクロとセオリーの新作コラボダウンジャケットが1月1日に発売されるほか、集英社マンガコラボUT第4弾やジブリコラボなども話題です。",
+    "ids": [
+     "1cf8ff1ace4a94d2",
+     "401b689e3d914a6e",
+     "a24ac7e7da4bb365"
+    ]
+   },
+   {
+    "text": "韓国ユニクロの年間売上高が2,400億円を突破し、米アトランタへの初出店など海外展開も好調です。",
     "ids": [
      "1857068698ab3a3c",
-     "943fd148f61de72e",
-     "20770cc69e0a3ae1"
+     "fc1170222f609264"
     ]
    },
    {
-    "text": "ユニクロでは、ジャンプ作品やポケモン、ジブリなど数々の新作コラボやコレクションの展開が予告・発表されています。",
-    "ids": [
-     "1721931184de0f76",
-     "401b689e3d914a6e",
-     "02176757c695f833"
-    ]
-   },
-   {
-    "text": "ユニクロの「極暖ヒートテックカシミヤブレンドタートルネックT」は、レビューが7日で160件増えました。",
+    "text": "ユニクロ ULサックはXで3日に3件投稿されました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-14T05:38:43.761750+09:00",
-  "generated_at": "2026-12-17T05:38:45.309143+09:00",
+  "from": "2026-12-14T12:54:35.861838+09:00",
+  "generated_at": "2026-12-17T12:54:37.355638+09:00",
   "article_count": 24,
-  "sig": "8a0a3593e2f8"
+  "sig": "9f56e0867c27"
  },
  "items": [
+  {
+   "id": "1cf8ff1ace4a94d2",
+   "url": "https://uptodate.tokyo/uniqlo-x-theory-2027",
+   "title_original": "Uniqlo x Theory 新作コラボダウンジャケットが国内1月1日より発売",
+   "source": "UP TO DATE",
+   "image": "https://uptodate.tokyo/wp-content/uploads/2026/12/IMG_4569_FBCF407A-1024x1024.jpeg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-17T03:33:57+00:00",
+   "title_ja": "ユニクロとTheoryの新作コラボダウン、1月1日発売",
+   "summary_ja": "ユニクロとセオリーによる新作コラボレーションのダウンジャケットが、国内で1月1日より発売されることが明らかになりました。冬の定番アウターとして注目を集める注目のコレクションです。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "f248175bbffeccfd",
+   "url": "https://collabo-cafe.com/events/collabo/shueisha-100th-anniversary-ut-vol4-2026-pre-info",
+   "title_original": "集英社マンガUT第4弾をユニクロが“準備中”!? 予告画像が公開!",
+   "source": "コラボカフェ",
+   "image": "https://collabo-cafe.com/wp-content/uploads/shueisha-100th-anniversary-ut-vol4-teaser.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-17T02:30:33+00:00",
+   "title_ja": "ユニクロの「集英社マンガUT」第4弾の予告画像が公開",
+   "summary_ja": "ユニクロの人気Tシャツブランド「UT」から、集英社マンガとのコラボレーション第4弾が準備中であることが分かりました。公式から予告画像が公開され、ファンの間で期待が高まっています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "ae795278b67de806",
+   "url": "https://news.yahoo.co.jp/articles/c12a6b9789d9312e12f1a1ba480074e9a0fee0ff",
+   "title_original": "【ユニクロ】自分史上最高の美脚ボトム「タックワイドパンツ」が待望の再販スタート！（webマガジン mi-mollet）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00062515-mimollet-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-16T23:06:17+00:00",
+   "title_ja": "ユニクロの「タックワイドパンツ」が再販開始",
+   "summary_ja": "自分史上最高の美脚ボトムとして人気の高いユニクロの「タックワイドパンツ」が、待望の再販売をスタートしました。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "63030567c767c595",
+   "url": "https://news.yahoo.co.jp/articles/76a9f97cf765343f586db49528a0de829b5f88d5",
+   "title_original": "小田凱人＆デ グロート＆ビンクがワールドテニスの2026年ユニクロ車いすテニスツアーの世界チャンピオンに",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00036150-tennismagv-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-16T22:30:00+00:00",
+   "title_ja": "2026年ユニクロ車いすテニスツアーの王者が決定",
+   "summary_ja": "ワールドテニスにおける2026年ユニクロ車いすテニスツアーにて、小田凱人、デ グロート、ビンクの各選手が世界チャンピオンに輝きました。",
+   "category": "サステナビリティ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "1721931184de0f76",
    "url": "https://essential-japan.com/news/uniqlo-teases-new-manga-collection-featuring-8-shonen-jump-fan-favorites",
@@ -316,7 +378,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "1857068698ab3a3c",
@@ -332,7 +394,7 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "85aba2bf9690c387",
@@ -364,7 +426,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 5,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "c5b274f9dd24f6cd",
@@ -575,6 +637,22 @@
    "has_detail": true
   },
   {
+   "id": "b4d49485d20bb2f6",
+   "url": "https://en.fnnews.com/news/202612151001255215",
+   "title_original": "South Korea's Hope Bridge Puts Uniqlo's 200 Million Won Toward Vulnerable Groups' Disaster Insurance",
+   "source": "파이낸셜뉴스",
+   "image": "https://image.fnnews.com/resource/media/image/2026/12/15/202612151001536391_l.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-15T01:11:51+00:00",
+   "title_ja": "韓国の災害救助協会、ユニクロからの寄付金を活用",
+   "summary_ja": "韓国の希望ブリッジ全国災害救助協会が、ユニクロから提供された2億ウォンの資金を活用し、脆弱層向けの災害保険加入を支援していることが報じられました。",
+   "category": "サステナビリティ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
    "id": "cd3f29c8b942c4e1",
    "url": "https://baila.hpplus.jp/fashion/petitprice/85846",
    "title_original": "【UNIQLO（ユニクロ）】ワイドパンツ派も注目！ キレイめに着こなせる2027年春夏の新作デニム＆バレルレッグパンツ4選",
@@ -668,6 +746,38 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "8ea02372677e1bfe",
+   "url": "https://newswav.com/article/uniqlo-and-studio-ghibli-to-launch-new-ut-collection-in-malaysia-on-18-dece-A2612_2STIHF",
+   "title_original": "UNIQLO and Studio Ghibli to Launch New UT Collection in Malaysia on 18 December From RM39.90",
+   "source": "Newswav",
+   "image": "https://imgproxy.newswav.com/1000x0,q50=/https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1WpvmJSUBCu_fUOc51bSgEWB_RTuTd8O4fbqmfYECqT2MKdpBy5Y7hQbdsbPftX3c5VxONPPzXR1RK4nH-TP366Xavui5YHSKAfPlx0kA02XpaDt3aoLin55FXKRAgTIqTa9QSGESwwGXQS7vLIfGc6sUOOD1x_MtrBeAOK-8Wn59t1CReZZ9qqKprm2y/s16000/KV(1).jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-14T05:01:57+00:00",
+   "title_ja": "ユニクロ、マレーシアでスタジオジブリの新作UTコレクションを12月18日に発売",
+   "summary_ja": "ユニクロは、マレーシアにおいてスタジオジブリとコラボレーションした新作UTコレクションを12月18日に発売する。価格は39.90マレーシアリンギットから展開される予定となっている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "fe36b34f4149ae7e",
+   "url": "https://mi-mollet.com/articles/image/62515",
+   "title_original": "【ユニクロ】自分史上最高の美脚ボトム「タックワイドパンツ」が待望の再販スタート！",
+   "source": "mi-mollet（ミモレ）",
+   "image": "https://mi-mollet.ismcdn.jp/mwimgs/d/2/-/img_d2ab177656f77392e4167440c1eab831527898.jpg?rd=202612171112",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-14T03:00:00+00:00",
+   "title_ja": "ユニクロの「タックワイドパンツ」が待望の再販を開始",
+   "summary_ja": "美脚シルエットで人気のユニクロのタックワイドパンツが、再び販売をスタートしました。多くの支持を集める定番ボトムスの再登場となります。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
    "has_detail": true
   },
   {
@@ -3500,7 +3610,7 @@
    "category": "サステナビリティ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "fe5847bcaeae614c",
@@ -6268,118 +6378,6 @@
    "category": "キャンペーン・セール",
    "brand": "ユニクロ",
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "ef04cca0cd1f1bf2",
-   "url": "https://lee.hpplus.jp/column/3793515",
-   "title_original": "【ユニクロ×セシリー バンセン】新作ウェア全試着！花刺繍×フリースの大人かわいいアイテムを本音レビュー【2026秋冬】",
-   "source": "LEE",
-   "image": "https://lee.hpplus.jp/wp-content/uploads/2026/11/13/c34f9f7394c0bad87e25953fd155552f.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-17T03:00:00+00:00",
-   "title_ja": "ユニクロ×セシリー・バンセン新作ウェア全試着レビュー",
-   "summary_ja": "2026年秋冬コレクションとして登場したユニクロとセシリー・バンセンのコラボ新作を全試着。花刺繍やフリースを取り入れた大人かわいいアイテムを本音でレビューします。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "42a1ede65e965626",
-   "url": "https://www.wwdjapan.com/articles/2553507",
-   "title_original": "ユニクロが平野歩夢の公式ドキュメンタリー「AYUMU」を公開 平野選手が登壇する特別上映会も実施",
-   "source": "WWDJAPAN",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-17T02:03:12+00:00",
-   "title_ja": "ユニクロ、平野歩夢選手の公式ドキュメンタリー「AYUMU」を公開へ",
-   "summary_ja": "ユニクロは、スノーボーダー・スケートボーダーの平野歩夢選手に密着した公式ドキュメンタリー「AYUMU」の公開を発表しました。平野選手が登壇する特別上映会もあわせて実施されます。",
-   "category": "広告・タレント",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "d661fabcf4032d49",
-   "url": "https://connec2.jp/23242",
-   "title_original": "ユニクロの「中国神話」に幕か、世界最大だった上海旗艦店を3分の1に縮小",
-   "source": "https://connec2.jp/",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-17T02:00:59+00:00",
-   "title_ja": "ユニクロ、世界最大級だった上海旗艦店を3分の1へ大幅縮小へ",
-   "summary_ja": "中国市場で展開してきたユニクロが、かつて世界最大規模を誇った上海の旗艦店の売り場を3分の1の規模へと大幅に縮小することが分かりました。中国における戦略の見直しが進められています。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "56c66cafe6db5bad",
-   "url": "https://riemiyata.com/news/94109",
-   "title_original": "「UNIQLO and Cecilie Bahnsen（ユニクロ アンド セシリー バンセン）」2026秋冬コレクションを発売 フリースをフェミニンに",
-   "source": "宮田理江",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-17T01:42:40+00:00",
-   "title_ja": "ユニクロ、セシリー・バンセンとの2026秋冬コレクションを発売",
-   "summary_ja": "ユニクロは「UNIQLO and Cecilie Bahnsen」の2026年秋冬コレクションの発売を開始しました。フリース素材を取り入れ、フェミニンで柔らかなデザインに仕上げています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "f6341478f9f700bb",
-   "url": "https://limo.media/articles/-/146455",
-   "title_original": "スヌーピーのハグに、花を抱えるウッドストックも！〈ユニクロ〈1990円スヌーピー新作Tシャツ〉3つ。レトロな古着のようなビンテージ感もいい 2026年12月中旬発売予定！仲間との心温まるシーンにほっこり！ | 概要 | LIMO | くらしとお金の経済メディア",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://limo.ismcdn.jp/mwimgs/d/6/1200w/img_d6daf8d0416db28ff4e1b689721874a6176044.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-17T00:10:00+00:00",
-   "title_ja": "ユニクロ「スヌーピー」新作Tシャツが2026年12月中旬に発売予定",
-   "summary_ja": "ユニクロからスヌーピーやウッドストックが描かれたビンテージ感のある新作Tシャツが登場します。仲間との心温まるシーンがデザインされた全3種類で、価格は各1990円、2026年12月中旬からの発売が予定されています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "bf7c94b7a935ebc4",
-   "url": "https://www.fastretailing.com/eng/group/news/2611171100.html",
-   "title_original": "UNIQLO Renews Partnership with the Swedish Ski Association and Swedish Curling Association - Also Supports Next-Generation Development through Event at Karuizawa International Curling | FAST RETAILING CO., LTD.",
-   "source": "Fast Retailing Co",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T00:00:00+00:00",
-   "title_ja": "ユニクロ、スウェーデン・スキーおよびカーリング協会とのパートナーシップを更新",
-   "summary_ja": "ユニクロはスウェーデン・スキーおよびカーリング協会とのパートナーシップ継続を発表しました。軽井沢国際カーリングでのイベントを通じて次世代育成も支援します。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "90d4b5173c8563c0",
-   "url": "https://www.fastretailing.com/jp/group/news/2611171100.html",
-   "title_original": "スウェーデンスキー連盟・カーリング協会とのパートナーシップを更新 軽井沢国際カーリングで次世代育成活動を実施",
-   "source": "Fast Retailing Co",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-17T00:00:00+00:00",
-   "title_ja": "ファーストリテイリング、スウェーデン代表チームとのパートナーシップを更新",
-   "summary_ja": "ファーストリテイリングはスウェーデンスキー連盟およびカーリング協会とのパートナーシップ継続を発表した。軽井沢国際カーリングでは次世代育成活動も実施する。",
-   "category": "サステナビリティ",
-   "brand": "グループ",
-   "importance": 4,
    "has_detail": true
   }
  ]
