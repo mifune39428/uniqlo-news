@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T21:01:39.537393+09:00",
+ "updated_at": "2026-12-18T06:36:33.666194+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -23,6 +23,7 @@
   "AFPBB News",
   "AFR",
   "ALBA Net",
+  "AOL.com",
   "Academia Mag",
   "Anime News Network",
   "AnimeMojo.com",
@@ -56,7 +57,6 @@
   "Fashionsnap.com",
   "Fast Company",
   "Fast Retailing Co",
-  "Fibre2Fashion",
   "FlipItMoney",
   "Forbes",
   "Foro3D",
@@ -117,6 +117,7 @@
   "RBB TODAY",
   "Rafu Shimpo",
   "Record China",
+  "Retail Insider",
   "Retail News Asia",
   "Retail4growth",
   "SEVENTIE TWO",
@@ -138,7 +139,6 @@
   "The Business Journals",
   "The Courier Mail",
   "The Economic Times",
-  "The Journal",
   "The Korea Daily",
   "The Korea Times",
   "The Manila Times",
@@ -228,44 +228,146 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 378,
- "detail_count": 223,
+ "count": 380,
+ "detail_count": 227,
  "digest": {
-  "headline": "純利益増や海外出店、集英社UTなど新作コラボが話題に",
+  "headline": "ファーストリテイリングが純利益増を達成、国内外で新店やコラボ展開も続々",
   "points": [
    {
-    "text": "ファーストリテイリングの純利益が前年同期比25.3％増の5425億円となった。",
+    "text": "ファーストリテイリングの2026年度決算が発表され、純利益が前年同期比25.3％増の5425億円となりました。",
     "ids": [
      "6d885b6ae907ef01"
     ]
    },
    {
-    "text": "韓国ユニクロの売上高が2,400億円を突破し、米アトランタへの初出店も判明した。",
+    "text": "ユニクロはカナダ・オタワに3号店を出店するほか、米アトランタへの初出店も明らかになりました。",
     "ids": [
-     "1857068698ab3a3c",
+     "ada71d84a9bccfe6",
      "fc1170222f609264"
     ]
    },
    {
-    "text": "セオリーやジブリとのコラボ新作、集英社マンガUT第4弾の登場が予告された。",
+    "text": "ユニクロとセオリーによる新作コラボダウンが1月1日に発売されるほか、集英社マンガUT第4弾などの新作も予告されています。",
     "ids": [
      "1cf8ff1ace4a94d2",
-     "a24ac7e7da4bb365",
-     "1721931184de0f76"
+     "401b689e3d914a6e",
+     "91d86970758916eb"
     ]
    },
    {
-    "text": "SNSでは「きのこ組ユニクロTシャツ」がXで3日に33件投稿され話題を集めている。",
+    "text": "韓国ユニクロの年間売上高が2,400億円を突破し、営業利益も大幅な増加を記録しました。",
+    "ids": [
+     "1857068698ab3a3c"
+    ]
+   },
+   {
+    "text": "SNSでは「ユニクロ ハイキュー UT」が話題となり、Xで3日に4件の投稿がありました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-14T21:15:26.817752+09:00",
-  "generated_at": "2026-12-17T21:18:06.440049+09:00",
+  "from": "2026-12-15T06:41:50.197162+09:00",
+  "generated_at": "2026-12-18T06:41:56.318010+09:00",
   "article_count": 24,
-  "sig": "06ccc552474b"
+  "sig": "db7abc3e7db8"
  },
  "items": [
+  {
+   "id": "f7ef8ec7b23b2f46",
+   "url": "https://news.yahoo.co.jp/articles/dd8512400746f63564777a3e67cac189ba7b5fd2",
+   "title_original": "ユニクロ、ポケモンの生態を“スケッチ風”に描く新作Tシャツ。図鑑No.や観察メモもユニークなメンズ・キッズ全10種",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000001-imptrw-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-17T21:00:00+00:00",
+   "title_ja": "ポケモンをスケッチ風に描いた新作Tシャツがユニクロから登場",
+   "summary_ja": "ポケモンの生態をスケッチ風のデザインで表現した新作Tシャツが発売されます。図鑑番号や観察メモをあしらったユニークな仕様で、メンズとキッズ全10種類を展開します。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "b05eeac7634524cb",
+   "url": "https://news.yahoo.co.jp/articles/135148fcf9bc31796159caa4a390f2aadc93fe1d",
+   "title_original": "ユニクロ、「トムとジェリー」などレトロ3作品の新作ウィメンズUT。欧米クラシックな全6種類（トラベル Watch）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000005-imptrw-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-17T21:00:00+00:00",
+   "title_ja": "トムとジェリーなどレトロ作品のウィメンズUTがユニクロで発売",
+   "summary_ja": "「トムとジェリー」をはじめとするレトロな3作品をモチーフにした、ウィメンズ向けの新作UTが登場します。欧米のクラシックな世界観を取り入れた全6種類がラインナップされます。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "787ac2fc0e649e93",
+   "url": "https://www.trendhunter.com/trends/uniqlo-gifts-2026",
+   "title_original": "Cozy Winter Gifting Essentials: UNIQLO Curates a Holiday Gift Guide Around Everyday…",
+   "source": "Trend Hunter",
+   "image": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662544/662544_1_1200.jpeg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-17T15:31:00+00:00",
+   "title_ja": "ユニクロが冬のギフト向けに日常使いのアイテムを厳選提案",
+   "summary_ja": "ユニクロがホリデーシーズンに向けて、暖かく快適な冬のギフトにふさわしい日常使いのアイテムを厳選して紹介するガイドを公開しました。心温まる冬の贈り物選びを提案します。",
+   "category": "キャンペーン・セール",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "6571bb4336ba0def",
+   "url": "https://www.aol.com/articles/uniqlo-opening-9-locations-2027-120000000.html",
+   "title_original": "Uniqlo Is Opening 9 New Locations in 2027 (Are You Finally Getting One?)",
+   "source": "AOL.com",
+   "image": "https://hermes.media.static.aol.com/media/2026/12/17/f4364ce2-4274-3615-9bcc-29a892e41b54/43afdb94-118e-4b26-8b09-e1e1e7860a3b.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-17T12:00:00+00:00",
+   "title_ja": "ユニクロ、2027年に新店舗を9店舗オープンへ",
+   "summary_ja": "ユニクロが2027年に新たな9店舗を展開する予定であることが明らかになった。今後の新規出店や店舗網の拡大に向けた動きとして注目される。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "fe0d5d98612e4e04",
+   "url": "https://news.yahoo.co.jp/articles/b39834c1941e9bdfafb61abdca958126dba046c0/images/000",
+   "title_original": "「泣けてきた」「ありがとうございます！」ユニクロの動画に反響 M!LK塩﨑太智が声を担当 (オリコン)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ479Kfe1CEfF5ExKzmOSlQpmgA1R5XTBhAPvRUl36SjAkNIenavfrfCoFguud-z_3VZHd6dIYzhr2smmb4klzZoEfy6iTt1xbdP-51BqNEsjK",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-17T09:16:41+00:00",
+   "title_ja": "ユニクロの動画でM!LK塩﨑太智が声担当",
+   "summary_ja": "ユニクロが公開した動画において、ダンスボーカルグループ「M!LK」の塩﨑太智がナレーションなどの声を担当しました。その温かみのある演出や内容に対して、視聴者から多くの反響が寄せられています。",
+   "category": "広告・タレント",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "ada71d84a9bccfe6",
+   "url": "https://retail-insider.com/retail-insider/2026/12/uniqlo-confirms-third-ottawa-store-at-st-laurent-shopping-centre",
+   "title_original": "UNIQLO Confirms Third Ottawa Store at St. Laurent Shopping Centre",
+   "source": "Retail Insider",
+   "image": "https://retail-insider.com/wp-content/uploads/2026/12/image-28.png",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-17T06:18:00+00:00",
+   "title_ja": "ユニクロ、オタワのセント・ローランに3号店を出店へ",
+   "summary_ja": "ユニクロがカナダ・オタワのセント・ローラン・ショッピング・センターに同市内3店舗目となる新店を出店することを正式に発表しました。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "1cf8ff1ace4a94d2",
    "url": "https://uptodate.tokyo/uniqlo-x-theory-2027",
@@ -6248,70 +6350,6 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "a4ead364374900cb",
-   "url": "https://www.sanyonews.jp/article/1983909?kw=TED",
-   "title_original": "【ネパール大規模洪水・土砂災害 緊急支援】 ファーストリテイリング支援により瓦礫撤去とコミュニティインフラの復旧支援が決定",
-   "source": "山陽新聞",
-   "image": "https://static.sanyonews.jp/image/article/size1https://prtimes.jp/img/35080/398/resize/d35080-398-ddfa61795218d89a55d1-0.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-17T21:20:12+00:00",
-   "title_ja": "ネパール大規模洪水の復旧支援をファストリが決定",
-   "summary_ja": "ファーストリテイリングによるネパールの大規模洪水・土砂災害に対する支援が決定しました。瓦礫撤去やコミュニティインフラの復旧をサポートします。",
-   "category": "サステナビリティ",
-   "brand": "グループ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "a84ecae64896f0f7",
-   "url": "https://www.lifestyleasia.com/bk/style/fashion/uniqlo-studio-ghibli-ut-collection-mens-kids",
-   "title_original": "UNIQLO x Studio Ghibli UT Collection set to drop on December",
-   "source": "Lifestyle Asia Hong Kong",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T21:11:15+00:00",
-   "title_ja": "ユニクロ、スタジオジブリとのコラボUTコレクションを発売へ",
-   "summary_ja": "ユニクロとスタジオジブリによる人気のUTコレクションが、12月に発売される予定であることが発表されました。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "c4568cbe87abe64d",
-   "url": "https://www.thejournal.ie/uniqlo-dublin-shop-irish-interest-7229156-Nov2026",
-   "title_original": "What’s the big deal about Uniqlo, and why are shoppers so keen to see it in Dublin?",
-   "source": "The Journal",
-   "image": "https://img2.thejournal.ie/article/7229156/river/?height=400&version=7229255",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T18:54:19+00:00",
-   "title_ja": "ユニクロがダブリンに進出、現地での関心の高さに迫る",
-   "summary_ja": "アイルランドのメディアが、ダブリンにおけるユニクロの初出店に向けた現地の期待感やブランドの魅力について報じている。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "ba8e4fd263c8f580",
-   "url": "https://www.fibre2fashion.com/news/fashion-news/japan-s-uniqlo-opens-first-jaipur-store-22nd-in-india-315094-newsdetails.htm",
-   "title_original": "Japan's Uniqlo opens first Jaipur store, 22nd in India",
-   "source": "Fibre2Fashion",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T13:54:57+00:00",
-   "title_ja": "インド初となるジャイプール店をオープン",
-   "summary_ja": "ユニクロがインド国内で22店舗目となる店舗をジャイプールに初出店したことを伝えています。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 4,
    "detail_tries": 2
   }
  ]
