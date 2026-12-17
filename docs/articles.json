@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T12:49:18.737524+09:00",
+ "updated_at": "2026-12-17T21:01:39.537393+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -66,14 +66,11 @@
   "GoNintendo",
   "Good Housekeeping",
   "Grazia Singapore",
-  "Great Deals Singapore",
   "HardwareZone Singapore",
   "Howl.Link",
   "Hypebae",
   "Hypebeast",
-  "IFAB MEDIA",
   "ITmedia",
-  "India Retailing",
   "Indian Television Dot Com",
   "Insider Media Ltd",
   "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
@@ -109,6 +106,7 @@
   "Options, The Edge",
   "OregonLive.com",
   "Oui Speak Fashion (OSF)",
+  "PAP Magazine",
   "PR Newswire",
   "PR TIMES",
   "PRESIDENT Online（プレジデントオンライン）",
@@ -230,42 +228,42 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 382,
- "detail_count": 226,
+ "count": 378,
+ "detail_count": 223,
  "digest": {
-  "headline": "ファーストリテイリング純利益増と国内外の最新動向",
+  "headline": "純利益増や海外出店、集英社UTなど新作コラボが話題に",
   "points": [
    {
-    "text": "ファーストリテイリングの2026年度決算で、純利益が前年同期比25.3％増の5425億円となりました。",
+    "text": "ファーストリテイリングの純利益が前年同期比25.3％増の5425億円となった。",
     "ids": [
      "6d885b6ae907ef01"
     ]
    },
    {
-    "text": "ユニクロとセオリーの新作コラボダウンジャケットが1月1日に発売されるほか、集英社マンガコラボUT第4弾やジブリコラボなども話題です。",
-    "ids": [
-     "1cf8ff1ace4a94d2",
-     "401b689e3d914a6e",
-     "a24ac7e7da4bb365"
-    ]
-   },
-   {
-    "text": "韓国ユニクロの年間売上高が2,400億円を突破し、米アトランタへの初出店など海外展開も好調です。",
+    "text": "韓国ユニクロの売上高が2,400億円を突破し、米アトランタへの初出店も判明した。",
     "ids": [
      "1857068698ab3a3c",
      "fc1170222f609264"
     ]
    },
    {
-    "text": "ユニクロ ULサックはXで3日に3件投稿されました。",
+    "text": "セオリーやジブリとのコラボ新作、集英社マンガUT第4弾の登場が予告された。",
+    "ids": [
+     "1cf8ff1ace4a94d2",
+     "a24ac7e7da4bb365",
+     "1721931184de0f76"
+    ]
+   },
+   {
+    "text": "SNSでは「きのこ組ユニクロTシャツ」がXで3日に33件投稿され話題を集めている。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-14T12:54:35.861838+09:00",
-  "generated_at": "2026-12-17T12:54:37.355638+09:00",
+  "from": "2026-12-14T21:15:26.817752+09:00",
+  "generated_at": "2026-12-17T21:18:06.440049+09:00",
   "article_count": 24,
-  "sig": "9f56e0867c27"
+  "sig": "06ccc552474b"
  },
  "items": [
   {
@@ -298,7 +296,23 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
+  },
+  {
+   "id": "e2efdb008440231e",
+   "url": "https://www.pap-magazine.com/en/article/uniqlo-re-uniqlo-repair-workshop-daegu-holiday",
+   "title_original": "UNIQLO RE.UNIQLO Repair Workshop in Daegu Runs Until December 18",
+   "source": "PAP Magazine",
+   "image": "https://igcazquhkwxtqsaqpznx.supabase.co/storage/v1/object/public/media/press/2026-12-17/4/4-1.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-17T00:00:00+00:00",
+   "title_ja": "ユニクロ、韓国・大邱でリペアワークショップを12月18日まで開催",
+   "summary_ja": "ユニクロは韓国の大邱にて、衣服の修繕やアップサイクルを手がける「RE.UNIQLO Repair Workshop」を12月18日までの期間限定で開催している。",
+   "category": "サステナビリティ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "ae795278b67de806",
@@ -330,7 +344,7 @@
    "category": "サステナビリティ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "1721931184de0f76",
@@ -650,7 +664,7 @@
    "category": "サステナビリティ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "cd3f29c8b942c4e1",
@@ -721,7 +735,7 @@
    "url": "http://www.excite.co.jp/news/article/Nijimen_0000000000685503",
    "title_original": "GU×サンリオキャラクターズ、販売開始予定日が1月18日（月）に変更！ハローキティ＆シナモロールのハートモチーフコレクション",
    "source": "Excite エキサイト",
-   "image": "",
+   "image": "https://s.eximg.jp/exnews/feed/Nijimen/bb/Nijimen_0000000000685503/Nijimen_0000000000685503_1.jpg",
    "lang": "ja",
    "region": "jp",
    "published": "2026-12-14T11:39:00+00:00",
@@ -6299,86 +6313,6 @@
    "brand": "ユニクロ",
    "importance": 4,
    "detail_tries": 2
-  },
-  {
-   "id": "93496f5e928edc87",
-   "url": "https://infashionbusiness.com/home/news_details/8865/15",
-   "title_original": "UNIQLO Opens First Store In Jaipur, Marks Entry Into Rajasthan With Local Collaborations",
-   "source": "IFAB MEDIA",
-   "image": "https://infashionbusiness.com/admin_assets/images/products/infashion-1794911587.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T10:35:39+00:00",
-   "title_ja": "ユニクロ、ジャイプールに初出店しラジャスタン州へ進出",
-   "summary_ja": "ユニクロがインド・ジャイプールのパシフィック・モールに初出店し、同州への進出を果たしました。現地でのコラボレーションも実施しています。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "d9515f1ba4a126b9",
-   "url": "https://www.indiaretailing.com/uniqlo-opens-first-store-in-jaipur-at-pacific-mall-takes-india-store-count-to-22",
-   "title_original": "UNIQLO opens first store in Jaipur at Pacific Mall; takes India store count to 22",
-   "source": "India Retailing",
-   "image": "https://cdn.indiaretailing.com/images/4FK0XFEG_Uniqlo_jaipur.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T10:16:51+00:00",
-   "title_ja": "ユニクロがインド・ジャイプールに初出店、国内22店舗目に",
-   "summary_ja": "ユニクロがパシフィック・モールにジャイプール1号店をオープンしました。今回の出店により、インド国内の店舗数は合計22店舗となりました。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "995d422b129a736b",
-   "url": "https://news.shoninsha.co.jp/csr/324642",
-   "title_original": "ユニクロnews｜スウェーデンのスキー･カーリング代表支援を継続",
-   "source": "流通スーパーニュース",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-17T09:46:10+00:00",
-   "title_ja": "ユニクロ、スウェーデンのスキー・カーリング代表支援",
-   "summary_ja": "ユニクロは、スウェーデンのスキーおよびカーリング代表チームへの公式選手団ウェア提供などの支援継続を発表しました。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "720b564e36510186",
-   "url": "https://collabo-cafe.com/events/collabo/hellokitty-uniqlo-ut-ribbon-2026",
-   "title_original": "ハローキティ × ユニクロ リボンがテーマのUT 12月上旬より発売!",
-   "source": "コラボカフェ",
-   "image": "https://collabo-cafe.com/wp-content/uploads/hellokitty-ut-kv.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-17T07:30:22+00:00",
-   "title_ja": "ハローキティとユニクロがコラボ、リボンテーマのUT発売",
-   "summary_ja": "ハローキティとユニクロによる「UT」のコラボレーションコレクションが発表された。リボンをテーマにしたデザインで、12月上旬より販売が開始される予定。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "0f560bbe02dc988d",
-   "url": "https://www.greatdeals.com.sg/2026/11/17/uniqlo-free-mini-fleece-jacket-charms-travel-bags-november-2026",
-   "title_original": "UNIQLO Singapore Giving Away FREE Mini Fleece Jacket Charms and Travel Bags From Nov 20",
-   "source": "Great Deals Singapore",
-   "image": "https://cdn.greatdeals.com.sg/wp-content/uploads/2026/11/17143244/uniqlo-thank-you-festival-freebies-giveaway-nov-2026.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T06:44:22+00:00",
-   "title_ja": "シンガポールのユニクロ、11月20日からフリースチャームやバッグを無料配布",
-   "summary_ja": "シンガポールのユニクロが、11月20日よりミニフリースジャケットのチャームやトラベルバッグを無料でプレゼントするキャンペーンを実施する。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
