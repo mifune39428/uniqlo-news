@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T02:02:42.290465+09:00",
+ "updated_at": "2026-12-19T06:24:22.922110+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -227,31 +227,24 @@
  "count": 382,
  "detail_count": 230,
  "digest": {
-  "headline": "ファーストリテイリング好決算、ジャンプ＆FFのUT発表も続々",
+  "headline": "ファーストリテイリングの純利益増と注目コラボUT発表",
   "points": [
    {
-    "text": "ファーストリテイリングの2026年度決算で、純利益が前年同期比25.3％増の5425億円を記録しました。",
+    "text": "ファーストリテイリングの2026年度決算が発表され、純利益が前年同期比25.3％増の5425億円となりました。",
     "ids": [
      "6d885b6ae907ef01"
     ]
    },
    {
-    "text": "ユニクロは、週刊少年ジャンプの人気8作品や集英社100周年を記念した新たなマンガUTコレクションを発表しました。",
+    "text": "ユニクロは週刊少年ジャンプや集英社100周年、ファイナルファンタジー40周年を記念した新UTコレクションを発表しました。",
     "ids": [
      "1af0f9faa25056bb",
-     "85cba828f1d0e795",
-     "1721931184de0f76"
+     "8b82d6a5e16ddc23",
+     "85cba828f1d0e795"
     ]
    },
    {
-    "text": "シリーズ40周年を迎える「ファイナルファンタジー」を記念した新しいグラフィックTシャツコレクションが発表されました。",
-    "ids": [
-     "5da8b4988a53e5bf",
-     "8b82d6a5e16ddc23"
-    ]
-   },
-   {
-    "text": "韓国ユニクロの年間売上高が2400億円を突破したほか、オタワへの3号店出店や水セキュリティ分野での最高評価獲得などが報じられました。",
+    "text": "韓国ユニクロの年間売上高が2400億円を突破したほか、カナダ・オタワへの新店出店や水セキュリティ分野での最高評価獲得が報じられました。",
     "ids": [
      "ce0b3ab1febad302",
      "ada71d84a9bccfe6",
@@ -259,31 +252,31 @@
     ]
    },
    {
-    "text": "「ユニクロ ハイキュー UT」がXで3日に13件投稿され話題となっています。",
+    "text": "ユニクロの「ハイキュー UT」がXで3日に13件投稿されました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-16T02:10:43.506725+09:00",
-  "generated_at": "2026-12-19T02:10:49.195204+09:00",
+  "from": "2026-12-16T06:28:41.374896+09:00",
+  "generated_at": "2026-12-19T06:29:02.128402+09:00",
   "article_count": 24,
-  "sig": "fdf77cf8719a"
+  "sig": "0cedc61b2d6d"
  },
  "items": [
   {
-   "id": "e61396fd537a92c2",
-   "url": "https://ouispeakfashion.com/fast-retailing-brands-guide",
-   "title_original": "Fast Retailing Brands Guide: UNIQLO, GU, Theory and More (2026)",
+   "id": "342eaf5a4d173bc7",
+   "url": "https://ouispeakfashion.com/jp/fast-retailing-brands-guide",
+   "title_original": "ファーストリテイリング（Fast Retailing）傘下ブランド完全ガイド｜ユニクロ、ジーユーほか主要ブランドを解説【2026年最新版】",
    "source": "Oui Speak Fashion",
-   "image": "https://i0.wp.com/ouispeakfashion.com/wp-content/uploads/2026/12/uniqlo-myeongdong-global-flagship-seoul.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-12-18T16:42:17+00:00",
-   "title_ja": "ファーストリテイリング傘下の主要ブランドを解説",
-   "summary_ja": "ユニクロやGU、セオリーをはじめとするファーストリテイリンググループの主要ブランドについて、それぞれの特徴や魅力が解説されています。（118文字）",
+   "image": "https://i0.wp.com/ouispeakfashion.com/jp/wp-content/uploads/2026/12/uniqlo-myeongdong-global-flagship-seoul.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-18T16:31:05+00:00",
+   "title_ja": "ファーストリテイリング傘下の主要ブランドを徹底解説",
+   "summary_ja": "ファーストリテイリングが展開するユニクロやジーユーなどの主要ブランドについて、それぞれの特徴や魅力を用途に合わせて詳しく解説しています。",
    "category": "その他",
    "brand": "グループ",
-   "importance": 2,
+   "importance": 3,
    "has_detail": true
   },
   {
@@ -348,7 +341,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "2ba0a76dc8013e1b",

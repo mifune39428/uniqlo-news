@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T02:07:38.506371+09:00",
+ "updated_at": "2026-12-19T06:25:45.644625+09:00",
  "criteria": {
   "title": "レビュー人気の判断基準",
   "formula": "点数 ＝ 直近7日のレビュー増加数 × 勢い ＋ 見出しに出た回数 × 5",
@@ -393,8 +393,38 @@
    "rising": false
   },
   {
-   "key": "UQ:E479372-000",
+   "key": "UQ:E487261-000",
    "rank": 16,
+   "brand": "ユニクロ",
+   "name": "ウォームイージーパンツ",
+   "genders": [
+    "メンズ"
+   ],
+   "price": 3990,
+   "promo": 3990,
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487261/item/jpgoods_58_487261_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E487261-000/00?colorDisplayCode=58",
+   "rating": 4.4,
+   "reviews": 218,
+   "reviews7": 48,
+   "capped": false,
+   "prev7": 55,
+   "mentions7": 1,
+   "mention_titles": [
+    {
+     "t": "【値下げ】「二層構造で最高！」ユニクロのウォームイージーパンツに絶賛の声「裏フリース」「氷点下でも寒くない！」",
+     "s": "LIMO | くらしとお金の経済メディア",
+     "u": "https://limo.media/articles/-/153382"
+    }
+   ],
+   "score": 74,
+   "momentum": 1.44,
+   "new": false,
+   "rising": false
+  },
+  {
+   "key": "UQ:E479372-000",
+   "rank": 17,
    "brand": "ユニクロ",
    "name": "ウォームストレッチパンツ",
    "genders": [
@@ -418,7 +448,7 @@
   },
   {
    "key": "UQ:E486172-000",
-   "rank": 17,
+   "rank": 18,
    "brand": "ユニクロ",
    "name": "パフテックパーカ",
    "genders": [
@@ -448,7 +478,7 @@
   },
   {
    "key": "UQ:E487239-000",
-   "rank": 18,
+   "rank": 19,
    "brand": "ユニクロ",
    "name": "ウォームスマートパンツ",
    "genders": [
@@ -467,30 +497,6 @@
    "mention_titles": [],
    "score": 69,
    "momentum": 1.33,
-   "new": false,
-   "rising": false
-  },
-  {
-   "key": "UQ:E487261-000",
-   "rank": 19,
-   "brand": "ユニクロ",
-   "name": "ウォームイージーパンツ",
-   "genders": [
-    "メンズ"
-   ],
-   "price": 3990,
-   "promo": 3990,
-   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487261/item/jpgoods_58_487261_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E487261-000/00?colorDisplayCode=58",
-   "rating": 4.4,
-   "reviews": 218,
-   "reviews7": 48,
-   "capped": false,
-   "prev7": 55,
-   "mentions7": 0,
-   "mention_titles": [],
-   "score": 69,
-   "momentum": 1.44,
    "new": false,
    "rising": false
   },
@@ -556,8 +562,48 @@
    "rising": false
   },
   {
-   "key": "UQ:E486066-000",
+   "key": "UQ:E486624-000",
    "rank": 22,
+   "brand": "ユニクロ",
+   "name": "ダウンパーカ",
+   "genders": [
+    "キッズ"
+   ],
+   "price": 7990,
+   "promo": 7990,
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486624/item/jpgoods_09_486624_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E486624-000/00?colorDisplayCode=09",
+   "rating": 4.2,
+   "reviews": 7,
+   "reviews7": 1,
+   "capped": false,
+   "prev7": 0,
+   "mentions7": 13,
+   "mention_titles": [
+    {
+     "t": "画像・写真 | ユニクロ「感謝祭」、“オフ価格”アイテム紹介 2000円引き「シームレスダウンパーカ」など 22枚目",
+     "s": "オリコンニュース",
+     "u": "https://www.oricon.co.jp/news/2494484/photo/22"
+    },
+    {
+     "t": "画像・写真 | ユニクロ「感謝祭」、“オフ価格”アイテム紹介 2000円引き「シームレスダウンパーカ」など 14枚目",
+     "s": "オリコンニュース",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wWVB0eUlWMVNodlNWVkRHeUNTRklMd05HU005MHRIZWtKRzRHNG9zMl9DVHkxV0tFUEFNV2lYR1pmX1JwaWxHWHhPa0EzaXZnQ3dMWHQ3UmFkSms?oc=5"
+    },
+    {
+     "t": "画像・写真 | ユニクロ「感謝祭」、“オフ価格”アイテム紹介 2000円引き「シームレスダウンパーカ」など 13枚目",
+     "s": "オリコンニュース",
+     "u": "https://www.oricon.co.jp/news/2494484/photo/13"
+    }
+   ],
+   "score": 66,
+   "momentum": 1.29,
+   "new": false,
+   "rising": false
+  },
+  {
+   "key": "UQ:E486066-000",
+   "rank": 23,
    "brand": "ユニクロ",
    "name": "メリノタートルネックセーター",
    "genders": [
@@ -576,46 +622,6 @@
    "mention_titles": [],
    "score": 63,
    "momentum": 1.74,
-   "new": false,
-   "rising": false
-  },
-  {
-   "key": "UQ:E486624-000",
-   "rank": 23,
-   "brand": "ユニクロ",
-   "name": "ダウンパーカ",
-   "genders": [
-    "キッズ"
-   ],
-   "price": 7990,
-   "promo": 7990,
-   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486624/item/jpgoods_09_486624_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E486624-000/00?colorDisplayCode=09",
-   "rating": 4.2,
-   "reviews": 7,
-   "reviews7": 1,
-   "capped": false,
-   "prev7": 0,
-   "mentions7": 12,
-   "mention_titles": [
-    {
-     "t": "画像・写真 | ユニクロ「感謝祭」、“オフ価格”アイテム紹介 2000円引き「シームレスダウンパーカ」など 14枚目",
-     "s": "オリコンニュース",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wWVB0eUlWMVNodlNWVkRHeUNTRklMd05HU005MHRIZWtKRzRHNG9zMl9DVHkxV0tFUEFNV2lYR1pmX1JwaWxHWHhPa0EzaXZnQ3dMWHQ3UmFkSms?oc=5"
-    },
-    {
-     "t": "画像・写真 | ユニクロ「感謝祭」、“オフ価格”アイテム紹介 2000円引き「シームレスダウンパーカ」など 13枚目",
-     "s": "オリコンニュース",
-     "u": "https://www.oricon.co.jp/news/2494484/photo/13"
-    },
-    {
-     "t": "機能性も見た目も妥協したくない人へ。この冬買いたい「ユニクロ」の高機能ダウン「ハイブリッドダウンパーカ」",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/8aa8bbc678d0787e1ac5567b7ddbc2e951c3afb9"
-    }
-   ],
-   "score": 61,
-   "momentum": 1.29,
    "new": false,
    "rising": false
   },
