@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:44:21.958040+09:00",
+ "updated_at": "2026-12-19T02:02:42.290465+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -25,6 +25,7 @@
   "ALBA Net",
   "AOL.com",
   "Academia Mag",
+  "AdverTimes.（アドタイ） by 宣伝会議",
   "Anime News Network",
   "AnimeMojo.com",
   "Apparel Resources",
@@ -93,7 +94,6 @@
   "Metro Mode",
   "Modaes",
   "Modern Notoriety",
-  "MoneyDigest",
   "Moneycontrol.com",
   "MySA",
   "National Retail Federation | NRF",
@@ -104,6 +104,7 @@
   "Oggi.jp",
   "Options, The Edge",
   "OregonLive.com",
+  "Oui Speak Fashion",
   "Oui Speak Fashion (OSF)",
   "PAP Magazine",
   "PR Newswire",
@@ -181,7 +182,6 @@
   "ぐんぐるブログ",
   "にじめん",
   "ねとらぼ",
-  "ぴあエンタメ情報",
   "まいどなニュース",
   "アニメ！アニメ！",
   "インサイド",
@@ -224,49 +224,132 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 376,
- "detail_count": 224,
+ "count": 382,
+ "detail_count": 230,
  "digest": {
-  "headline": "ファーストリテイリングが純利益増を達成、集英社100周年UTも発表",
+  "headline": "ファーストリテイリング好決算、ジャンプ＆FFのUT発表も続々",
   "points": [
    {
-    "text": "ファーストリテイリングの2026年度決算が発表され、純利益が前年同期比25.3％増の5425億円となりました。",
+    "text": "ファーストリテイリングの2026年度決算で、純利益が前年同期比25.3％増の5425億円を記録しました。",
     "ids": [
      "6d885b6ae907ef01"
     ]
    },
    {
-    "text": "ユニクロは集英社の創業100周年を記念したコラボUT第1弾を2月下旬から発売し、ジャンプ作品が登場します。",
+    "text": "ユニクロは、週刊少年ジャンプの人気8作品や集英社100周年を記念した新たなマンガUTコレクションを発表しました。",
     "ids": [
+     "1af0f9faa25056bb",
      "85cba828f1d0e795",
-     "3ae3e80963f3e0ea",
-     "401b689e3d914a6e"
+     "1721931184de0f76"
     ]
    },
    {
-    "text": "ファーストリテイリングはCDP2026の水セキュリティ分野で2年連続の最高評価を獲得しました。",
+    "text": "シリーズ40周年を迎える「ファイナルファンタジー」を記念した新しいグラフィックTシャツコレクションが発表されました。",
     "ids": [
-     "ce0b3ab1febad302"
+     "5da8b4988a53e5bf",
+     "8b82d6a5e16ddc23"
     ]
    },
    {
-    "text": "韓国ユニクロの年間売上高が2,400億円を突破し、営業利益も大幅な増加を記録しています。",
+    "text": "韓国ユニクロの年間売上高が2400億円を突破したほか、オタワへの3号店出店や水セキュリティ分野での最高評価獲得などが報じられました。",
     "ids": [
+     "ce0b3ab1febad302",
+     "ada71d84a9bccfe6",
      "1857068698ab3a3c"
     ]
    },
    {
-    "text": "ユニクロ カグラバチ UTがXで20件投稿されるなど話題を集めています。",
+    "text": "「ユニクロ ハイキュー UT」がXで3日に13件投稿され話題となっています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-15T21:04:43.199169+09:00",
-  "generated_at": "2026-12-18T21:04:46.018122+09:00",
+  "from": "2026-12-16T02:10:43.506725+09:00",
+  "generated_at": "2026-12-19T02:10:49.195204+09:00",
   "article_count": 24,
-  "sig": "bddd0cfc6e89"
+  "sig": "fdf77cf8719a"
  },
  "items": [
+  {
+   "id": "e61396fd537a92c2",
+   "url": "https://ouispeakfashion.com/fast-retailing-brands-guide",
+   "title_original": "Fast Retailing Brands Guide: UNIQLO, GU, Theory and More (2026)",
+   "source": "Oui Speak Fashion",
+   "image": "https://i0.wp.com/ouispeakfashion.com/wp-content/uploads/2026/12/uniqlo-myeongdong-global-flagship-seoul.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T16:42:17+00:00",
+   "title_ja": "ファーストリテイリング傘下の主要ブランドを解説",
+   "summary_ja": "ユニクロやGU、セオリーをはじめとするファーストリテイリンググループの主要ブランドについて、それぞれの特徴や魅力が解説されています。（118文字）",
+   "category": "その他",
+   "brand": "グループ",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "1af0f9faa25056bb",
+   "url": "https://essential-japan.com/news/uniqlo-reveals-new-manga-ut-collection-featuring-8-iconic-jump-series",
+   "title_original": "UNIQLO Reveals New Manga UT Collection Featuring 8 Iconic Jump Series",
+   "source": "Essential Japan",
+   "image": "https://cdn.essential-japan.com/wp-content/uploads/2026/12/uniqlo-shueisha-manga-t-shirts-4th-release-0.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T16:12:19+00:00",
+   "title_ja": "ユニクロ、ジャンプの人気8作品を集めた新マンガUT発表",
+   "summary_ja": "ユニクロが、週刊少年ジャンプの象徴的な8作品をデザインに取り入れた新しい「マンガUT」コレクションを発表しました。（105文字）",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "5da8b4988a53e5bf",
+   "url": "https://www.thegamer.com/final-fantasy-40th-aniversary-tshirts-uniqlo",
+   "title_original": "Uniqlo Reveals New Final Fantasy T-Shirts For 40th Anniversary",
+   "source": "TheGamer",
+   "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/12/new-project-2026-12-18t141227-017.jpg?w=1600&h=900&fit=crop",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T15:16:21+00:00",
+   "title_ja": "ユニクロ、40周年の「ファイナルファンタジー」Tシャツ発表",
+   "summary_ja": "ユニクロは、シリーズ40周年を迎える「ファイナルファンタジー」を記念した新しいグラフィックTシャツコレクションを発表しました。（109文字）",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "8b82d6a5e16ddc23",
+   "url": "https://essential-japan.com/news/uniqlo-reveals-new-final-fantasy-40th-anniversary-t-shirt-collection",
+   "title_original": "UNIQLO Reveals New Final Fantasy 40th Anniversary T-Shirt Collection",
+   "source": "Essential Japan",
+   "image": "https://cdn.essential-japan.com/wp-content/uploads/2026/12/Final-Fantasy-40th-Anniversary-Uniqlo-Collection-0.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T14:22:04+00:00",
+   "title_ja": "ユニクロ、「FF」40周年記念のUTコレクションを発表",
+   "summary_ja": "ユニクロは、「ファイナルファンタジー」シリーズの誕生40周年を記念した新しいTシャツコレクションを発表しました。歴代の主人公や名場面をデザインに落とし込んでいます。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "41a71ae23950d5b1",
+   "url": "https://www.inside-games.jp/article/2026/12/18/192957.html",
+   "title_original": "ユニクロから『ファイナルファンタジー』のコラボUT登場！歴代主人公のドット絵やアイテムなど、40周年を記念したラインナップ",
+   "source": "インサイド",
+   "image": "https://www.inside-games.jp/imgs/ogp_f/1822956.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-18T12:30:03+00:00",
+   "title_ja": "ユニクロから「FF」コラボUTが登場",
+   "summary_ja": "ユニクロは、40周年を迎えた「ファイナルファンタジー」とのコラボUTを発売します。歴代主人公のドット絵や象徴的なアイテムがラインナップされています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
   {
    "id": "2ba0a76dc8013e1b",
    "url": "https://apparelresources.com/business-news/manufacturing/uniqlo-28-supplier-units-india-346-china",
@@ -281,6 +364,38 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "acbd7f4a5c8ba31d",
+   "url": "https://www.toy-people.com/jp/?p=117915",
+   "title_original": "ユニクロ×『ファイナルファンタジー』40周年UTが2027年3月発売！ 歴代主人公のドット絵や『VII』『XIV』をデザイン",
+   "source": "玩具人 TOY PEOPLE",
+   "image": "https://img.toy-people.com/member/179759437714.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-18T11:59:02+00:00",
+   "title_ja": "FF40周年のUTが2027年3月に発売決定",
+   "summary_ja": "ファイナルファンタジー40周年を記念したUTが2027年3月に発売されます。歴代主人公のドット絵や『VII』『XIV』のデザインが登場します。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "c77626ba4c2ede08",
+   "url": "https://www.famitsu.com/article/202612/97888",
+   "title_original": "『ファイナルファンタジー』40周年記念Tシャツがユニクロで3月上旬に発売。歴代16作品のメインキャラがドット絵で集結。『FF7』『FF14』の世界観を表現したTシャツなど全5種",
+   "source": "ファミ通",
+   "image": "https://cimg.kgl-systems.io/camion/files/97888/thumbnail_exiT.png?x=1280",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-18T11:30:00+00:00",
+   "title_ja": "ファイナルファンタジー40周年記念Tシャツが発売",
+   "summary_ja": "ファイナルファンタジー40周年を記念したTシャツが3月上旬にユニクロで発売されます。歴代16作品のドット絵キャラクターなど全5種が展開されます。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
    "has_detail": true
   },
   {
@@ -329,7 +444,7 @@
    "category": "その他",
    "brand": "グループ",
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "417d83e201f21407",
@@ -345,7 +460,23 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
+  },
+  {
+   "id": "4f89fe31186e68d8",
+   "url": "https://www.advertimes.com/20261218/article567996",
+   "title_original": "M!LK・塩﨑太智の優しい声に心まで温められた 寒い日にこそ見てほしい、ユニクロ・ヒートテックのショートストーリー",
+   "source": "AdverTimes.（アドタイ） by 宣伝会議",
+   "image": "https://cdn.advertimes.com/wp-content/uploads/2026/12/uniqlo_heattech_short-story_sns_ogp.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-18T03:15:47+00:00",
+   "title_ja": "M!LK・塩﨑太智が出演するユニクロ・ヒートテックの動画",
+   "summary_ja": "M!LKの塩﨑太智の優しい声が心まで温めてくれる、寒い季節にぴったりのユニクロ・ヒートテックをテーマにしたショートストーリーが公開されました。",
+   "category": "広告・タレント",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "85cba828f1d0e795",
@@ -688,7 +819,7 @@
    "url": "https://womenlovetech.com/mario-kart-world-uniqlo-tees-are-here-and-game-night-just-got-a-dress-code",
    "title_original": "Mario Kart World Just Got a Uniqlo T-Shirt Collection",
    "source": "Women Love Tech",
-   "image": "",
+   "image": "https://womenlovetech.com/wp-content/uploads/2026/10/WLTXTemplate-5-2.jpg",
    "lang": "en",
    "region": "global",
    "published": "2026-12-16T08:00:00+00:00",
@@ -697,7 +828,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "has_detail": true
   },
   {
    "id": "85aba2bf9690c387",
@@ -6246,38 +6377,6 @@
    "published": "2026-11-18T22:00:00+00:00",
    "title_ja": "ユニクロとセシリー・バンセン、冬の新作デイリーウェア",
    "summary_ja": "ユニクロとセシリー・バンセンによるコラボレーションから、フラワーモチーフをあしらったフリースセットアップや手袋などの冬物アイテムが登場します。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "bf60f1878ad16797",
-   "url": "https://www.moneydigest.sg/uniqlo-singapore-to-drop-new-hello-kitty-ut-collection-on-23-november-at-s19-90-each",
-   "title_original": "UNIQLO Singapore to drop new Hello Kitty UT collection on 23 November at S$19.90 each",
-   "source": "MoneyDigest",
-   "image": "https://www.moneydigest.sg/wp-content/uploads/2026/11/uniqlo-hello-kitty-ut-cover-closeup-res.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-18T12:08:16+00:00",
-   "title_ja": "シンガポールのユニクロ、ハローキティUTを発売",
-   "summary_ja": "シンガポールのユニクロは、11月23日に新しいハローキティのUTコレクションを発売します。価格はそれぞれ19.90シンガポールドルです。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "d91f8b3f36eab969",
-   "url": "https://lp.p.pia.jp/article/news/517042/index.html",
-   "title_original": "上質なファッションを追求する「UNIQLO U」2026年秋冬コレクションからシンプルできれいなワンピース登場",
-   "source": "ぴあエンタメ情報",
-   "image": "https://lp.p.pia.jp/shared/materials/cd10d376-23c1-4ee5-8a00-f509bbaeb2da/origin.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-18T12:00:00+00:00",
-   "title_ja": "UNIQLO Uの2026年秋冬コレクションからワンピース登場",
-   "summary_ja": "上質なファッションを追求する「UNIQLO U」の2026年秋冬コレクションより、シンプルで美しいシルエットのワンピースが登場しました。",
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
