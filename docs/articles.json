@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T12:03:38.420287+09:00",
+ "updated_at": "2026-12-18T20:44:21.958040+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -33,7 +33,6 @@
   "BigGo Finance",
   "Bilyonaryo Business",
   "Bloomberg",
-  "Business Post",
   "BusinessLine",
   "BusinessMirror",
   "CBS News",
@@ -113,7 +112,6 @@
   "Popbee",
   "PropNewsTime",
   "RAXUS INC.",
-  "RBB TODAY",
   "Rafu Shimpo",
   "Record China",
   "Retail Insider",
@@ -162,6 +160,7 @@
   "WhatNow",
   "Who What Wear",
   "Wisevoter",
+  "Women Love Tech",
   "Yahoo",
   "Yahoo Life UK",
   "Yahoo!ニュース",
@@ -225,50 +224,145 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 377,
+ "count": 376,
  "detail_count": 224,
  "digest": {
-  "headline": "ファーストリテイリング純利益増、集英社100周年UTやTheoryコラボ発表も",
+  "headline": "ファーストリテイリングが純利益増を達成、集英社100周年UTも発表",
   "points": [
    {
-    "text": "ファーストリテイリングの2026年度決算が発表され、純利益が前年同期比25.3％増の5425億円となり成長が示されました。",
+    "text": "ファーストリテイリングの2026年度決算が発表され、純利益が前年同期比25.3％増の5425億円となりました。",
     "ids": [
      "6d885b6ae907ef01"
     ]
    },
    {
-    "text": "ユニクロは集英社創立100周年を記念したUTコレクション第1弾を2027年2月下旬から順次発売する予定です。",
+    "text": "ユニクロは集英社の創業100周年を記念したコラボUT第1弾を2月下旬から発売し、ジャンプ作品が登場します。",
     "ids": [
+     "85cba828f1d0e795",
      "3ae3e80963f3e0ea",
-     "401b689e3d914a6e",
-     "02176757c695f833"
+     "401b689e3d914a6e"
     ]
    },
    {
-    "text": "ユニクロとセオリーによる新作コラボレーションダウンジャケットが、国内で1月1日より発売されます。",
+    "text": "ファーストリテイリングはCDP2026の水セキュリティ分野で2年連続の最高評価を獲得しました。",
     "ids": [
-     "1cf8ff1ace4a94d2",
-     "91d86970758916eb"
+     "ce0b3ab1febad302"
     ]
    },
    {
-    "text": "韓国ユニクロの年間売上高が初めて2,400億円を突破し、営業利益も前年から71％の大幅増を記録しました。",
+    "text": "韓国ユニクロの年間売上高が2,400億円を突破し、営業利益も大幅な増加を記録しています。",
     "ids": [
      "1857068698ab3a3c"
     ]
    },
    {
-    "text": "SNSでは「ユニクロ ハイキュー UT」がXで8件投稿され話題を集めています。",
+    "text": "ユニクロ カグラバチ UTがXで20件投稿されるなど話題を集めています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-15T12:08:56.312916+09:00",
-  "generated_at": "2026-12-18T12:08:57.789962+09:00",
+  "from": "2026-12-15T21:04:43.199169+09:00",
+  "generated_at": "2026-12-18T21:04:46.018122+09:00",
   "article_count": 24,
-  "sig": "6ce72d383968"
+  "sig": "bddd0cfc6e89"
  },
  "items": [
+  {
+   "id": "2ba0a76dc8013e1b",
+   "url": "https://apparelresources.com/business-news/manufacturing/uniqlo-28-supplier-units-india-346-china",
+   "title_original": "UNIQLO Has 28 Supplier Units in India, Against 346 in China",
+   "source": "Apparel Resources",
+   "image": "https://apparelresources.com/wp-content/uploads/2026/12/UNIQLO-Has-28-Supplier-Units-in-India-Against-346-in-China.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T12:09:13+00:00",
+   "title_ja": "ユニクロのサプライヤー拠点、インド28か所に対し中国は346か所",
+   "summary_ja": "ユニクロの生産を担うサプライヤー拠点数が、中国の346か所に対しインドでは28か所であることが報じられた。同社が進める世界的なサプライチェーンの配置や生産体制の状況が明らかになっている。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "446ebda6da646f39",
+   "url": "https://news.yahoo.co.jp/articles/d2a4219b41555d594e52e96747870d6f6815e45f",
+   "title_original": "「ハイキュー」「銀魂」…ジャンプ作品がユニクロに大集合!! お気に入りの一着が見つかる「マンガUT」新作（アニメ！アニメ！）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000021-anmanmv-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-18T11:00:03+00:00",
+   "title_ja": "ユニクロが「ハイキュー!!」や「銀魂」などジャンプ作品の「マンガUT」新作を発売",
+   "summary_ja": "ユニクロのグラフィックTシャツシリーズ「UT」から、「ハイキュー!!」や「銀魂」などの週刊少年ジャンプ人気作品をテーマにした「マンガUT」の新作が登場する。お気に入りの作品やキャラクターが描かれた一着を選べるコレクションとなっている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "673a79b058833bbc",
+   "url": "https://www.modaes.com/global/companies/sorpasso-confirmed-uniqlo-gains-ground-hampm-struggles-and-gap-shines-in-zaras-shadow",
+   "title_original": "Fashion’s New Pecking Order: Uniqlo Advances, H&M Falters and Gap Thrives Behind Zara",
+   "source": "Modaes",
+   "image": "https://www.modaes.com/global/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTcxOTE1NzN9/files/2026/04-especiales/anual-2026/modaes-dossier-anual-2026-gigantes.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T10:00:00+00:00",
+   "title_ja": "世界のアパレル勢力図に変化　ユニクロが躍進しH&Mは苦戦か",
+   "summary_ja": "世界のアパレル業界で新たな競合関係が形成されています。首位Zaraを追う状況の中でユニクロが前進を続ける一方、H&Mは勢いを欠き、Gapが健闘するなど、主要企業の勢力図に変化が生じています。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "10309ec6d95f26b2",
+   "url": "https://www.fastretailing.com/careers/ja/mid-career/events/?id=2341",
+   "title_original": "1/27(水)夜 オンライン開催 【少人数制・IT役員/部長と直接対話】ファーストリテイリング ITキャリアMeetup",
+   "source": "Fast Retailing Co",
+   "image": "https://www.fastretailing.com/careers/assets/img/shared/ja/ogp.png?016ffb4a",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-18T07:20:12+00:00",
+   "title_ja": "ファーストリテイリング、IT役員・部長と直接対話できる採用イベントを開催",
+   "summary_ja": "ファーストリテイリングは、IT人材を対象とした少人数制のオンラインキャリアイベントを開催する。参加者が同社のIT部門の役員や部長と直接対話し、キャリアについて議論できる機会を提供する。",
+   "category": "その他",
+   "brand": "グループ",
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
+   "id": "417d83e201f21407",
+   "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261218599147",
+   "title_original": "ファーストリテイリング[9983]：株式報酬型ストックオプション（新株予約権）の発行内容確定に関するお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL",
+   "source": "日本経済新聞",
+   "image": "https://www.nikkei.com/nkd/disclosure/tdnr/20261218599147/thumbnail/?ttype=ogp",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-18T06:30:00+00:00",
+   "title_ja": "ファーストリテイリング、株式報酬型ストックオプションの発行内容を確定",
+   "summary_ja": "ファーストリテイリングは、役員や従業員などを対象とした株式報酬型ストックオプション（新株予約権）の発行内容が確定したことを発表した。適時開示情報として詳細が公開されている。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
+   "id": "85cba828f1d0e795",
+   "url": "https://www.toy-people.com/en/?p=117888",
+   "title_original": "Uniqlo's First 2027 \"Shueisha 100th Anniversary UT\" Drop Arrives From Late February With Eight Manga Collaborations",
+   "source": "玩具人 TOY PEOPLE",
+   "image": "https://img.toy-people.com/member/179756130922.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T02:45:22+00:00",
+   "title_ja": "ユニクロが集英社100周年記念「UT」を2月下旬発売へ　漫画8作品とコラボ",
+   "summary_ja": "ユニクロは、集英社の創業100周年を記念したコラボレーション「UT」コレクションの第1弾を2月下旬から発売します。全8作品の人気漫画作品とコラボしたTシャツが登場予定となっています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "3ae3e80963f3e0ea",
    "url": "https://www.inside-games.jp/article/img/2026/12/18/192905/1822435.html",
@@ -283,7 +377,23 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
+  },
+  {
+   "id": "ce0b3ab1febad302",
+   "url": "https://www.fastretailing.com/jp/sustainability/news/2612181400.html",
+   "title_original": "「CDP 2026」 水セキュリティ分野で２年連続最高評価を獲得、森林分野でも評価向上",
+   "source": "Fast Retailing Co",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-18T00:00:00+00:00",
+   "title_ja": "ファーストリテイリングがCDP2026で水セキュリティ分野最高評価を獲得",
+   "summary_ja": "ファーストリテイリングは国際的な環境調査機関CDPの2026年評価において、水セキュリティ分野で2年連続の最高評価を獲得した。森林分野でも評価が向上している。",
+   "category": "サステナビリティ",
+   "brand": "グループ",
+   "importance": 4,
+   "has_detail": true
   },
   {
    "id": "c390ed5ec681766d",
@@ -315,7 +425,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "f7ef8ec7b23b2f46",
@@ -572,6 +682,22 @@
    "brand": "ユニクロ",
    "importance": 4,
    "detail_tries": 2
+  },
+  {
+   "id": "68d1de481d0bbd9b",
+   "url": "https://womenlovetech.com/mario-kart-world-uniqlo-tees-are-here-and-game-night-just-got-a-dress-code",
+   "title_original": "Mario Kart World Just Got a Uniqlo T-Shirt Collection",
+   "source": "Women Love Tech",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-16T08:00:00+00:00",
+   "title_ja": "ユニクロから「マリオカート」をテーマにしたTシャツコレクションが登場",
+   "summary_ja": "ユニクロから「マリオカート」をモチーフにした新しいTシャツコレクションが登場しました。人気ゲームシリーズの世界観を取り入れたデザインが特徴のラインナップとなっています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "85aba2bf9690c387",
@@ -6153,150 +6279,6 @@
    "title_ja": "UNIQLO Uの2026年秋冬コレクションからワンピース登場",
    "summary_ja": "上質なファッションを追求する「UNIQLO U」の2026年秋冬コレクションより、シンプルで美しいシルエットのワンピースが登場しました。",
    "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "1e36812774e737b4",
-   "url": "https://www.nikkei.com/article/DGXZQOUC1818E0Y6A111C2000000",
-   "title_original": "ファストリ柳井正氏、「世界一は通過点、服の産業革命めざす」",
-   "source": "日本経済新聞",
-   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3901430018112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.48&fp-y=0.25&h=630&w=1200&s=adad138ff8fff8f206e890b43f5cb799",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-18T10:03:21+00:00",
-   "title_ja": "ファストリ柳井氏「世界一は通過点、服の産業革命めざす」",
-   "summary_ja": "ファーストリテイリングの柳井正会長兼社長が今後の展望を語り、世界一の企業を目指すことは通過点にすぎず、新たな服の産業革命を起こす決意を示しました。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 5,
-   "detail_tries": 2
-  },
-  {
-   "id": "3bbb003d14adc133",
-   "url": "https://www.vietnam.vn/ja/uniqlo-khoi-dong-tuan-le-cam-on-mua-thu-dong-2026-cung-nhieu-hoat-dong-y-nghia",
-   "title_original": "ユニクロは、2026年秋冬シーズンの感謝週間を、数々の意義深い活動でスタートさせます。",
-   "source": "Vietnam.vn",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/18/1794995483754_dong-san-pham-giu-nhiet-heattech-ultra-warm-jpg.webp",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-18T09:39:31+00:00",
-   "title_ja": "ユニクロ、2026年秋冬の感謝週間を始動",
-   "summary_ja": "ユニクロが2026年秋冬シーズンの感謝週間をスタートさせ、さまざまな意義深い企画や活動を展開します。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "fbc8e4c70354ce35",
-   "url": "https://www.fashionsnap.com/article/2026-11-18/uniqlo-ut-ghibli-2nd",
-   "title_original": "ユニクロUT × スタジオジブリ第2弾、今回も国外販売のみ 権利の都合により",
-   "source": "Fashionsnap.com",
-   "image": "https://fashionsnap-assets.com/asset/format=auto,width=1280,height=670,gravity=auto,fit=pad/article/images/2026/11/294c17e4-7315-4ddd-b5c8-d5026d37f676.png",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-18T09:04:03+00:00",
-   "title_ja": "ユニクロUTとスタジオジブリの第2弾コラボ",
-   "summary_ja": "ユニクロUTとスタジオジブリの第2弾コラボレーションが発表されました。権利上の都合により、今回も日本国外でのみの販売となります。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "706150b5346951f1",
-   "url": "https://news.shoninsha.co.jp/csr/324797",
-   "title_original": "ユニクロnews｜イチロー氏とシアトルで中学生向け野球イベント開催",
-   "source": "流通スーパーニュース",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-18T08:41:59+00:00",
-   "title_ja": "ユニクロ、イチロー氏とシアトルで中学生向け野球教室",
-   "summary_ja": "ユニクロは、特別顧問を務めるイチロー氏とともに、米シアトルにて中学生向けの野球イベントを開催しました。スポーツを通じた次世代育成に取り組んでいます。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "6385fc44fcddb6a8",
-   "url": "https://news.yahoo.co.jp/articles/36fe187460f7c5bdbfe7e68e923d577ffeba3b6c",
-   "title_original": "【ヤフコメで話題】「ユニクロのカシミヤセーター高騰に驚き」「ファッションは着こなしが大事」 - 価格と価値観を巡る議論",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261118-00000033-wordleafai-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-18T06:21:53+00:00",
-   "title_ja": "ユニクロのカシミヤ価格高騰を巡りネットで議論が活発化",
-   "summary_ja": "ユニクロのカシミヤセーターの価格上昇に対して驚きの声が上がる中、価格とファッションの価値観についてユーザー間で活発な意見交換が行われています。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "bcf2dd7fe8b15ced",
-   "url": "https://piratesandprincesses.net/uniqlos-hello-kitty-ut-tees-hit-the-us-in-mid-december-prices",
-   "title_original": "UNIQLO’s Hello Kitty UT tees hit the US in mid-December: prices",
-   "source": "Pirates and Princesses",
-   "image": "https://i0.wp.com/piratesandprincesses.net/wp-content/uploads/2026/11/uniqlos-hello-kitty-ut-tees-hit-the.jpeg?fit=1456%2C819&ssl=1",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-18T06:00:33+00:00",
-   "title_ja": "ユニクロのハローキティUT、12月中旬に米国発売へ",
-   "summary_ja": "ユニクロの人気グラフィックTシャツ「UT」シリーズから、ハローキティとのコラボレーションデザインが12月中旬に米国市場へ登場する予定であることが明らかになりました。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "924abe0a4c017093",
-   "url": "https://www.businesspost.ie/companies/uniqlo-agreed-deal-in-principle-for-grafton-street-store-before-opting-for-college-green",
-   "title_original": "Eamon Waters’ Grafton Street store was almost home to Uniqlo",
-   "source": "Business Post",
-   "image": "https://imengine.public.prod.sbp.infomaker.io/?uuid=fe0d7255-f34f-550b-8ab7-ce53626cc3a4&type=preview&function=original",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-18T05:00:00+00:00",
-   "title_ja": "ダブリンのグラフトン街へのユニクロ出店計画が浮上",
-   "summary_ja": "アイルランド・ダブリンのグラフトン街にある店舗物件について、かつてユニクロの出店先として検討されていたことが明らかになりました。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "004eb682a9f0f6e7",
-   "url": "https://www.businesspost.ie/uncategorized/uniqlo-agreed-deal-in-principle-for-grafton-street-store-before-opting-for-college-green",
-   "title_original": "Uniqlo agreed deal in principle for Grafton Street store before opting for College Green",
-   "source": "Business Post",
-   "image": "https://imengine.public.prod.sbp.infomaker.io/?uuid=fe0d7255-f34f-550b-8ab7-ce53626cc3a4&type=preview&function=original",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-18T05:00:00+00:00",
-   "title_ja": "ユニクロ、アイルランドの出店地を変更か",
-   "summary_ja": "ダブリンのグラフトンストリートではなく、カレッジグリーンへの出店で基本合意に至ったと報じられました。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "3b707a44fa9b3023",
-   "url": "https://www.rbbtoday.com/article/2026/11/18/256050.html",
-   "title_original": "イチローがシアトルで中学生を直接指導、ユニクロが参加者12人を募集",
-   "source": "RBB TODAY",
-   "image": "https://www.rbbtoday.com/imgs/ogp_f/1067761.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-18T04:23:57+00:00",
-   "title_ja": "イチロー氏がシアトルで中学生を指導、ユニクロが参加者募集",
-   "summary_ja": "ユニクロがスポンサーを務めるイベントの一環として、イチロー氏が米シアトルで中学生を直接指導するプログラムが実施されることになり、その参加者12名の募集が開始されました。",
-   "category": "サステナビリティ",
    "brand": "ユニクロ",
    "importance": 4,
    "has_detail": true
