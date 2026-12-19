@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T20:12:03.116554+09:00",
+ "updated_at": "2026-12-20T01:12:55.087468+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -129,14 +129,12 @@
   "Sustainable Japan",
   "THE MAGIC RAIN",
   "TORSO JACK",
-  "TRILL",
   "The Business Journals",
   "The Courier Mail",
   "The Economic Times",
   "The Korea Daily",
   "The Korea Times",
   "The Manila Times",
-  "The Sole Supplier",
   "The Sun",
   "The Times of India",
   "TheBusinessDesk.com",
@@ -187,6 +185,7 @@
   "ゴゴ通信",
   "サッカーキング",
   "スポーツナビ",
+  "ファッションプレス",
   "ファミ通",
   "ムーミン公式サイト | Moomin Official Website",
   "ヨムーノ",
@@ -197,6 +196,7 @@
   "千葉テレビ放送",
   "千葉テレビ放送株式会社",
   "地域ニュースサイト号外NET",
+  "宮田理江",
   "寝屋川つーしん",
   "山陽新聞",
   "日本経済新聞",
@@ -215,51 +215,85 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 368,
+ "count": 367,
  "detail_count": 223,
  "digest": {
-  "headline": "ユニクロのFF・ジャンプコラボ発表や韓国事業の好調など",
+  "headline": "ファストリ売上高10兆円視野の経営課題や、FF・ジャンプコラボUT発表のニュース",
   "points": [
    {
-    "text": "ユニクロの韓国事業は年商2兆ウォンを突破し、営業利益も前年比71.4％増と大幅な伸びを記録しました。",
+    "text": "ファーストリテイリングの売上高10兆円を視野に入れた経営課題や、世界のアパレル勢力図でユニクロが躍進を続ける状況が報じられました。",
+    "ids": [
+     "2046fa83c215ac3a",
+     "673a79b058833bbc"
+    ]
+   },
+   {
+    "text": "ユニクロは「セオリー」と共同開発した新作ダウンアウターの発売を発表しました。",
+    "ids": [
+     "d48bca1400027577",
+     "1cf8ff1ace4a94d2"
+    ]
+   },
+   {
+    "text": "韓国のユニクロ事業で年商が2兆ウォンを突破し、営業利益が大幅に伸長したほか、世界での新規出店やカナダでの新店出店が発表されています。",
     "ids": [
      "9a6b0f544acc1b0b",
-     "7c8d3ee9e4b7b6ca"
+     "7c8d3ee9e4b7b6ca",
+     "7e4962d59a2e55b7"
     ]
    },
    {
-    "text": "ファイナルファンタジー40周年を記念したUTコレクションが、日本国内で2027年3月上旬より発売されることが発表されました。",
+    "text": "「ファイナルファンタジー」40周年記念や集英社創業100周年を記念したマンガUTなど、多数の新コレクションが発表されました。",
     "ids": [
      "e9bdd5d75a6b8e1f",
-     "c77626ba4c2ede08"
-    ]
-   },
-   {
-    "text": "集英社100周年および週刊少年ジャンプの作品群とコラボした新しいマンガUTコレクションの展開が予告・発表されました。",
-    "ids": [
      "1af0f9faa25056bb",
-     "85cba828f1d0e795",
-     "446ebda6da646f39"
+     "8b96e36bd8670537"
     ]
    },
    {
-    "text": "ファーストリテイリングはCDP2026の水セキュリティ分野で2年連続の最高評価を獲得しました。",
-    "ids": [
-     "ce0b3ab1febad302"
-    ]
-   },
-   {
-    "text": "SNSでは「ユニクロ ハイキュー UT」がXで13件の投稿を記録し話題を集めています。",
+    "text": "SNSでは「ユニクロ ハイキュー UT」がXで12件投稿されるなど話題を集めています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-16T20:35:58.635236+09:00",
-  "generated_at": "2026-12-19T20:36:00.230175+09:00",
+  "from": "2026-12-17T01:18:14.682241+09:00",
+  "generated_at": "2026-12-20T01:18:17.181767+09:00",
   "article_count": 24,
-  "sig": "e76c583a04aa"
+  "sig": "8752cf1cfa12"
  },
  "items": [
+  {
+   "id": "d48bca1400027577",
+   "url": "https://riemiyata.com/news/94480",
+   "title_original": "ユニクロ、「Theory（セオリー）」と開発したダウンを発売 洗練されたシルエットと機能性を両立",
+   "source": "宮田理江",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-19T14:51:05+00:00",
+   "title_ja": "ユニクロ、「セオリー」と共同開発した新作ダウンを発売",
+   "summary_ja": "ユニクロは、「Theory」とともに開発したダウンアウターの発売を発表しました。洗練された美しいシルエットと、優れた機能性を両立させているのが特徴です。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "2046fa83c215ac3a",
+   "url": "https://news.yahoo.co.jp/articles/ae7e10e19d6b3d99caee944573fbb60b23fe5bbb",
+   "title_original": "ユニクロ絶好調 「売上高10兆円」が視野に入ったファストリ、柳井氏が挙げる「最大の経営課題」（ITmedia ビジネスオンライン）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000025-zdn_mkt-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-19T14:50:08+00:00",
+   "title_ja": "売上高10兆円視野のファストリ、柳井氏が語る経営課題",
+   "summary_ja": "好調な業績を維持し売上高10兆円を視野に入れるファーストリテイリングについて、柳井氏が掲げる最大の経営課題に迫ります。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
+   "has_detail": true
+  },
   {
    "id": "9a6b0f544acc1b0b",
    "url": "https://news.yahoo.co.jp/articles/9b58348269a4cbfe2bf45c23ce91a7b6b47542b1",
@@ -306,7 +340,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "f3fb4c41ad6e0024",
@@ -322,7 +356,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "19a968b7401a5aaa",
@@ -579,6 +613,22 @@
    "brand": "グループ",
    "importance": 2,
    "detail_tries": 2
+  },
+  {
+   "id": "8b96e36bd8670537",
+   "url": "https://www.fashion-press.net/news/154885",
+   "title_original": "ユニクロ「UT」集英社の漫画Tシャツ第4弾、「ハイキュー!!」「銀魂」「ダンダダン」など",
+   "source": "ファッションプレス",
+   "image": "https://www.fashion-press.net/img/news/154885/top.jpg?1797564097",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-18T03:30:00+00:00",
+   "title_ja": "ユニクロ「UT」集英社の漫画Tシャツ第4弾、「ハイキュー!!」など",
+   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」より、集英社の人気漫画とコラボレーションした第4弾が登場します。「ハイキュー!!」や「銀魂」、「ダンダダン」などの作品がラインナップされています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
   },
   {
    "id": "4f89fe31186e68d8",
@@ -6082,70 +6132,6 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "26393dd3ff36e8c9",
-   "url": "https://www.vietnam.vn/en/uniqlo-viet-nam-co-tan-tong-giam-doc-tung-dieu-hanh-tai-my-va-uc",
-   "title_original": "UNIQLO Vietnam has a new General Manager, who previously managed operations in the US and Australia.",
-   "source": "Vietnam.vn",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/19/1795098170859_tnw-anh-man-hinh-2026-11-19-luc-203254-17950956955971637968177-253-0-1007-1440-crop-179509575448366942434.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-19T14:11:00+00:00",
-   "title_ja": "ベトナムユニクロの新事業責任者に米国・豪州を率いた人物が就任",
-   "summary_ja": "ベトナムユニクロの新しい最高責任者が着任した。新経営トップは、これまでに米国やオーストラリアでの事業運営や店舗展開を統括した実績を持つ。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "b755941bf1074f12",
-   "url": "https://www.vietnam.vn/ja/uniqlo-viet-nam-co-tan-tong-giam-doc-tung-dieu-hanh-tai-my-va-uc",
-   "title_original": "ユニクロベトナムに新しいゼネラルマネージャーが就任しました。この人物は以前、米国とオーストラリアの事業運営を統括していました。",
-   "source": "Vietnam.vn",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/19/1795098170859_tnw-anh-man-hinh-2026-11-19-luc-203254-17950956955971637968177-253-0-1007-1440-crop-179509575448366942434.png",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-19T14:11:00+00:00",
-   "title_ja": "ユニクロベトナムの新責任者に米・豪事業を統括した人物が就任",
-   "summary_ja": "ユニクロベトナムの新しいゼネラルマネージャーに、以前米国やオーストラリアの事業運営を統括していた人物が就任した。海外市場での事業統括経験を持つリーダーのもと、ベトナムでの事業展開を進める。",
-   "category": "海外展開",
-   "brand": "グループ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "74c881f71c9636bf",
-   "url": "https://trilltrill.jp/articles/5195890",
-   "title_original": "待望のコラボ第2弾！ 11/20（金）発売【ユニクロ × セシリー バンセン】をスタイリストがCheck",
-   "source": "TRILL",
-   "image": "https://media.trilltrill.jp/articles/5195890/featured-image.0e87f4de4ffafa79faaf00d7b47884e2?w=1200",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-19T13:50:00+00:00",
-   "title_ja": "待望の第2弾コラボ、ユニクロとセシリー・バンセンが20日発売",
-   "summary_ja": "ユニクロとセシリー・バンセンによる注目度の高いコラボレーション第2弾が、11月20日に発売されます。スタイリストによる事前のチェックポイントも紹介されています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "ddfc4d1f5279d100",
-   "url": "https://thesolesupplier.co.uk/news/UNIQLO-is-Ready-for-the-Elements-this-Winter",
-   "title_original": "UNIQLO is Ready for the Elements this Winter",
-   "source": "The Sole Supplier",
-   "image": "https://cms-cdn.thesolesupplier.co.uk/quad/images/e55a11cb-237d-46d0-b851-4d399b8defee_w1200_h630_q80_.jpeg.jpeg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-19T13:02:00+00:00",
-   "title_ja": "ユニクロが冬の寒さに備えた防寒コレクションを展開",
-   "summary_ja": "ユニクロは、厳しい冬の気候に対応する機能的な防寒アイテムを展開しています。寒さ対策を重視したアウターや防寒ウェアに注目が集まっています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
    "detail_tries": 2
   }
  ]
