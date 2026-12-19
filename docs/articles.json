@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T06:24:22.922110+09:00",
+ "updated_at": "2026-12-19T11:58:46.795301+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -74,7 +74,6 @@
   "Indian Television Dot Com",
   "Insider Media Ltd",
   "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-  "JAPAN HOUSE Los Angeles",
   "JGA 日本ゴルフ協会",
   "Japaaan",
   "KGW",
@@ -100,8 +99,7 @@
   "NewsBreak: Local News & Alerts",
   "NewsBytes",
   "Newswav",
-  "Nikkei Asia",
-  "Oggi.jp",
+  "Nintendo Life",
   "Options, The Edge",
   "OregonLive.com",
   "Oui Speak Fashion",
@@ -141,6 +139,7 @@
   "The Korea Times",
   "The Manila Times",
   "The Sole Supplier",
+  "The Sun",
   "The Times of India",
   "TheBusinessDesk.com",
   "TheGamer",
@@ -196,6 +195,7 @@
   "ファッションプレス",
   "ファミ通",
   "ムーミン公式サイト | Moomin Official Website",
+  "ヨムーノ",
   "リアルエコノミー",
   "中日新聞Web",
   "亜州日報",
@@ -224,45 +224,107 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 382,
- "detail_count": 230,
+ "count": 383,
+ "detail_count": 231,
  "digest": {
-  "headline": "ファーストリテイリングの純利益増と注目コラボUT発表",
+  "headline": "ファーストリテイリング純利益増と注目コラボ情報",
   "points": [
    {
-    "text": "ファーストリテイリングの2026年度決算が発表され、純利益が前年同期比25.3％増の5425億円となりました。",
+    "text": "ファーストリテイリングの2026年度決算で、純利益が前年同期比25.3％増の5425億円となりました。",
     "ids": [
      "6d885b6ae907ef01"
     ]
    },
    {
-    "text": "ユニクロは週刊少年ジャンプや集英社100周年、ファイナルファンタジー40周年を記念した新UTコレクションを発表しました。",
+    "text": "ユニクロから「ファイナルファンタジー」シリーズ40周年を記念したコラボUTの発売が発表されました。",
     "ids": [
-     "1af0f9faa25056bb",
-     "8b82d6a5e16ddc23",
-     "85cba828f1d0e795"
+     "e7d2899ab2561e18",
+     "8b82d6a5e16ddc23"
     ]
    },
    {
-    "text": "韓国ユニクロの年間売上高が2400億円を突破したほか、カナダ・オタワへの新店出店や水セキュリティ分野での最高評価獲得が報じられました。",
+    "text": "ユニクロは集英社の創業100周年を記念した「マンガUT」コレクションの発売を順次予定しています。",
     "ids": [
-     "ce0b3ab1febad302",
-     "ada71d84a9bccfe6",
-     "1857068698ab3a3c"
+     "85cba828f1d0e795",
+     "401b689e3d914a6e"
     ]
    },
    {
-    "text": "ユニクロの「ハイキュー UT」がXで3日に13件投稿されました。",
+    "text": "SNSでは「ユニクロ ハイキュー UT」が話題となり、Xで3日に13件投稿されました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-16T06:28:41.374896+09:00",
-  "generated_at": "2026-12-19T06:29:02.128402+09:00",
+  "from": "2026-12-16T12:03:35.538072+09:00",
+  "generated_at": "2026-12-19T12:03:37.140483+09:00",
   "article_count": 24,
-  "sig": "0cedc61b2d6d"
+  "sig": "0b8cc4b5d33c"
  },
  "items": [
+  {
+   "id": "19a968b7401a5aaa",
+   "url": "https://www.chiba-tv.com/plus/detail/2026122337163",
+   "title_original": "『PEANUTS』×ユニクロ「UT」コラボに新作！ スヌーピーのポジティブな姿を描いたスウェットなど展開",
+   "source": "千葉テレビ放送株式会社",
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1506839996870641160/origin_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-19T02:04:12+00:00",
+   "title_ja": "ユニクロのPEANUTSコラボUTに新作スウェット",
+   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」と『PEANUTS』のコラボレーションに新作が登場しました。スヌーピーのポジティブな姿を描いたスウェットなどが展開されています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "e7d2899ab2561e18",
+   "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
+   "title_original": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
+   "source": "Nintendo Life",
+   "image": "https://images.nintendolife.com/553aa57813f09/1280x720.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-19T01:05:00+00:00",
+   "title_ja": "ユニクロ、ファイナルファンタジー40周年記念コレクション発表",
+   "summary_ja": "「ファイナルファンタジー」シリーズの40周年を記念したユニクロのコラボレーションアイテムが公式発表されました。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "7e4962d59a2e55b7",
+   "url": "https://www.the-sun.com/money/17465498/uniqlo-launching-new-usa-locations",
+   "title_original": "Uniqlo chain famous for Japanese denim is launching nine new 2027 locations in opening blitz",
+   "source": "The Sun",
+   "image": "https://www.the-sun.com/wp-content/uploads/sites/6/2026/12/newspress-collage-vkc99k6ym-1797615646598.jpg?quality=90&strip=all&1797597820&w=1920&h=1080&crop=1",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T18:03:21+00:00",
+   "title_ja": "ユニクロが2027年に向け世界で9店舗の新規出店を発表",
+   "summary_ja": "高品質なデニムで知られるユニクロが、2027年に向けて新たな拠点を9店舗オープンさせる展開を発表しました。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "e61396fd537a92c2",
+   "url": "https://ouispeakfashion.com/fast-retailing-brands-guide",
+   "title_original": "Fast Retailing Brands Guide: UNIQLO, GU, Theory and More (2026)",
+   "source": "Oui Speak Fashion",
+   "image": "https://i0.wp.com/ouispeakfashion.com/wp-content/uploads/2026/12/uniqlo-myeongdong-global-flagship-seoul.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T16:42:17+00:00",
+   "title_ja": "ファーストリテイリング傘下のブランドガイドが公開",
+   "summary_ja": "ユニクロやGU、セオリーなど、ファーストリテイリングが展開する主要ブランドの特徴をまとめた最新のガイドが公開されました。",
+   "category": "その他",
+   "brand": "グループ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "342eaf5a4d173bc7",
    "url": "https://ouispeakfashion.com/jp/fast-retailing-brands-guide",
@@ -1142,6 +1204,22 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
+  },
+  {
+   "id": "6d9c50bf83b78e9c",
+   "url": "https://yomuno.jp/posts/145480",
+   "title_original": "お一人様上限1点まで!?【ユニクロ】今年ももう「年末祭」が始まる…!!「昨年大人気の\"ノベルティ\"も進化！」「新作コラボも爆誕」",
+   "source": "ヨムーノ",
+   "image": "https://image.yomuno.jp/store/article/145480/header_image/large-3ffff8d69e63d1c711039dc00f58cec2.jpeg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-14T13:06:46+00:00",
+   "title_ja": "ユニクロの年末祭が開催、注目ノベルティや新作コラボも登場",
+   "summary_ja": "ユニクロで恒例の年末祭が開催されることが話題となっています。昨年人気を集めたノベルティがさらに進化しているほか、新たなコラボレーションアイテムの発売も予定されており、多くの関心を集めています。（101文字）",
+   "category": "キャンペーン・セール",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
   },
   {
    "id": "3fab2bbc7088ad47",
@@ -6309,70 +6387,6 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "f643555d90f0983b",
-   "url": "https://www.japanhousela.com/events/jhlaf-mufg-bank-cultural-awareness-four-koji-yanai-uniqlo-dodgers-displacement-film-fund",
-   "title_original": "Made for All | UNIQLO’s Film & Social Impact An Evening with Koji Yanai",
-   "source": "JAPAN HOUSE Los Angeles",
-   "image": "https://www.japanhousela.com/wp-content/uploads/2026/11/UNIQLO-Dodgers-Heart-LifeWear-Featured.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-19T02:33:36+00:00",
-   "title_ja": "米ロサンゼルスでユニクロの映像作品と社会的影響を語るイベント開催",
-   "summary_ja": "ジャパン・ハウス ロサンゼルスにて、ユニクロの映像表現や社会的影響力に焦点を当てたイベントが開催されます。ファーストリテイリング幹部の柳井康治氏が登壇し、ブランドの取り組みや理念について紹介する予定です。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "14e5b3b66c8bf5ad",
-   "url": "https://asia.nikkei.com/business/retail/uniqlo-s-yanai-looks-beyond-goal-of-becoming-world-s-top-apparel-company",
-   "title_original": "Uniqlo's Yanai looks beyond goal of becoming world's top apparel company",
-   "source": "Nikkei Asia",
-   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F3%2F4%2F8%2F13458438-1-eng-GB%2F22ae96c80b32-photo_SXM2026111800011174t.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-19T01:42:18+00:00",
-   "title_ja": "ファーストリテイリング柳井氏、世界一の先を見据える戦略",
-   "summary_ja": "ファーストリテイリングの柳井会長が、世界トップのアパレル企業という目標のさらに先を見据えた展望を語っています。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "a908ffe643a43184",
-   "url": "https://www.baby-babys.com/entry/uniqlo-and-cecilie-bahnsen-20261120-er21",
-   "title_original": "過去最高傑作爆誕！反則レベルの可愛さ…期待値超え！瞬殺の予感！【ユニクロアンドセシリーバンセン】新作11/20日～発売！",
-   "source": "│BABYDOT（ベイビードット）",
-   "image": "https://www.baby-babys.com/wp-content/uploads/2022/03/IMG_6877-1.jpeg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-18T22:00:15+00:00",
-   "title_ja": "ユニクロとセシリー バンセンの新作が11月20日発売",
-   "summary_ja": "ユニクロとセシリー バンセンのコラボレーションによる新作コレクションが、11月20日より発売開始となります。可愛らしいデザインで注目を集めています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "2d993254ecf3d8c3",
-   "url": "https://oggi.jp/7975323",
-   "title_original": "【ユニクロ アンド セシリー バンセン】フリースのセットアップやスマホ操作できるニット手袋など、フラワーモチーフを配した冬のデイリーウェア",
-   "source": "Oggi.jp",
-   "image": "https://oggi.jp/wp-content/uploads/2026/11/261104unitop1.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-18T22:00:00+00:00",
-   "title_ja": "ユニクロとセシリー・バンセン、冬の新作デイリーウェア",
-   "summary_ja": "ユニクロとセシリー・バンセンによるコラボレーションから、フラワーモチーフをあしらったフリースセットアップや手袋などの冬物アイテムが登場します。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
    "has_detail": true
   }
  ]

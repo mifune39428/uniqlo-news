@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T06:25:45.644625+09:00",
+ "updated_at": "2026-12-19T12:00:34.505900+09:00",
  "criteria": {
   "title": "レビュー人気の判断基準",
   "formula": "点数 ＝ 直近7日のレビュー増加数 × 勢い ＋ 見出しに出た回数 × 5",
@@ -19,7 +19,7 @@
  ],
  "history_since": "2026-09-19",
  "history_days": 17,
- "catalog_size": 2989,
+ "catalog_size": 2999,
  "count": 51,
  "items": [
   {
@@ -345,8 +345,43 @@
    "rising": false
   },
   {
-   "key": "UQ:E487606-000",
+   "key": "UQ:E487185-000",
    "rank": 14,
+   "brand": "ユニクロ",
+   "name": "ウォームイージーパンツ",
+   "genders": [
+    "ウィメンズ"
+   ],
+   "price": 4990,
+   "promo": null,
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487185/item/jpgoods_56_487185_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E487185-000/00?colorDisplayCode=56",
+   "rating": 4.4,
+   "reviews": 318,
+   "reviews7": 52,
+   "capped": false,
+   "prev7": 74,
+   "mentions7": 2,
+   "mention_titles": [
+    {
+     "t": "【値下げ】「二層構造で最高！」ユニクロのウォームイージーパンツに絶賛の声「裏フリース」「氷点下でも寒くない！」",
+     "s": "LIMO | くらしとお金の経済メディア",
+     "u": "https://limo.media/articles/-/153382"
+    },
+    {
+     "t": "「嬉しい-1000円！」ユニクロで人気の“ウォームイージーパンツ”が早くも値下げ「二層構造だから真冬も安心」 (LIMO)",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/2cb731d65e797ff47c15a20cee11222fef47ed17/images/000"
+    }
+   ],
+   "score": 79,
+   "momentum": 1.33,
+   "new": false,
+   "rising": false
+  },
+  {
+   "key": "UQ:E487606-000",
+   "rank": 15,
    "brand": "ユニクロ",
    "name": "ウォームボアスウェットパンツ",
    "genders": [
@@ -369,62 +404,8 @@
    "rising": false
   },
   {
-   "key": "UQ:E491745-000",
-   "rank": 15,
-   "brand": "ユニクロ",
-   "name": "フェイクレザーワンハンドルバッグ",
-   "genders": [
-    "ウィメンズ"
-   ],
-   "price": 2990,
-   "promo": null,
-   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491745/item/goods_38_491745_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E491745-000/00?colorDisplayCode=09",
-   "rating": 4.5,
-   "reviews": 85,
-   "reviews7": 39,
-   "capped": false,
-   "prev7": 29,
-   "mentions7": 0,
-   "mention_titles": [],
-   "score": 75,
-   "momentum": 1.92,
-   "new": false,
-   "rising": false
-  },
-  {
-   "key": "UQ:E487261-000",
-   "rank": 16,
-   "brand": "ユニクロ",
-   "name": "ウォームイージーパンツ",
-   "genders": [
-    "メンズ"
-   ],
-   "price": 3990,
-   "promo": 3990,
-   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487261/item/jpgoods_58_487261_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E487261-000/00?colorDisplayCode=58",
-   "rating": 4.4,
-   "reviews": 218,
-   "reviews7": 48,
-   "capped": false,
-   "prev7": 55,
-   "mentions7": 1,
-   "mention_titles": [
-    {
-     "t": "【値下げ】「二層構造で最高！」ユニクロのウォームイージーパンツに絶賛の声「裏フリース」「氷点下でも寒くない！」",
-     "s": "LIMO | くらしとお金の経済メディア",
-     "u": "https://limo.media/articles/-/153382"
-    }
-   ],
-   "score": 74,
-   "momentum": 1.44,
-   "new": false,
-   "rising": false
-  },
-  {
    "key": "UQ:E479372-000",
-   "rank": 17,
+   "rank": 16,
    "brand": "ユニクロ",
    "name": "ウォームストレッチパンツ",
    "genders": [
@@ -448,7 +429,7 @@
   },
   {
    "key": "UQ:E486172-000",
-   "rank": 18,
+   "rank": 17,
    "brand": "ユニクロ",
    "name": "パフテックパーカ",
    "genders": [
@@ -478,7 +459,7 @@
   },
   {
    "key": "UQ:E487239-000",
-   "rank": 19,
+   "rank": 18,
    "brand": "ユニクロ",
    "name": "ウォームスマートパンツ",
    "genders": [
@@ -502,7 +483,7 @@
   },
   {
    "key": "UQ:E486177-000",
-   "rank": 20,
+   "rank": 19,
    "brand": "ユニクロ",
    "name": "ライトダウンボリュームジャケット",
    "genders": [
@@ -538,7 +519,7 @@
   },
   {
    "key": "UQ:E489417-000",
-   "rank": 21,
+   "rank": 20,
    "brand": "ユニクロ",
    "name": "ブラッシュドジャージーバレルレッグパンツ/丈長め",
    "genders": [
@@ -563,7 +544,7 @@
   },
   {
    "key": "UQ:E486624-000",
-   "rank": 22,
+   "rank": 21,
    "brand": "ユニクロ",
    "name": "ダウンパーカ",
    "genders": [
@@ -603,7 +584,7 @@
   },
   {
    "key": "UQ:E486066-000",
-   "rank": 23,
+   "rank": 22,
    "brand": "ユニクロ",
    "name": "メリノタートルネックセーター",
    "genders": [
@@ -622,6 +603,31 @@
    "mention_titles": [],
    "score": 63,
    "momentum": 1.74,
+   "new": false,
+   "rising": false
+  },
+  {
+   "key": "UQ:E479284-000",
+   "rank": 23,
+   "brand": "ユニクロ",
+   "name": "ブラッシュドジャージーワイドパンツ",
+   "genders": [
+    "ウィメンズ",
+    "メンズ"
+   ],
+   "price": 3990,
+   "promo": 3990,
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/479284/item/jpgoods_08_479284_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E479284-000/00?colorDisplayCode=08",
+   "rating": 4.5,
+   "reviews": 2396,
+   "reviews7": 58,
+   "capped": false,
+   "prev7": 70,
+   "mentions7": 0,
+   "mention_titles": [],
+   "score": 61,
+   "momentum": 1.05,
    "new": false,
    "rising": false
   },
