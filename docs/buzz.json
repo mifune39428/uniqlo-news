@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T01:17:54.736197+09:00",
+ "updated_at": "2026-12-20T05:45:26.777222+09:00",
  "criteria": {
   "title": "BuZZの判断基準",
   "points": [
@@ -218,20 +218,20 @@
     9,
     33,
     28,
-    0
+    2
    ],
    "top_reactions": 125,
    "capped": true,
-   "recent_posts": 61,
+   "recent_posts": 63,
    "recent_reactions": 189,
-   "growth": 24.85,
-   "rising_score": 7045,
+   "growth": 25.67,
+   "rising_score": 7245,
    "is_rising": true,
    "covered_days": 14,
-   "active_days": 3,
-   "posts_per_day": 5.0,
+   "active_days": 4,
+   "posts_per_day": 5.1,
    "reactions_per_day": 15,
-   "steady_score": 1604,
+   "steady_score": 1644,
    "is_steady": false
   },
   {
@@ -276,12 +276,54 @@
    "is_steady": false
   },
   {
+   "key": "ユニクロ:ファイナルファンタジーut",
+   "brand": "ユニクロ",
+   "name": "ファイナルファンタジー UT",
+   "official_name": "",
+   "genders": [],
+   "image": "",
+   "url": "",
+   "price": null,
+   "promo": null,
+   "search_url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%A6%E3%83%8B%E3%82%AF%E3%83%AD+%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%AB%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%83%BC+UT&ei=UTF-8&md=h",
+   "daily": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    11,
+    0
+   ],
+   "top_reactions": 69,
+   "capped": false,
+   "recent_posts": 14,
+   "recent_reactions": 135,
+   "growth": 23.33,
+   "rising_score": 2075,
+   "is_rising": true,
+   "covered_days": 14,
+   "active_days": 2,
+   "posts_per_day": 1.0,
+   "reactions_per_day": 10,
+   "steady_score": 415,
+   "is_steady": false
+  },
+  {
    "key": "ユニクロ:ソフトニットフリースクルーネックt",
    "brand": "ユニクロ",
    "name": "ソフトニットフリースクルーネックT",
    "official_name": "クルーネックT",
    "genders": [
-    "ウィメンズ"
+    "ウィメンズ",
+    "メンズ"
    ],
    "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/424873/item/jpgoods_37_424873_3x4.jpg",
    "url": "https://www.uniqlo.com/jp/ja/products/E424873-000/00?colorDisplayCode=37",
@@ -444,6 +486,49 @@
    "reactions_per_day": 12,
    "steady_score": 346,
    "is_steady": false
+  },
+  {
+   "key": "GU:ドレープネックt",
+   "brand": "GU",
+   "name": "ドレープネックT",
+   "official_name": "ドレープネックT OS",
+   "genders": [
+    "ウィメンズ"
+   ],
+   "image": "https://image.uniqlo.com/GU/ST3/jp/imagesgoods/359619/item/jpgoods_42_359619_3x4.jpg",
+   "url": "https://www.gu-global.com/jp/ja/products/E359619-000/00?colorDisplayCode=42",
+   "price": 990,
+   "promo": 990,
+   "search_url": "https://search.yahoo.co.jp/realtime/search?p=GU+%E3%83%89%E3%83%AC%E3%83%BC%E3%83%97%E3%83%8D%E3%83%83%E3%82%AFT&ei=UTF-8&md=h",
+   "daily": [
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2,
+    0,
+    1,
+    1,
+    2,
+    1
+   ],
+   "top_reactions": 1088,
+   "capped": false,
+   "recent_posts": 4,
+   "recent_reactions": 46,
+   "growth": 1.47,
+   "rising_score": 185,
+   "is_rising": true,
+   "covered_days": 14,
+   "active_days": 10,
+   "posts_per_day": 1.0,
+   "reactions_per_day": 115,
+   "steady_score": 1893,
+   "is_steady": true
   }
  ],
  "steady": [
@@ -475,20 +560,20 @@
     25,
     8,
     17,
-    2
+    3
    ],
    "top_reactions": 67,
    "capped": true,
-   "recent_posts": 27,
+   "recent_posts": 28,
    "recent_reactions": 194,
-   "growth": 0.66,
-   "rising_score": 481,
+   "growth": 0.68,
+   "rising_score": 513,
    "is_rising": false,
    "covered_days": 14,
    "active_days": 14,
-   "posts_per_day": 12.7,
+   "posts_per_day": 12.8,
    "reactions_per_day": 194,
-   "steady_score": 6275,
+   "steady_score": 6295,
    "is_steady": true
   },
   {
@@ -684,20 +769,20 @@
     1,
     1,
     2,
-    0
+    1
    ],
    "top_reactions": 1088,
    "capped": false,
-   "recent_posts": 3,
+   "recent_posts": 4,
    "recent_reactions": 46,
-   "growth": 1.1,
-   "rising_score": 117,
-   "is_rising": false,
+   "growth": 1.47,
+   "rising_score": 185,
+   "is_rising": true,
    "covered_days": 14,
-   "active_days": 9,
-   "posts_per_day": 0.9,
+   "active_days": 10,
+   "posts_per_day": 1.0,
    "reactions_per_day": 115,
-   "steady_score": 1873,
+   "steady_score": 1893,
    "is_steady": true
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T01:12:55.087468+09:00",
+ "updated_at": "2026-12-20T05:40:54.494221+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -37,7 +37,6 @@
   "BusinessMirror",
   "CBS News",
   "Chain Store Age",
-  "Chatelaine",
   "Chosunbiz",
   "CoStar",
   "Creative Boom",
@@ -154,7 +153,6 @@
   "WWDJAPAN",
   "Wazzup.PH",
   "WhatNow",
-  "Who What Wear",
   "Wisevoter",
   "Women Love Tech",
   "Yahoo",
@@ -215,53 +213,62 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 367,
- "detail_count": 223,
+ "count": 366,
+ "detail_count": 224,
  "digest": {
-  "headline": "ファストリ売上高10兆円視野の経営課題や、FF・ジャンプコラボUT発表のニュース",
+  "headline": "ファストリ売上10兆円視野、FF・集英社コラボUT発表",
   "points": [
    {
-    "text": "ファーストリテイリングの売上高10兆円を視野に入れた経営課題や、世界のアパレル勢力図でユニクロが躍進を続ける状況が報じられました。",
+    "text": "売上高10兆円を視野に入れるファーストリテイリングについて、柳井氏が掲げる最大の経営課題や、CDP水セキュリティ分野での最高評価獲得が伝えられました。",
     "ids": [
      "2046fa83c215ac3a",
-     "673a79b058833bbc"
+     "ce0b3ab1febad302"
     ]
    },
    {
-    "text": "ユニクロは「セオリー」と共同開発した新作ダウンアウターの発売を発表しました。",
+    "text": "ユニクロは「セオリー」と共同開発した新作ダウンアウターの発売を発表し、韓国事業では年商2兆ウォン突破や営業利益の大幅な伸びを記録するなど好調を見せています。",
     "ids": [
      "d48bca1400027577",
+     "9a6b0f544acc1b0b",
      "1cf8ff1ace4a94d2"
     ]
    },
    {
-    "text": "韓国のユニクロ事業で年商が2兆ウォンを突破し、営業利益が大幅に伸長したほか、世界での新規出店やカナダでの新店出店が発表されています。",
-    "ids": [
-     "9a6b0f544acc1b0b",
-     "7c8d3ee9e4b7b6ca",
-     "7e4962d59a2e55b7"
-    ]
-   },
-   {
-    "text": "「ファイナルファンタジー」40周年記念や集英社創業100周年を記念したマンガUTなど、多数の新コレクションが発表されました。",
+    "text": "ユニクロのUTから、シリーズ40周年を迎える「ファイナルファンタジー」や集英社創業100周年を記念した漫画8作品とのコラボレーションコレクションが発表されました。",
     "ids": [
      "e9bdd5d75a6b8e1f",
      "1af0f9faa25056bb",
-     "8b96e36bd8670537"
+     "3ae3e80963f3e0ea"
     ]
    },
    {
-    "text": "SNSでは「ユニクロ ハイキュー UT」がXで12件投稿されるなど話題を集めています。",
+    "text": "SNSでは「ユニクロ ハイキュー UT」が話題となり、Xで3日に12件投稿されました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-17T01:18:14.682241+09:00",
-  "generated_at": "2026-12-20T01:18:17.181767+09:00",
+  "from": "2026-12-17T05:45:27.337324+09:00",
+  "generated_at": "2026-12-20T05:45:28.734797+09:00",
   "article_count": 24,
-  "sig": "8752cf1cfa12"
+  "sig": "f01626406f1f"
  },
  "items": [
+  {
+   "id": "b5d4e923358179fe",
+   "url": "https://piratesandprincesses.net/uniqlos-new-hello-kitty-ut-tees-hit-north-america-for-29-90",
+   "title_original": "Uniqlo’s new Hello Kitty UT tees hit North America for $29.90",
+   "source": "Pirates and Princesses",
+   "image": "https://i0.wp.com/piratesandprincesses.net/wp-content/uploads/2026/12/uniqlos-new-hello-kitty-ut-tees-hit.jpeg?fit=1456%2C819&ssl=1",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-19T19:52:37+00:00",
+   "title_ja": "ユニクロ、北米でハローキティの新作UTを発売",
+   "summary_ja": "ユニクロは北米市場において、ハローキティをデザインした新作UTコレクションの販売を開始しました。価格は29.90ドルとなっています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "d48bca1400027577",
    "url": "https://riemiyata.com/news/94480",
@@ -6101,38 +6108,6 @@
    "brand": "ユニクロ",
    "importance": 4,
    "has_detail": true
-  },
-  {
-   "id": "e44bf7f0e6a9ecf7",
-   "url": "https://chatelaine.com/style/uniqlo-cecilie-bahnsen-fall-winter-2026-collection",
-   "title_original": "Uniqlo’s New Designer Collab Puts A Chic Spin On Fleece",
-   "source": "Chatelaine",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-19T19:32:12+00:00",
-   "title_ja": "ユニクロがフリースをシックにアレンジした新デザイナーコラボを発表",
-   "summary_ja": "ユニクロが新たなデザイナーコラボレーションを発表した。定番素材であるフリースに洗練されたデザインを落とし込み、シックで新しい魅力を引き出したアイテムを展開する。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "e4b279b167c3094c",
-   "url": "https://www.whowhatwear.com/fashion/shopping/uniqlo-cecilie-bahnsen",
-   "title_original": "Uniqlo's Highly Anticipated Cecilie Bahnsen F/W 26 Collection Is Finally Here—Shop Before It Sells Out",
-   "source": "Who What Wear",
-   "image": "https://cdn.mos.cms.futurecdn.net/P7idZsXof8ahZhzF536iHd-1200-80.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-19T16:31:53+00:00",
-   "title_ja": "ユニクロとセシリー バンセンの2026年秋冬コラボが発売",
-   "summary_ja": "ユニクロがデザイナーのセシリー バンセンとコラボレーションした2026年秋冬コレクションの販売を開始した。注目度の高い話題の新作ラインナップとなっており、完売前の購入が呼びかけられている。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
   }
  ]
 }
