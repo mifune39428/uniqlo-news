@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T20:21:00.278472+09:00",
+ "updated_at": "2026-12-21T01:29:18.624723+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -59,8 +59,8 @@
   "Forbes",
   "Foro3D",
   "FullCleared",
+  "GGRecon",
   "GMA Network",
-  "Global South Opportunities",
   "GoNintendo",
   "Good Housekeeping",
   "Grazia Singapore",
@@ -213,43 +213,58 @@
   "헤럴드경제"
  ],
  "count": 358,
- "detail_count": 221,
+ "detail_count": 222,
  "digest": {
-  "headline": "売上高10兆円視野のファストリや韓国事業の好調、FF・集英社コラボUT発表が話題",
+  "headline": "ファーストリテイリングの業績や新コラボが話題",
   "points": [
    {
-    "text": "売上高10兆円を視野に入れるファーストリテイリングについて、柳井氏が掲げる最大の経営課題に迫る記事が公開されました。",
+    "text": "売上高10兆円を視野に入れるファーストリテイリングの経営課題について報じられました。",
     "ids": [
      "2046fa83c215ac3a"
     ]
    },
    {
-    "text": "ユニクロの韓国事業は年商2兆ウォンを突破し、営業利益も前年比71.4％増と大幅な伸びを記録して好調を維持しています。",
+    "text": "ユニクロの韓国事業における年商が2兆ウォンを突破し、営業利益も大幅な伸びを記録しました。",
     "ids": [
      "9a6b0f544acc1b0b",
      "7c8d3ee9e4b7b6ca"
     ]
    },
    {
-    "text": "「ファイナルファンタジー」40周年や集英社創業100周年を記念した新たなUTコレクションの発売が発表され、注目を集めています。",
+    "text": "「UNIQLO : C」の2027年春夏新作やファイナルファンタジー40周年記念UTなどの新商品情報が発表されました。",
     "ids": [
-     "bce09637a9ac1cff",
-     "e9bdd5d75a6b8e1f",
-     "0de07a39613e1e9a"
+     "83d13ad8e4b8ad41",
+     "e9bdd5d75a6b8e1f"
     ]
    },
    {
-    "text": "SNSでは「ユニクロ ハイキュー UT」の話題が盛り上がり、Xで3日に12件投稿されました。",
+    "text": "SNSでは「ユニクロ パフテック」がXで36件投稿されるなど話題を集めています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-17T20:29:30.462492+09:00",
-  "generated_at": "2026-12-20T20:29:31.831855+09:00",
+  "from": "2026-12-18T01:35:05.528331+09:00",
+  "generated_at": "2026-12-21T01:35:07.542870+09:00",
   "article_count": 24,
-  "sig": "e36095e01982"
+  "sig": "4f3bd3577f8e"
  },
  "items": [
+  {
+   "id": "e5c2f5c95ea73a30",
+   "url": "https://www.ggrecon.com/articles/uniqlo-final-fantasy-40th-anniversary-shirts",
+   "title_original": "Uniqlo's Final Fantasy 40th shirts cost £19.90 in the UK",
+   "source": "GGRecon",
+   "image": "https://www.ggrecon.com/media/lixfnpvb/uniqlo-final-fantasy-40th-anniversary-shirts.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-20T13:40:58+00:00",
+   "title_ja": "ユニクロ、イギリスでFF40周年Tシャツを発売",
+   "summary_ja": "ユニクロはイギリスにおいて、ファイナルファンタジー40周年を記念したTシャツを19.90ポンドで展開する予定です。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "393e78d4e91c6dd6",
    "url": "https://news.yahoo.co.jp/articles/28501cae35abfdcf7a179e78a25a1b93b5addc60",
@@ -303,7 +318,7 @@
    "url": "https://fullcleared.com/news/uniqlo-celebrates-40-years-of-final-fantasy-in-march",
    "title_original": "UNIQLO Celebrates 40 Years of Final Fantasy in March",
    "source": "FullCleared",
-   "image": "",
+   "image": "https://media.fullcleared.com/2026/12/19171300/uniqlo-celebrates-40-years-of-final-fantasy-in-march.jpg",
    "lang": "en",
    "region": "global",
    "published": "2026-12-19T17:17:20+00:00",
@@ -312,7 +327,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "has_detail": true
   },
   {
    "id": "d48bca1400027577",
@@ -536,7 +551,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "8b82d6a5e16ddc23",
@@ -5960,22 +5975,6 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "a0e8753acc173224",
-   "url": "https://www.globalsouthopportunities.com/2026/11/20/management-17",
-   "title_original": "UNIQLO Global Management Program 2027 in Japan: Six-Day International Business Leadership Opportunity for Students",
-   "source": "Global South Opportunities",
-   "image": "https://www.globalsouthopportunities.com/wp-content/uploads/2026/11/uniqlo.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-20T16:00:11+00:00",
-   "title_ja": "ユニクロが学生向け国際経営プログラム「GMP 2027」を日本で開催へ",
-   "summary_ja": "ユニクロが学生を対象とした「グローバル マネジメント プログラム 2027」を日本で開催します。参加する学生には、6日間にわたって国際的なビジネスやリーダーシップについて学ぶ機会が提供されます。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 3,
    "has_detail": true
   }
  ]
