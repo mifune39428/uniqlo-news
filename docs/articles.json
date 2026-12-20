@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T05:40:54.494221+09:00",
+ "updated_at": "2026-12-20T11:44:09.121716+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -180,7 +180,6 @@
   "オリコンニュース",
   "クーリエ・ジャポン",
   "コラボカフェ",
-  "ゴゴ通信",
   "サッカーキング",
   "スポーツナビ",
   "ファッションプレス",
@@ -213,44 +212,49 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 366,
- "detail_count": 224,
+ "count": 365,
+ "detail_count": 225,
  "digest": {
-  "headline": "ファストリ売上10兆円視野、FF・集英社コラボUT発表",
+  "headline": "ファストリ売上高10兆円視野、韓国で好調、各種コラボUT発表も",
   "points": [
    {
-    "text": "売上高10兆円を視野に入れるファーストリテイリングについて、柳井氏が掲げる最大の経営課題や、CDP水セキュリティ分野での最高評価獲得が伝えられました。",
+    "text": "好調な業績を維持し売上高10兆円を視野に入れるファーストリテイリングについて、柳井氏が掲げる最大の経営課題に迫ります。",
     "ids": [
-     "2046fa83c215ac3a",
-     "ce0b3ab1febad302"
+     "2046fa83c215ac3a"
     ]
    },
    {
-    "text": "ユニクロは「セオリー」と共同開発した新作ダウンアウターの発売を発表し、韓国事業では年商2兆ウォン突破や営業利益の大幅な伸びを記録するなど好調を見せています。",
+    "text": "ユニクロの韓国事業における業績が好調を維持しており、年商が2兆ウォンを突破し、営業利益も前年比71.4％増と大幅な伸びを記録しました。",
+    "ids": [
+     "9a6b0f544acc1b0b",
+     "7c8d3ee9e4b7b6ca"
+    ]
+   },
+   {
+    "text": "ユニクロは「Theory」と共同開発した新作ダウンアウターの発売を発表し、国内では1月1日より発売される予定です。",
     "ids": [
      "d48bca1400027577",
-     "9a6b0f544acc1b0b",
      "1cf8ff1ace4a94d2"
     ]
    },
    {
-    "text": "ユニクロのUTから、シリーズ40周年を迎える「ファイナルファンタジー」や集英社創業100周年を記念した漫画8作品とのコラボレーションコレクションが発表されました。",
+    "text": "ファイナルファンタジー40周年や集英社創業100周年を記念した新しい「UT」コレクションの発売が発表されました。",
     "ids": [
      "e9bdd5d75a6b8e1f",
      "1af0f9faa25056bb",
-     "3ae3e80963f3e0ea"
+     "0de07a39613e1e9a"
     ]
    },
    {
-    "text": "SNSでは「ユニクロ ハイキュー UT」が話題となり、Xで3日に12件投稿されました。",
+    "text": "SNSではユニクロ ハイキュー UTの話題が盛り上がり、Xで3日に12件投稿されました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-17T05:45:27.337324+09:00",
-  "generated_at": "2026-12-20T05:45:28.734797+09:00",
+  "from": "2026-12-17T11:49:10.933741+09:00",
+  "generated_at": "2026-12-20T11:49:12.557309+09:00",
   "article_count": 24,
-  "sig": "f01626406f1f"
+  "sig": "b5a5845bb52c"
  },
  "items": [
   {
@@ -651,6 +655,22 @@
    "category": "広告・タレント",
    "brand": "ユニクロ",
    "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "0de07a39613e1e9a",
+   "url": "https://www.toy-people.com/jp/?p=117888",
+   "title_original": "ユニクロ「マンガUT 集英社創業100周年 2027年 第1弾」が2月下旬より順次発売！ 人気8作品が再び集結",
+   "source": "玩具人 TOY PEOPLE",
+   "image": "https://img.toy-people.com/member/179756130922.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-18T02:45:22+00:00",
+   "title_ja": "ユニクロ「マンガUT 集英社創業100周年」第1弾が2月下旬発売",
+   "summary_ja": "ユニクロは、集英社創業100周年を記念した「マンガUT」の2027年第1弾を2月下旬より順次発売します。人気8作品のグラフィックが集結します。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
    "has_detail": true
   },
   {
@@ -1722,6 +1742,22 @@
    "summary_ja": "ユニクロの韓国国内における年間売上高が、初めて2兆ウォンを突破したことを伝える記事です。現地市場での堅調な売上拡大が報じられています。",
    "category": "海外展開",
    "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "d07bc7f31f6aaa67",
+   "url": "https://news.yahoo.co.jp/articles/9918d75262c9fb62b35d8e1b0e20d574fd7fdd82",
+   "title_original": "GUが古着の回収をスタート ユニクロやプラステを含む8ブランドが対象（FASHIONSNAP）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00551453-fashions-000-2-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-11T09:57:52+00:00",
+   "title_ja": "GUが古着の回収を開始、ユニクロなど8ブランドが対象に",
+   "summary_ja": "GUは不要になった衣料品の回収サービスを開始しました。ユニクロやプラステなどファーストリテイリング傘下の8ブランドが対象となります。",
+   "category": "サステナビリティ",
+   "brand": "GU",
    "importance": 4,
    "has_detail": true
   },
@@ -6059,54 +6095,6 @@
    "category": "キャンペーン・セール",
    "brand": "ユニクロ",
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "0e6d3c46790fc61d",
-   "url": "https://gogotsu.com/archives/75422",
-   "title_original": "GU×ちいかわ冬の新作コラボが発売開始！全店舗で整理券配布、品切れ即「追加予約」も話題に",
-   "source": "ゴゴ通信",
-   "image": "https://gogotsu.com/wp-content/uploads/2026/11/kt-ai-news-75422-20261120020339.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-20T02:03:40+00:00",
-   "title_ja": "GUとちいかわの冬の新作コラボが発売、整理券配布や追加予約も",
-   "summary_ja": "GUとちいかわの冬の新作コラボレーションが発売開始されました。全店舗での整理券配布が行われたほか、品切れに伴う追加予約の実施も大きな話題となっています。",
-   "category": "新商品・コラボ",
-   "brand": "GU",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "62165855005193e8",
-   "url": "https://www.lifestyleasia.com/hk/style/hello-kitty-uniqlo-ut-collection-nov-23",
-   "title_original": "Hello Kitty and UNIQLO Reunite for a Minimalist New Adult UT Collection Launching Nov 23",
-   "source": "Lifestyle Asia Hong Kong",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-20T02:03:00+00:00",
-   "title_ja": "ユニクロとハローキティ、ミニマリストUT新作コレクションを23日発売",
-   "summary_ja": "ユニクロはハローキティと再びコラボし、ミニマリストデザインの大人向けUTコレクションを11月23日に発売することを発表した。シンプルながらもブランドの象徴的なキャラクターが際立つラインだ。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "bbd5c3181de4ae2a",
-   "url": "https://news.yahoo.co.jp/articles/4e47af2cf819cb59815dd5ec3ac73067043165ec",
-   "title_original": "【ユニクロ】オンラインは“本日午前8:15～”！“セシリー・バンセン”販売開始「厳選リスト作った」「爆買いしそう」全14型まとめ",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261120-10171037-lasisa-000-8-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-19T23:10:00+00:00",
-   "title_ja": "ユニクロとセシリー・バンセンのコラボコレクションが販売開始",
-   "summary_ja": "ユニクロオンラインストアにて、セシリー・バンセンとのコラボレーションアイテム全14型の販売が開始されました。事前の厳選リスト作成などSNSでも大きな注目を集めています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
    "has_detail": true
   }
  ]
