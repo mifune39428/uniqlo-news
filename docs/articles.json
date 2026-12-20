@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T11:44:09.121716+09:00",
+ "updated_at": "2026-12-20T20:21:00.278472+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -58,6 +58,7 @@
   "FlipItMoney",
   "Forbes",
   "Foro3D",
+  "FullCleared",
   "GMA Network",
   "Global South Opportunities",
   "GoNintendo",
@@ -128,6 +129,7 @@
   "Sustainable Japan",
   "THE MAGIC RAIN",
   "TORSO JACK",
+  "TRILL",
   "The Business Journals",
   "The Courier Mail",
   "The Economic Times",
@@ -188,7 +190,6 @@
   "ヨムーノ",
   "リアルエコノミー",
   "中日新聞Web",
-  "亜州日報",
   "信濃毎日新聞デジタル",
   "千葉テレビ放送",
   "千葉テレビ放送株式会社",
@@ -208,55 +209,79 @@
   "訪日ラボ",
   "超！アニメディア",
   "매일경제",
-  "아시아경제",
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 365,
- "detail_count": 225,
+ "count": 358,
+ "detail_count": 221,
  "digest": {
-  "headline": "ファストリ売上高10兆円視野、韓国で好調、各種コラボUT発表も",
+  "headline": "売上高10兆円視野のファストリや韓国事業の好調、FF・集英社コラボUT発表が話題",
   "points": [
    {
-    "text": "好調な業績を維持し売上高10兆円を視野に入れるファーストリテイリングについて、柳井氏が掲げる最大の経営課題に迫ります。",
+    "text": "売上高10兆円を視野に入れるファーストリテイリングについて、柳井氏が掲げる最大の経営課題に迫る記事が公開されました。",
     "ids": [
      "2046fa83c215ac3a"
     ]
    },
    {
-    "text": "ユニクロの韓国事業における業績が好調を維持しており、年商が2兆ウォンを突破し、営業利益も前年比71.4％増と大幅な伸びを記録しました。",
+    "text": "ユニクロの韓国事業は年商2兆ウォンを突破し、営業利益も前年比71.4％増と大幅な伸びを記録して好調を維持しています。",
     "ids": [
      "9a6b0f544acc1b0b",
      "7c8d3ee9e4b7b6ca"
     ]
    },
    {
-    "text": "ユニクロは「Theory」と共同開発した新作ダウンアウターの発売を発表し、国内では1月1日より発売される予定です。",
+    "text": "「ファイナルファンタジー」40周年や集英社創業100周年を記念した新たなUTコレクションの発売が発表され、注目を集めています。",
     "ids": [
-     "d48bca1400027577",
-     "1cf8ff1ace4a94d2"
-    ]
-   },
-   {
-    "text": "ファイナルファンタジー40周年や集英社創業100周年を記念した新しい「UT」コレクションの発売が発表されました。",
-    "ids": [
+     "bce09637a9ac1cff",
      "e9bdd5d75a6b8e1f",
-     "1af0f9faa25056bb",
      "0de07a39613e1e9a"
     ]
    },
    {
-    "text": "SNSではユニクロ ハイキュー UTの話題が盛り上がり、Xで3日に12件投稿されました。",
+    "text": "SNSでは「ユニクロ ハイキュー UT」の話題が盛り上がり、Xで3日に12件投稿されました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-17T11:49:10.933741+09:00",
-  "generated_at": "2026-12-20T11:49:12.557309+09:00",
+  "from": "2026-12-17T20:29:30.462492+09:00",
+  "generated_at": "2026-12-20T20:29:31.831855+09:00",
   "article_count": 24,
-  "sig": "b5a5845bb52c"
+  "sig": "e36095e01982"
  },
  "items": [
+  {
+   "id": "393e78d4e91c6dd6",
+   "url": "https://news.yahoo.co.jp/articles/28501cae35abfdcf7a179e78a25a1b93b5addc60",
+   "title_original": "【ユニクロ新作ダウン】ボリューム感、軽さ、動きやすさを全部どり。平野歩夢と共同開発した新名品「ライトダウンボリュームジャケット」【大人のダウン200｜UNIQLO】（UOMO）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015005-webuomo-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-20T10:00:00+00:00",
+   "title_ja": "ユニクロが平野歩夢選手と共同開発した「ライトダウンボリュームジャケット」が登場",
+   "summary_ja": "ユニクロはスノーボーダーの平野歩夢選手と共同開発した新作アウター「ライトダウンボリュームジャケット」を発売します。しっかりとしたボリューム感を持たせつつ、軽量性と動きやすさを兼ね備えた設計が特徴です。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "83d13ad8e4b8ad41",
+   "url": "https://trilltrill.jp/articles/5274619",
+   "title_original": "【UNIQLO : C（ユニクロ：シー）】2027年春夏の新作を試着！ 新色のブルー＆ピンクにひと目ぼれ",
+   "source": "TRILL",
+   "image": "https://media.trilltrill.jp/articles/5274619/featured-image.e1142718500878cb52302e9f29bca626?w=1200",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-20T07:35:00+00:00",
+   "title_ja": "「UNIQLO : C」2027年春夏新作の試着レポート！ブルーやピンクの新色に注目",
+   "summary_ja": "ユニクロのデザイナーコラボライン「UNIQLO : C」の2027年春夏コレクションの新作が公開されました。試着レポートでは、ブルーやピンクといった華やかな新色アイテムが注目を集めています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "b5d4e923358179fe",
    "url": "https://piratesandprincesses.net/uniqlos-new-hello-kitty-ut-tees-hit-north-america-for-29-90",
@@ -272,6 +297,22 @@
    "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
+  },
+  {
+   "id": "bce09637a9ac1cff",
+   "url": "https://fullcleared.com/news/uniqlo-celebrates-40-years-of-final-fantasy-in-march",
+   "title_original": "UNIQLO Celebrates 40 Years of Final Fantasy in March",
+   "source": "FullCleared",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-19T17:17:20+00:00",
+   "title_ja": "ユニクロが3月に「ファイナルファンタジー」40周年記念企画を実施",
+   "summary_ja": "ユニクロが人気ゲーム「ファイナルファンタジー」シリーズの40周年を記念したコラボレーション企画を、3月に実施することが明らかになりました。記念商品の展開などが期待されます。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
   },
   {
    "id": "d48bca1400027577",
@@ -480,6 +521,22 @@
    "brand": "ユニクロ",
    "importance": 4,
    "has_detail": true
+  },
+  {
+   "id": "31e997bb558292b2",
+   "url": "https://www.tipranks.com/news/company-announcements/fast-retailing-finalizes-dec-18-allocation-of-options-covering-6814-shares",
+   "title_original": "Fast Retailing Finalizes Dec. 18 Allocation of Options Covering 6,814 Shares",
+   "source": "TipRanks",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T14:50:22+00:00",
+   "title_ja": "ファーストリテイリング、12月18日付けで新株予約権の割り当てを完了",
+   "summary_ja": "ファーストリテイリングは、合計6,814株を対象とするストックオプション（新株予約権）の割り当て手続きを、12月18日付けで最終決定・完了したことを公表しました。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 2,
+   "detail_tries": 1
   },
   {
    "id": "8b82d6a5e16ddc23",
@@ -5918,182 +5975,6 @@
    "summary_ja": "ユニクロが学生を対象とした「グローバル マネジメント プログラム 2027」を日本で開催します。参加する学生には、6日間にわたって国際的なビジネスやリーダーシップについて学ぶ機会が提供されます。",
    "category": "業績・経営",
    "brand": "グループ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "b7f4c5d5672e1239",
-   "url": "https://www.vietnam.vn/ja/tuan-le-cam-on-cua-uniqlo-tro-lai-tu-20-11-voi-nhieu-qua-tang-gioi-han",
-   "title_original": "ユニクロの「サンキューウィーク」が11月20日に再び開催され、多数の限定ギフトが登場します。",
-   "source": "Vietnam.vn",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/20/1795170183472_11-voi-nhieu-qua-tang-gioi-han-1727.jpeg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-20T09:50:00+00:00",
-   "title_ja": "ユニクロが11月20日より感謝イベント「サンキューウィーク」を開催",
-   "summary_ja": "ユニクロが11月20日から感謝イベント「サンキューウィーク」を再び開催します。期間中には利用者に向けた多数の限定ノベルティや特別な特典が用意され、感謝を伝える取り組みが実施されます。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "0df8b6778b7f4d64",
-   "url": "https://www.lifestyleasia.com/sg/style/uniqlo-studio-ghibli-ut-collection-mens-kids",
-   "title_original": "UNIQLO x Studio Ghibli UT Collection: Wearable art in men’s and kids’ sizes",
-   "source": "Lifestyle Asia Hong Kong",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-20T09:05:18+00:00",
-   "title_ja": "ユニクロ、スタジオジブリとの新作UTコレクション発表",
-   "summary_ja": "ユニクロは、スタジオジブリとコラボレーションしたメンズおよびキッズ向けのUTコレクションを新たに発表しました。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "a393a50a851164e4",
-   "url": "https://m.jp.ajunews.com/view/20261120180070617",
-   "title_original": "ユニクロ、低所得の独居高齢者3万5000人にヒートテック7万枚寄付",
-   "source": "亜州日報",
-   "image": "https://image.ajunews.com/content/image/2026/11/20/20261120175602505500.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-20T09:00:00+00:00",
-   "title_ja": "ユニクロが低所得の独居高齢者3万5000人にヒートテック7万枚を寄付",
-   "summary_ja": "ユニクロが低所得の独居高齢者3万5000人を対象に、ヒートテック計7万枚を寄付した。寒さの厳しくなる季節に向けて、困窮する高齢者の生活支援を目的とした取り組みとなっている。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "58f5cb8c5e9436e2",
-   "url": "https://www.inside-games.jp/article/2026/11/20/191305.html",
-   "title_original": "ユニクロ「UT」から「サンリオキャラクターズ」新作UTコレクション第1弾が11月30日発売！デコレーションシール風デザインのキッズ向けシャツ全3種",
-   "source": "インサイド",
-   "image": "https://www.inside-games.jp/imgs/ogp_f/1798902.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-20T06:45:03+00:00",
-   "title_ja": "ユニクロ、サンリオキャラクターズの新作UTを発売",
-   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」から、サンリオキャラクターズの新作コレクション第1弾が登場。デコレーションシール風デザインのキッズ向けシャツ全3種が11月30日に発売されます。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "d9d0d48d2ddf8878",
-   "url": "https://www.oricon.co.jp/news/2494065",
-   "title_original": "【きょうから】ジーユー×「ちいかわ」、新作発売 第1弾は“おでかけ着”、ニットやポーチほか",
-   "source": "オリコンニュース",
-   "image": "https://contents.oricon.co.jp/upimg/news/2495000/2494065/20261119_154037_p_o_39848315.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-20T06:05:00+00:00",
-   "title_ja": "ジーユーが「ちいかわ」との新作コラボを発売 ニットやポーチが登場",
-   "summary_ja": "ジーユーが人気キャラクター「ちいかわ」との新作コラボ商品を発売した。第1弾は“おでかけ着”をテーマにしており、ニットやポーチをはじめとする各種アイテムをラインナップしている。",
-   "category": "新商品・コラボ",
-   "brand": "GU",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "56ae969111a1217e",
-   "url": "https://en.fnnews.com/news/202611201442589041",
-   "title_original": "Hope Bridge and Uniqlo Receive Plaques of Appreciation from Geoje City... Disaster Insurance Support Follows Flood Recovery Efforts",
-   "source": "파이낸셜뉴스",
-   "image": "https://image.fnnews.com/resource/media/image/2026/11/20/202611201443286782_l.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-20T05:54:10+00:00",
-   "title_ja": "韓国ユニクロ、巨済市から感謝牌を授与",
-   "summary_ja": "水害復旧支援や災害保険のサポートを行った功績により、韓国のHope Bridgeとユニクロが巨済市から感謝牌を受け取りました。地域社会への貢献活動が評価されています。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "f5b6e5d1270ba2e6",
-   "url": "https://www.asiae.co.kr/en/article/2026112013364983244",
-   "title_original": "[Photo] \"We're Coming in Person\" Singer Bada and Uniqlo Make Kimchi and Visit Elderly People Living Alone, Bringing Warmth",
-   "source": "아시아경제",
-   "image": "https://cphoto.asiae.co.kr/listimglink/1/2026112013362017662_1795149379.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-20T04:47:00+00:00",
-   "title_ja": "韓国ユニクロが歌手パダとキムチ作り、高齢者宅を訪問し支援",
-   "summary_ja": "韓国のユニクロが歌手のパダとともにキムチ作りの支援活動を実施した。参加者は手作りのキムチを携えて一人暮らしの高齢者宅を直接訪問し、心温まる交流と支援を届けている。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "07ae981fc94c6655",
-   "url": "https://www.asiae.co.kr/en/article/2026112013354458577",
-   "title_original": "[Photo] Singer Bada and Uniqlo Deliver HEATTECH and Kimchi to Help Seniors Stay Warm This Winter",
-   "source": "아시아경제",
-   "image": "https://cphoto.asiae.co.kr/listimglink/1/2026112013351817659_1795149317.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-20T04:46:00+00:00",
-   "title_ja": "ユニクロ、シンガーBadaと協力し高齢者へHEATTECHとキムチを提供",
-   "summary_ja": "ユニクロは歌手バダと共同で、冬季に高齢者が暖かく過ごせるようHEATTECHとキムチを配布する取り組みを開始した。防寒と健康支援を目的としたこの活動は、韓国の伝統食品と同社の保温インナーを組み合わせたものだ。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "c0946170c592e9b3",
-   "url": "https://www.asiae.co.kr/en/article/2026112013344533948",
-   "title_original": "[Photo] Singer Bada Joins Kimchi-Sharing Volunteer Effort in Geoje, Continuing Warm Partnership with Uniqlo for Second Year in a Row",
-   "source": "아시아경제",
-   "image": "https://cphoto.asiae.co.kr/listimglink/1/2026112013335817654_1795149238.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-20T04:45:00+00:00",
-   "title_ja": "歌手のBada Joが巨済でのキムチ分けボランティアに参加",
-   "summary_ja": "歌手のBada Joが巨済市で行われたキムチ分けボランティア活動に参加した。ユニクロとの温かいパートナーシップが2年連続で続いている。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "11f9bf33c819c696",
-   "url": "https://news.yahoo.co.jp/articles/69c1b4f0cf79d8e11ba8a5f7ba635cde9983ca39/images/000",
-   "title_original": "【ユニクロ感謝祭】店舗でもらえる“まさかのプレゼント“にネットざわつく「悩んでる場合じゃない。早く行かなきゃ」「かわいいサイズ」「すっごくうれしい」 (ねとらぼ)",
-   "source": "Yahoo!ニュース",
-   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26qaEGuSrN60KL-CXZOj-Y-SsPyebWMSd46cIVTPfCJjkLdNLOT6YAhIBdaO4VEJY0pXAICcL0NAxnEaT823MrimSSMBlMpiklWB-15IOIaha_ykjMrmpUQvCvvW9-k2bsg==",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-20T04:20:00+00:00",
-   "title_ja": "ユニクロ感謝祭のプレゼントがネット上で話題に",
-   "summary_ja": "ユニクロが実施する「感謝祭」において、店舗で配布されるプレゼント企画がインターネット上で大きな反響を呼んでいる。訪れた客からは、早めの来店を促す声や配布アイテムへの喜びの投稿が寄せられている。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "e5ff8f4444091574",
-   "url": "https://news.yahoo.co.jp/articles/e3e22611c3593967532dea3119184a73de11decd?page=2",
-   "title_original": "「朝から大盛況」ユニクロ『感謝祭』のお礼品に長蛇の列。豪華購入特典は4日間限定（朝日新聞デジタルマガジン＆［and］）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261120-11810342-asahiand-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-20T03:51:56+00:00",
-   "title_ja": "ユニクロ感謝祭が開幕、4日間限定のお礼品に長蛇の列",
-   "summary_ja": "ユニクロのセールイベント「感謝祭」が始まり、4日間限定で用意された購入特典やお礼品を求めて朝から長蛇の列ができるなど大盛況となっている。初日から多くの買い物客が店舗へ詰めかけている。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
   }
