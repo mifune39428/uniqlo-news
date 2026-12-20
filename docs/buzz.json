@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T01:34:45.605115+09:00",
+ "updated_at": "2026-12-21T05:58:03.309000+09:00",
  "criteria": {
   "title": "BuZZの判断基準",
   "points": [
@@ -553,21 +553,21 @@
     7,
     0,
     3,
-    1,
+    2,
     0
    ],
    "top_reactions": 12,
    "capped": false,
-   "recent_posts": 4,
+   "recent_posts": 5,
    "recent_reactions": 0,
-   "growth": 0.51,
-   "rising_score": 40,
+   "growth": 0.63,
+   "rising_score": 63,
    "is_rising": false,
    "covered_days": 14,
    "active_days": 10,
    "posts_per_day": 2.4,
    "reactions_per_day": 2,
-   "steady_score": 682,
+   "steady_score": 702,
    "is_steady": true
   },
   {

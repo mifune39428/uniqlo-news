@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T01:29:18.624723+09:00",
+ "updated_at": "2026-12-21T05:53:54.642489+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -43,11 +43,9 @@
   "DMKsnowboard",
   "DXマガジン",
   "Dosya Haber",
-  "ELLE",
   "ET BrandEquity",
   "Essential Japan",
   "Excite エキサイト",
-  "FASHION Magazine",
   "Fashion Times UK",
   "Fashion United",
   "FashionNetwork - The World's Fashion Business News",
@@ -202,53 +200,90 @@
   "月刊陸上競技",
   "東洋経済オンライン",
   "流通スーパーニュース",
+  "物流ニュースのLNEWS",
   "玩具人 TOY PEOPLE",
   "環境ビジネスオンライン",
   "福島民友新聞社",
   "繊研新聞",
   "訪日ラボ",
   "超！アニメディア",
+  "週刊エコノミスト Online",
   "매일경제",
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 358,
- "detail_count": 222,
+ "count": 359,
+ "detail_count": 224,
  "digest": {
-  "headline": "ファーストリテイリングの業績や新コラボが話題",
+  "headline": "ファーストリテイリング世界一へ意欲、FFや集英社コラボUTも発表",
   "points": [
    {
-    "text": "売上高10兆円を視野に入れるファーストリテイリングの経営課題について報じられました。",
+    "text": "ファーストリテイリングの柳井正社長がインタビューで売上高世界一への意込みを語り、10兆円を視野に入れる経営課題に迫る報道が注目を集めました。",
     "ids": [
+     "c12446fa633743d1",
      "2046fa83c215ac3a"
     ]
    },
    {
-    "text": "ユニクロの韓国事業における年商が2兆ウォンを突破し、営業利益も大幅な伸びを記録しました。",
+    "text": "ユニクロはシリーズ40周年を記念した「ファイナルファンタジー」コラボUTや、集英社創業100周年を記念したマンガUTコレクションの発売を発表しました。",
+    "ids": [
+     "bce09637a9ac1cff",
+     "e9bdd5d75a6b8e1f",
+     "8b96e36bd8670537"
+    ]
+   },
+   {
+    "text": "ユニクロの韓国事業は年商2兆ウォンを突破し、営業利益が前年比71.4％増と大幅な伸びを記録したほか、水セキュリティ分野での最高評価獲得も発表されました。",
     "ids": [
      "9a6b0f544acc1b0b",
-     "7c8d3ee9e4b7b6ca"
+     "7c8d3ee9e4b7b6ca",
+     "ce0b3ab1febad302"
     ]
    },
    {
-    "text": "「UNIQLO : C」の2027年春夏新作やファイナルファンタジー40周年記念UTなどの新商品情報が発表されました。",
-    "ids": [
-     "83d13ad8e4b8ad41",
-     "e9bdd5d75a6b8e1f"
-    ]
-   },
-   {
-    "text": "SNSでは「ユニクロ パフテック」がXで36件投稿されるなど話題を集めています。",
+    "text": "SNSでは「ユニクロ ファイナルファンタジー UT」が急上昇し、Xで3日に12件の投稿が確認されています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-18T01:35:05.528331+09:00",
-  "generated_at": "2026-12-21T01:35:07.542870+09:00",
+  "from": "2026-12-18T05:58:20.692285+09:00",
+  "generated_at": "2026-12-21T05:58:22.208858+09:00",
   "article_count": 24,
-  "sig": "4f3bd3577f8e"
+  "sig": "38ec43dfa62a"
  },
  "items": [
+  {
+   "id": "2b3c581ed457965a",
+   "url": "https://sirabee.com/2026/12/21/20163606884",
+   "title_original": "ヒートテック下のインナー重ね着、冷静に考えると「逆効果」疑惑が浮上 ユニクロ広報に「オススメの重ね着」聞いた",
+   "source": "Sirabee",
+   "image": "https://img.sirabee.com/wp-content/uploads/2025/11/sirabee20251126uniqlo6.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-20T20:30:00+00:00",
+   "title_ja": "ユニクロ広報に聞いた、ヒートテックの下へのインナー重ね着の真相",
+   "summary_ja": "ヒートテックの下に別のインナーを重ね着することの是非について、ユニクロ広報がオススメの着用方法とともに回答を寄せた。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "c12446fa633743d1",
+   "url": "https://weekly-economist.mainichi.jp/articles/20270105/se1/00m/020/043000c",
+   "title_original": "2027世界経済総予測：インタビュー「売上高世界一達成へ命をかける」柳井正・ファーストリテイリング会長兼社長",
+   "source": "週刊エコノミスト Online",
+   "image": "https://cdn.mainichi.jp/vol1/2026/12/17/20261217se100m020038000q/0c10.jpg?2",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-20T20:01:07+00:00",
+   "title_ja": "売上高世界一へ命をかける、ファーストリテイリング柳井正社長インタビュー",
+   "summary_ja": "週刊エコノミストの2027年世界経済総予測企画にて、ファーストリテイリングの柳井正会長兼社長が売上高世界一達成への意気込みを語った。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
+   "has_detail": true
+  },
   {
    "id": "e5c2f5c95ea73a30",
    "url": "https://www.ggrecon.com/articles/uniqlo-final-fantasy-40th-anniversary-shirts",
@@ -855,6 +890,22 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "8aaa1d11c0abc363",
+   "url": "https://www.lnews.jp/company/fastretailing",
+   "title_original": "ファーストリテイリング 物流戦略2026｜ユニクロの海外売上比率69％、国際輸送の効率化と欧米の物流網整備を推進",
+   "source": "物流ニュースのLNEWS",
+   "image": "https://www.lnews.jp/images/2026/12/20261217fastretailing.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-17T17:56:49+00:00",
+   "title_ja": "ファーストリテイリング、海外売上69％に。物流網を強化",
+   "summary_ja": "ファーストリテイリングの2026年物流戦略が明らかになりました。海外売上比率が69％に達する中、国際輸送の効率化を進めるとともに、欧米エリアでの物流網の整備を推進する方針です。",
+   "category": "海外展開",
+   "brand": "グループ",
+   "importance": 5,
    "has_detail": true
   },
   {
@@ -5940,38 +5991,6 @@
    "published": "2026-11-20T22:00:00+00:00",
    "title_ja": "ユニクロがスタジオジブリとの新作コラボTシャツを発表",
    "summary_ja": "ユニクロがスタジオジブリとの新しいコラボTシャツコレクションを発表した。人気のジブリ作品をモチーフにしたデザインがラインナップされており、アニメファンやユニクロファンに向けて展開される。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "dc6b52a5908298f1",
-   "url": "https://fashionmagazine.com/style/uniqlo-x-cecilie-bahnsen-is-back-with-a-winter-ready-collection-more-fashion-news",
-   "title_original": "UNIQLO x Cecilie Bahnsen Is Back With a Winter-Ready Collection & More Fashion News",
-   "source": "FASHION Magazine",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-20T18:57:36+00:00",
-   "title_ja": "ユニクロがセシリー・バンセンとのコラボ新作を発表、冬向けコレクションを展開",
-   "summary_ja": "ユニクロがデザイナーのセシリー・バンセンとのコラボレーションによる冬向けコレクションを再び発表しました。注目のファッションニュースとして登場し、独自のデザインを取り入れた冬物アイテムが揃います。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "88343e1e64ac6ffa",
-   "url": "https://www.elle.com/fashion/shopping/a74490341/cecilie-bahnsen-uniqlo-collection-launch-news-2026",
-   "title_original": "Cecilie Bahnsen’s New Uniqlo Collection Turns Winter Fleece Into a Scandi Balletcore Dream",
-   "source": "ELLE",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/1cef77f6-e64d-4370-8aa2-0c0d761a954a.jpg?crop=1xw:0.618xh;0xw,0.131xh&resize=1200:*",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-20T18:45:04+00:00",
-   "title_ja": "ユニクロとセシリー・バンセンの新作、フリースを北欧バレエコア調に表現",
-   "summary_ja": "セシリー・バンセンとユニクロによる新しいコレクションが登場しました。冬の定番であるフリース素材を、北欧スタイルとバレエコアの要素を融合させた独自のデザインへと昇華させたラインナップとなっています。",
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
