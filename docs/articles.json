@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T05:53:54.642489+09:00",
+ "updated_at": "2026-12-21T11:59:25.899118+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -25,8 +25,8 @@
   "AOL.com",
   "Academia Mag",
   "AdverTimes.（アドタイ） by 宣伝会議",
-  "Anime News Network",
   "AnimeMojo.com",
+  "AppBank",
   "Apparel Resources",
   "BAILA（バイラ）",
   "Battersea Power Station",
@@ -61,8 +61,8 @@
   "GMA Network",
   "GoNintendo",
   "Good Housekeeping",
+  "GoodsPress Web",
   "Grazia Singapore",
-  "HardwareZone Singapore",
   "Howl.Link",
   "Hypebae",
   "Hypebeast",
@@ -164,6 +164,7 @@
   "lasisa.net",
   "mi-mollet（ミモレ）",
   "openPR.com",
+  "stupidDOPE",
   "stylemagazines.com.au",
   "tmnotizie.com",
   "www.marketscreener.com",
@@ -212,46 +213,118 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 359,
+ "count": 362,
  "detail_count": 224,
  "digest": {
-  "headline": "ファーストリテイリング世界一へ意欲、FFや集英社コラボUTも発表",
+  "headline": "ファーストリテイリングの経営と注目のコラボ最新動向まとめ",
   "points": [
    {
-    "text": "ファーストリテイリングの柳井正社長がインタビューで売上高世界一への意込みを語り、10兆円を視野に入れる経営課題に迫る報道が注目を集めました。",
+    "text": "ファーストリテイリングの柳井正会長兼社長が売上高世界一への意気込みを語り、売上高10兆円を視野に最大の経営課題に迫るインタビューが公開された。",
     "ids": [
      "c12446fa633743d1",
      "2046fa83c215ac3a"
     ]
    },
    {
-    "text": "ユニクロはシリーズ40周年を記念した「ファイナルファンタジー」コラボUTや、集英社創業100周年を記念したマンガUTコレクションの発売を発表しました。",
+    "text": "ユニクロとセオリーによる2012年のダウンコラボが復活し、新年早々の1月1日に美しいシルエットの新作ダウンアウターが日本国内で発売予定となっている。",
     "ids": [
-     "bce09637a9ac1cff",
-     "e9bdd5d75a6b8e1f",
+     "8a67077eccb89a39",
+     "6c0ee817fbd8512e",
+     "d48bca1400027577"
+    ]
+   },
+   {
+    "text": "ユニクロのUTから、シリーズ40周年を記念した「ファイナルファンタジー」コレクションが3月上旬に登場するほか、集英社の人気漫画とコラボした第4弾も発表された。",
+    "ids": [
+     "d731a746f982fec9",
+     "1af0f9faa25056bb",
      "8b96e36bd8670537"
     ]
    },
    {
-    "text": "ユニクロの韓国事業は年商2兆ウォンを突破し、営業利益が前年比71.4％増と大幅な伸びを記録したほか、水セキュリティ分野での最高評価獲得も発表されました。",
+    "text": "韓国のユニクロ事業は年商2兆ウォンを突破し、営業利益も前年比71.4％増と大幅な伸びを記録したほか、災害救護協会のホープブリッジに5億ウォンを寄付した。",
     "ids": [
      "9a6b0f544acc1b0b",
      "7c8d3ee9e4b7b6ca",
-     "ce0b3ab1febad302"
+     "7e4431fc962b8846"
     ]
    },
    {
-    "text": "SNSでは「ユニクロ ファイナルファンタジー UT」が急上昇し、Xで3日に12件の投稿が確認されています。",
+    "text": "SNSではユニクロ ファイナルファンタジー UTが急上昇し、Xで3日に12件投稿された。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-18T05:58:20.692285+09:00",
-  "generated_at": "2026-12-21T05:58:22.208858+09:00",
+  "from": "2026-12-18T12:04:42.042434+09:00",
+  "generated_at": "2026-12-21T12:04:46.446721+09:00",
   "article_count": 24,
-  "sig": "38ec43dfa62a"
+  "sig": "0826dd4bdef4"
  },
  "items": [
+  {
+   "id": "7e4431fc962b8846",
+   "url": "https://en.fnnews.com/news/202612211000305783",
+   "title_original": "Uniqlo Gives Hope Bridge 500 Million Won: Annual Total Reaches 1.3 Billion",
+   "source": "파이낸셜뉴스",
+   "image": "https://image.fnnews.com/resource/media/image/2026/12/21/202612211002262254_l.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-21T01:05:02+00:00",
+   "title_ja": "韓国ユニクロ、ホープブリッジに5億ウォンを寄付",
+   "summary_ja": "韓国ユニクロが災害救護協会のホープブリッジに5億ウォンを寄付した。年間の寄付総額は13億ウォンに達している。",
+   "category": "サステナビリティ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "8a67077eccb89a39",
+   "url": "https://stupiddope.com/2026/12/uniqlo-x-theory-brings-back-its-2012-down-collaboration-for-january-1-in-japan",
+   "title_original": "UNIQLO x Theory Brings Back Its 2012 Down Collaboration for January 1 in Japan",
+   "source": "stupidDOPE",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-21T00:22:56+00:00",
+   "title_ja": "ユニクロとセオリー、2012年のダウンコラボを復刻",
+   "summary_ja": "ユニクロとセオリーがタッグを組み、2012年に展開したダウンコラボレーションを再び復活させる。1月1日に日本国内で発売予定。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "d731a746f982fec9",
+   "url": "https://www.appbank.net/2026/12/21/iphone-news/3211568.php",
+   "title_original": "ユニクロ『ファイナルファンタジー 40周年 UT』が2027年3月上旬に発売へ、全5柄で各1,990円",
+   "source": "AppBank",
+   "image": "https://www.appbank.net/wp-content/uploads/2026/12/official-site-c6a365a5a2b8bae5.png",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-20T23:10:00+00:00",
+   "title_ja": "「ファイナルファンタジー 40周年 UT」が3月上旬発売",
+   "summary_ja": "ファイナルファンタジーの40周年を記念したUTコレクションが、2027年3月上旬に登場する。全5柄展開で価格は各1,990円。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "6c0ee817fbd8512e",
+   "url": "https://www.goodspress.jp/news/758758",
+   "title_original": "ユニクロのダウンに新たなコラボモデルが新年早々登場。Theoryとのコラボダウンは美しいシルエットに注目",
+   "source": "GoodsPress Web",
+   "image": "https://static.andgp.net/cms/wp-content/uploads/2026/12/261215_uniqlo_02-720x720.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-20T21:00:20+00:00",
+   "title_ja": "ユニクロとTheoryのコラボダウンが新年早々に登場",
+   "summary_ja": "ユニクロのダウンジャケットに、Theoryとの新たなコラボモデルが新年早々に登場します。美しいシルエットが特徴です。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "2b3c581ed457965a",
    "url": "https://sirabee.com/2026/12/21/20163606884",
@@ -283,6 +356,22 @@
    "brand": "グループ",
    "importance": 5,
    "has_detail": true
+  },
+  {
+   "id": "8067e138dc2684a2",
+   "url": "https://www.sanyonews.jp/photo/detail?article_id=2023928",
+   "title_original": "【あすから】ジーユー×「ちいかわ」、新作発売へ 第1弾は“おでかけ着”、ニットやポーチほか",
+   "source": "山陽新聞",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-20T17:08:49+00:00",
+   "title_ja": "明日発売！ジーユーと「ちいかわ」の新作コラボ",
+   "summary_ja": "明日からジーユーと「ちいかわ」の新作コラボレーションアイテムが発売されます。ニットやポーチなどがラインナップされています。",
+   "category": "新商品・コラボ",
+   "brand": "GU",
+   "importance": 4,
+   "detail_tries": 1
   },
   {
    "id": "e5c2f5c95ea73a30",
@@ -5963,38 +6052,6 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "e950dbdd4db194f2",
-   "url": "https://www.hardwarezone.com.sg/entertainment/uniqlo-studio-ghibli-ut-collection-singapore",
-   "title_original": "UNIQLO’s new Studio Ghibli UT collection arrives in Singapore on 18 December",
-   "source": "HardwareZone Singapore",
-   "image": "https://cassette.sphdigital.com.sg/image/hardwarezone/c7300a1ec8649d5d16ae2fd75e9bab73ffbb6ebf9e8336d9d5f4f3c32486de8f",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-21T01:45:00+00:00",
-   "title_ja": "ユニクロのジブリUT新作、シンガポールで12月18日発売へ",
-   "summary_ja": "ユニクロがスタジオジブリとコラボレーションした新しいUTコレクションが、12月18日にシンガポールで発売される。現地でも注目が集まる話題の新作コレクションとなる。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "c429564cedc529a1",
-   "url": "https://www.animenewsnetwork.com/interest/2026-11-20/uniqlo-unfurls-new-studio-ghibli-t-shirts/.244028",
-   "title_original": "Uniqlo Unfurls New Studio Ghibli T-Shirts",
-   "source": "Anime News Network",
-   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEH/herald/203242/usgoods-493591-sub6-3x4.jpg.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-20T22:00:00+00:00",
-   "title_ja": "ユニクロがスタジオジブリとの新作コラボTシャツを発表",
-   "summary_ja": "ユニクロがスタジオジブリとの新しいコラボTシャツコレクションを発表した。人気のジブリ作品をモチーフにしたデザインがラインナップされており、アニメファンやユニクロファンに向けて展開される。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
   }
  ]
 }
