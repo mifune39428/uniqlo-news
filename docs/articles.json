@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T22:45:54.817099+09:00",
+ "updated_at": "2026-12-22T08:53:42.000221+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -29,6 +29,7 @@
   "AppBank",
   "Apparel Resources",
   "BAILA（バイラ）",
+  "Barcelona Secreta",
   "Battersea Power Station",
   "BigGo Finance",
   "Bilyonaryo Business",
@@ -94,6 +95,7 @@
   "NewsBreak: Local News & Alerts",
   "NewsBytes",
   "Newswav",
+  "Nintendo DREAM WEB",
   "Nintendo Life",
   "Options, The Edge",
   "OregonLive.com",
@@ -106,6 +108,7 @@
   "Popbee",
   "PropNewsTime",
   "RAXUS INC.",
+  "RBB TODAY",
   "Rafu Shimpo",
   "Record China",
   "Retail Insider",
@@ -212,54 +215,146 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 361,
- "detail_count": 224,
+ "count": 365,
+ "detail_count": 227,
  "digest": {
-  "headline": "ファーストリテイリングの動向やセオリーコラボ、FF記念UTなど注目ニュースまとめ",
+  "headline": "ファストリ世界第2位浮上、FFコラボなど新情報続々",
   "points": [
    {
-    "text": "ファーストリテイリングの柳井正会長兼社長が売上高世界一への意気込みや最大の経営課題を語り、売上高10兆円を視野に入れています。",
+    "text": "ファーストリテイリングが売上高3兆9,600億円を記録し、世界第2位のアパレル小売企業となった。",
+    "ids": [
+     "9babbc93d1088128"
+    ]
+   },
+   {
+    "text": "柳井正会長兼社長が週刊エコノミストの企画で売上高世界一達成への意気込みや経営課題を語った。",
     "ids": [
      "c12446fa633743d1",
      "2046fa83c215ac3a"
     ]
    },
    {
-    "text": "ユニクロとセオリーが2012年のダウンコラボを復刻し、新年早々に美しいシルエットの新作ダウンアウターとして登場します。",
+    "text": "ユニクロの自動化倉庫が導入され、人員を9割削減して効率的なピッキング作業を実現している。",
     "ids": [
-     "8a67077eccb89a39",
-     "6c0ee817fbd8512e",
-     "d48bca1400027577"
+     "93916f97c60a1f4c"
     ]
    },
    {
-    "text": "ユニクロのUTから、シリーズ40周年を記念したファイナルファンタジーのスペシャルコレクションが発表され、3月上旬より発売されます。",
+    "text": "ファイナルファンタジー40周年を記念したUTコレクションが3月上旬より発売される予定である。",
     "ids": [
+     "646874ace40fe905",
      "d731a746f982fec9",
-     "bce09637a9ac1cff",
      "e9bdd5d75a6b8e1f"
     ]
    },
    {
-    "text": "韓国のユニクロ事業が年商2兆ウォンを突破し、営業利益も大幅伸長したほか、ホープブリッジへ5億ウォンの寄付を行いました。",
-    "ids": [
-     "9a6b0f544acc1b0b",
-     "7c8d3ee9e4b7b6ca",
-     "7e4431fc962b8846"
-    ]
-   },
-   {
-    "text": "SNSでは「ユニクロ パフテック」がXで45件投稿されるなど話題を集めています。",
+    "text": "SNSではユニクロのパフテックが話題となり、Xで3日に32件投稿されている。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-18T22:51:59.209774+09:00",
-  "generated_at": "2026-12-21T22:53:41.947839+09:00",
+  "from": "2026-12-19T08:59:10.112831+09:00",
+  "generated_at": "2026-12-22T08:59:13.342987+09:00",
   "article_count": 24,
-  "sig": "75c44d783903"
+  "sig": "16256f1fa521"
  },
  "items": [
+  {
+   "id": "93916f97c60a1f4c",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/22/news015.html",
+   "title_original": "ユニクロの「自動化倉庫」がスゴイ 「人員9割減」「0歩でピッキング」──中では何が起きているのか？",
+   "source": "ITmedia",
+   "image": "https://image.itmedia.co.jp/business/articles/2612/22/cover_news015.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-21T23:00:00+00:00",
+   "title_ja": "ユニクロの自動化倉庫が人員9割減を実現",
+   "summary_ja": "ユニクロが導入した自動化倉庫の仕組みを紹介。人員を9割削減し、効率的なピッキング作業を実現している内部の様子を伝えています。",
+   "category": "業績・経営",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "9babbc93d1088128",
+   "url": "https://retailnews.asia/fast-retailing-becomes-world-no-2-fashion-retailer-with-3-96-trillion-yen-sales",
+   "title_original": "Fast Retailing Becomes World No. 2 Fashion Retailer With 3.96 Trillion Yen Sales",
+   "source": "Retail News Asia",
+   "image": "https://i0.wp.com/crm.retailnews.asia/wp-content/uploads/2026/09/Fast-Retailing.avif?w=1600&quality=72&strip=all&ssl=1",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-21T19:10:40+00:00",
+   "title_ja": "ファーストリテイリングが世界第2位のアパレルに浮上",
+   "summary_ja": "ファーストリテイリングが売上高3兆9,600億円を記録し、世界第2位のアパレル小売企業となったことを伝える海外の記事。企業の業績や市場での立ち位置を示す重要な経営ニュースである。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
+   "has_detail": true
+  },
+  {
+   "id": "6a6a7a38278cedbc",
+   "url": "https://www.fastretailing.com/careers/ja/mid-career/events/?id=2346",
+   "title_original": "ファーストリテイリンググループ採用情報 1/28(木) オンライン開催::ジーユー MD（商品戦略・企画開発）中途採用説明会～MD責任者・中途入社者が、仕事とグローバルへの挑戦をお話しします～",
+   "source": "Fast Retailing Co",
+   "image": "https://www.fastretailing.com/careers/assets/img/shared/ja/ogp.png?016ffb4a",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-21T16:04:07+00:00",
+   "title_ja": "ジーユーがMD職の中途採用オンライン説明会を開催",
+   "summary_ja": "ファーストリテイリンググループのジーユーが、商品戦略や企画開発を担うMD職を対象としたオンライン中途採用説明会を実施します。",
+   "category": "その他",
+   "brand": "GU",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "646874ace40fe905",
+   "url": "https://soranews24.com/2026/12/22/final-fantasy-40th-anniversary-t-shirt-line-coming-to-uniqlo-photos",
+   "title_original": "Final Fantasy 40th anniversary T-shirt line coming to Uniqlo [Photos]",
+   "source": "SoraNews24",
+   "image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/2_06277c.jpg?w=580&h=305&crop=1",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-21T16:00:53+00:00",
+   "title_ja": "ユニクロから「ファイナルファンタジー」40周年Tシャツ発売へ",
+   "summary_ja": "人気ゲーム「ファイナルファンタジー」の40周年を記念したコラボレーションTシャツの発売がユニクロから予定されています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "63f254fa6f67c19c",
+   "url": "https://barcelonasecreta.com/en/can-jorba-reopens-uniqlo-revolut",
+   "title_original": "Can Jorba, the palace that would become the Corte Inglés on Portal de l’Àngel, opened in 1926; in the fall of 2027, it will reopen with 18,000 m² of space, featuring Uniqlo, TK, and Revolut",
+   "source": "Barcelona Secreta",
+   "image": "https://offloadmedia.feverup.com/barcelonasecreta.com/wp-content/uploads/2026/12/21135711/Avinguda_del_Portal_de_Angel_19-21-2-1-scaled.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-21T12:57:32+00:00",
+   "title_ja": "バルセロナの歴史的建物にユニクロが出店へ",
+   "summary_ja": "バルセロナの歴史的な商業施設が改修され、2027年秋に大型店舗として再オープンする予定です。その施設内にユニクロなどがテナントとして入居することが明らかになりました。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "2e895ba68cc325f9",
+   "url": "https://www.rbbtoday.com/article/2026/12/21/257719.html",
+   "title_original": "ユニクロ新宿西口店と東京モード学園が連携 学生デザインを商品化へ",
+   "source": "RBB TODAY",
+   "image": "https://www.rbbtoday.com/imgs/ogp_f/1081626.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-21T11:56:50+00:00",
+   "title_ja": "ユニクロ新宿西口店、東京モード学園と学生デザイン商品化へ",
+   "summary_ja": "ユニクロ新宿西口店が東京モード学園と産学連携の取り組みを開始しました。学生がデザインしたアイデアを実際の店舗で商品化する予定です。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "7e4431fc962b8846",
    "url": "https://en.fnnews.com/news/202612211000305783",
@@ -291,6 +386,22 @@
    "brand": "ユニクロ",
    "importance": 4,
    "detail_tries": 2
+  },
+  {
+   "id": "3dcfe050d2704be4",
+   "url": "https://www.ndw.jp/mario-goods-261221",
+   "title_original": "ユニクロより『スーパーマリオ』のキッズ向けウェア3商品が2027年3月中旬発売",
+   "source": "Nintendo DREAM WEB",
+   "image": "https://www.ndw.jp/ndw/wordpress/wp-content/uploads/2026/12/261221-mariogoods-00.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-21T00:00:00+00:00",
+   "title_ja": "ユニクロ、スーパーマリオのキッズウェアを2027年3月発売",
+   "summary_ja": "ユニクロから『スーパーマリオ』をデザインしたキッズ向けウェア3商品が、2027年3月中旬に発売される予定であることが発表されました。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
   },
   {
    "id": "d731a746f982fec9",
@@ -5986,54 +6097,6 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "bba58966b675249b",
-   "url": "https://news.yahoo.co.jp/articles/f69b4b678de6e58ba1d871a5ab7676be770910cc",
-   "title_original": "スヌーピーにほっこり！ユニクロ「ピーナッツ UT」新作は、〈ハートに囲まれた姿〉や〈刺しゅう入りボーダー〉も（LIMO）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261122-90000568-toushin-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-21T22:15:33+00:00",
-   "title_ja": "ユニクロ「ピーナッツ UT」新作が登場 刺繍入りボーダーやデザイン展開",
-   "summary_ja": "ユニクロのTシャツブランド「UT」からスヌーピーが登場する「ピーナッツ」の新作コレクションが発売される。ハートに囲まれたデザインや刺しゅう入りのボーダー柄などがラインナップされている。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "0c6cc8f18c594d33",
-   "url": "https://limo.media/articles/-/146878",
-   "title_original": "〈スヌーピー〉好きは見逃せない！ユニクロ「PEANUTS」1990円Tシャツに新作3柄！ハートに囲まれた姿や刺しゅう入りボーダーも 2026年12月中旬発売予定！大人のカジュアルスタイルにも取り入れやすいアイテム | 概要 | LIMO | くらしとお金の経済メディア",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://img.limo.media/mw/d41ee77b6ebcabae23f639f5f24fb754216857.jpg?v=1&variant=ogp",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-21T22:10:00+00:00",
-   "title_ja": "ユニクロ「PEANUTS」Tシャツに新作3柄、12月中旬より発売へ",
-   "summary_ja": "ユニクロは「PEANUTS」コレクションの1990円Tシャツに新作3柄を追加し、2026年12月中旬に発売する。スヌーピーがハートに囲まれたデザインや刺繍入りのボーダー柄などが登場し、大人のカジュアルコーデにも取り入れやすいラインナップとなっている。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "2fd660f6c7cad652",
-   "url": "https://www.lionheartv.net/2026/11/uniqlo-philippines-launches-shop-win-promo-for-a-business-class-trip-for-two-to-tokyo",
-   "title_original": "UNIQLO Philippines Launches 'Shop & Win' Promo for a Business-Class Trip for Two to Tokyo",
-   "source": "LionhearTV",
-   "image": "https://www.lionheartv.net/wp-content/uploads/2026/11/UNIQLO-Philippines-Launches-Shop-amp-Win-Pro-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-21T17:44:19+00:00",
-   "title_ja": "フィリピンのユニクロ、東京行き航空券が当たるキャンペーンを開始",
-   "summary_ja": "ユニクロのフィリピン法人が、ペアで東京へのビジネスクラス旅行が当たる「Shop & Win」プロモーションを開始した。現地店舗やオンラインでの購入者を対象に特別企画を実施し、日本への旅行機会を提供するキャンペーンとなっている。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 2,
    "has_detail": true
   }
  ]
