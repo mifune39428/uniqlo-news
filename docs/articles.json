@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T22:08:04.027218+09:00",
+ "updated_at": "2026-12-23T07:36:26.357549+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -31,6 +31,7 @@
   "BAILA（バイラ）",
   "Barcelona Secreta",
   "Battersea Power Station",
+  "BeritaJejaring.co.id",
   "BigGo Finance",
   "Bilyonaryo Business",
   "Bloomberg",
@@ -47,6 +48,7 @@
   "Dosya Haber",
   "Dtimes",
   "ET BrandEquity",
+  "Enduins",
   "Essential Japan",
   "Excite エキサイト",
   "Fashion Times UK",
@@ -156,6 +158,7 @@
   "WWD",
   "WWDJAPAN",
   "Wazzup.PH",
+  "Wedge ONLINE(ウェッジ・オンライン)",
   "WhatNow",
   "Wisevoter",
   "Women Love Tech",
@@ -202,12 +205,11 @@
   "日本経済新聞",
   "日経CNBC online",
   "時事ドットコム",
-  "月刊陸上競技",
-  "東洋経済オンライン",
   "流通スーパーニュース",
   "物流ニュースのLNEWS",
   "玩具人 TOY PEOPLE",
   "環境ビジネスオンライン",
+  "産経ニュース",
   "福島民友新聞社",
   "繊研新聞",
   "訪日ラボ",
@@ -218,43 +220,62 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 368,
- "detail_count": 227,
+ "count": 369,
+ "detail_count": 229,
  "digest": {
-  "headline": "ファーストリテイリング世界2位浮上と新商品続々",
+  "headline": "ファーストリテイリングが世界第2位へ浮上、多彩なコラボや新展開続々",
   "points": [
    {
-    "text": "ファーストリテイリングが売上高3兆9,600億円を記録し、世界第2位のアパレル小売企業となった。",
+    "text": "ファーストリテイリングが売上高3兆9,600億円を記録し世界第2位のアパレルに浮上したほか、柳井正社長が売上高世界一への意気込みを語った。",
     "ids": [
-     "9babbc93d1088128"
+     "9babbc93d1088128",
+     "c12446fa633743d1"
     ]
    },
    {
-    "text": "ユニクロはセシリー・バンセンとの2026年秋冬コラボや、FF40周年記念UTなどの発売を予定している。",
+    "text": "ユニクロはセシリー・バンセンとの協業や、セオリーとのダウンコラボ復刻を発表。さらにファイナルファンタジーやハリー・ポッターなどの新作UTも続々登場する。",
     "ids": [
      "2413305a0b98ac9b",
-     "d731a746f982fec9"
+     "04b43e0fa92df738",
+     "457c72b9e5656a98"
     ]
    },
    {
-    "text": "ユニクロの自動化倉庫がICタグを活用して作業人員を9割削減するなど、効率的な運営を実現している。",
+    "text": "自動化倉庫の導入による人員削減や韓国市場での好調な売上、バルセロナへの出店計画など国内外で新たな展開が進められている。",
     "ids": [
      "f7dcd45f4ada095e",
-     "93916f97c60a1f4c"
+     "8b20928f8fb10938",
+     "63f254fa6f67c19c"
     ]
    },
    {
-    "text": "SNSではユニクロのパフテックが継続人気となっており、Xで3日に46件の投稿が確認されている。",
+    "text": "SNSでは「ユニクロ パフテック」が33件投稿されるなど話題を集めている。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-19T22:24:23.857072+09:00",
-  "generated_at": "2026-12-22T22:24:28.105689+09:00",
+  "from": "2026-12-20T07:41:32.840317+09:00",
+  "generated_at": "2026-12-23T07:41:40.223562+09:00",
   "article_count": 24,
-  "sig": "d5a5c482a5e5"
+  "sig": "cbcd5b855d57"
  },
  "items": [
+  {
+   "id": "affc44476634a9e3",
+   "url": "https://wedge.ismedia.jp/articles/-/41447",
+   "title_original": "上がり続ける新卒の初任給、「賃金圧縮」が進む中堅社員の嘆き……ユニクロのファーストリテイリングはこの課題にどう向き合ったのか？",
+   "source": "Wedge ONLINE(ウェッジ・オンライン)",
+   "image": "https://wedge.ismcdn.jp/mwimgs/d/a/1024/img_dac4b135f585e5dd3fccbbd3485c759c240436.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-22T20:00:00+00:00",
+   "title_ja": "ファーストリテイリングが挑む初任給と中堅社員の賃金課題",
+   "summary_ja": "新卒の初任給が高騰し中堅社員の賃金圧縮が進む中、ファーストリテイリングがこの難しい賃金課題にどのように向き合ってきたのかを検証しています。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "2413305a0b98ac9b",
    "url": "https://www.gmanetwork.com/lifestyle/fashion-beauty/333605/global-retail-brand-partners-with-cecilie-bahnsen-for-2026-fw-collection-lifestyleverse/video",
@@ -269,7 +290,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "8137f6271c541190",
@@ -285,6 +306,22 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "3358e242d6658a08",
+   "url": "https://www.sankei.com/article/20261222-6UOFYM37ZZLZXA4TB7LTRKCURE/photo/OR7ZM3ZPZ5P37IHSAN6TNN435E",
+   "title_original": "映画『PERFECT DAYS』トークイベントに登壇した（左から）高崎卓馬、役所広司、柳井康治 （C）ORICON NewS inc.",
+   "source": "産経ニュース",
+   "image": "https://www.sankei.com/resizer/v2/OR7ZM3ZPZ5P37IHSAN6TNN435E.jpg?auth=50c6f04e23e2321ff953af7d95d7352f358a8f42cc4e04b6e7a8bd3ba21b68b0&quality=50&smart=true&width=1200&height=675",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-22T11:01:12+00:00",
+   "title_ja": "映画『PERFECT DAYS』トークイベントに柳井康治氏らが登壇",
+   "summary_ja": "映画『PERFECT DAYS』のトークイベントが開催され、高崎卓馬氏や役所広司氏とともにファーストリテイリングの柳井康治氏が登壇しました。",
+   "category": "その他",
+   "brand": "グループ",
+   "importance": 2,
    "detail_tries": 1
   },
   {
@@ -301,7 +338,7 @@
    "category": "その他",
    "brand": "グループ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "c005e8c4af2ffec4",
@@ -317,7 +354,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "457c72b9e5656a98",
@@ -349,6 +386,22 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "04b43e0fa92df738",
+   "url": "https://www.enduins.com/news/final-fantasy-40th-anniversary-uniqlo-ut-collection-launches-in-march-2027",
+   "title_original": "Final Fantasy 40th Anniversary Uniqlo UT Collection Launches in March 2027",
+   "source": "Enduins",
+   "image": "https://www.enduins.com/wp-content/uploads/2026/12/2_06277c.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-22T05:18:43+00:00",
+   "title_ja": "ユニクロ、FF40周年UTコレクションを2027年3月に発売へ",
+   "summary_ja": "ユニクロは、ファイナルファンタジーの40周年を記念したUTコレクションを2027年3月に発売することを明らかにした。詳細なデザインやラインナップの発表が期待される。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
    "has_detail": true
   },
   {
@@ -653,6 +706,22 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "8ffc78a5fdcbeac7",
+   "url": "https://beritajejaring.co.id/en/uniqlo-final-fantasy-anniversary-shirts",
+   "title_original": "UNIQLO Reveals Five Final Fantasy 40th Anniversary Shirts",
+   "source": "BeritaJejaring.co.id",
+   "image": "https://cdn.beritajejaring.co.id/media/images/2026/12/P9nMtq5b6N.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-20T10:15:35+00:00",
+   "title_ja": "ユニクロ、ファイナルファンタジー40周年記念UTから5種類を公開",
+   "summary_ja": "ユニクロは、ファイナルファンタジーの40周年を記念するUTコレクションから、5種類のデザインを新たに発表した。今後の展開や発売時期に注目が集まる。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
    "has_detail": true
   },
   {
@@ -6090,54 +6159,6 @@
    "published": "2026-11-23T04:00:03+00:00",
    "title_ja": "ユニクロからピーナッツ新作コラボ スヌーピー柄コレクションが12月中旬発売",
    "summary_ja": "ユニクロと「ピーナッツ」の新作コラボレーションコレクションが12月中旬に発売されます。ミュージックタイムをテーマに、DJ姿のスヌーピーなどがデザインされたアイテムがラインナップされています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "0085419f76c1dcaa",
-   "url": "https://toyokeizai.net/articles/-/965340",
-   "title_original": "｢ユニクロ服にさらにお金をかける！？｣ 若者､推し活勢､インバウンド客も注目《700円からの刺繍》が映す\"消費の変化\"",
-   "source": "東洋経済オンライン",
-   "image": "https://tk.ismcdn.jp/mwimgs/9/d/1200xm/img_9db8c0812eae07804df692abf8674164532016.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-22T22:30:00+00:00",
-   "title_ja": "ユニクロの700円から試せる刺繍サービスが若者や訪日客に人気",
-   "summary_ja": "ユニクロの服に700円からオリジナルの刺繍を入れられるカスタマイズサービスが注目を集めている。若者や推し活層、訪日外国人観光客などを中心に利用が広がり、消費傾向の変化を示している。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "d51a585d2703ea6c",
-   "url": "https://www.rikujyokyogi.co.jp/archives/223783",
-   "title_original": "パナソニック8年ぶり栄冠！積水化学は19秒差で2位、豊田自動織機が創業100年飾る3位 ユニクロが過去最高、ルートインホテルズ初シード／クイーンズ駅伝",
-   "source": "月刊陸上競技",
-   "image": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2026/11/e4bd7135d7b966729340203026ce77d3.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-22T21:55:37+00:00",
-   "title_ja": "クイーンズ駅伝でユニクロ女子陸上部が過去最高順位を獲得",
-   "summary_ja": "全日本実業団対抗女子駅伝（クイーンズ駅伝）が開催され、ユニクロ女子陸上競技部がチーム過去最高となる順位を記録した。大会はパナソニックが8年ぶりに優勝を果たしている。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "0c68e56e9a9c5c93",
-   "url": "https://www.trendhunter.com/trends/functional-jackets",
-   "title_original": "Lightweight Winter Outwear: UNIQLO Spotlights Functional Jackets For The Season",
-   "source": "Trend Hunter",
-   "image": "https://cdn.trendhunterstatic.com/phpthumbnails/656/656063/656063_1_1200.jpeg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-22T20:12:00+00:00",
-   "title_ja": "ユニクロが冬向け機能性ジャケットなど軽量アウターを特集",
-   "summary_ja": "ユニクロが今シーズン向けに、軽やかさと高い機能性を兼ね備えた冬用ジャケットなどのアウター類を提案しています。寒さに対処しつつ快適に過ごせるラインナップをアピールしています。",
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
