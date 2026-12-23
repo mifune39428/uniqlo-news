@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T07:36:26.357549+09:00",
+ "updated_at": "2026-12-23T12:56:14.231747+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -220,46 +220,76 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 369,
+ "count": 372,
  "detail_count": 229,
  "digest": {
-  "headline": "ファーストリテイリングが世界第2位へ浮上、多彩なコラボや新展開続々",
+  "headline": "ファーストリテイリング世界第2位浮上と多彩な新コラボ予告",
   "points": [
    {
-    "text": "ファーストリテイリングが売上高3兆9,600億円を記録し世界第2位のアパレルに浮上したほか、柳井正社長が売上高世界一への意気込みを語った。",
+    "text": "ファーストリテイリングが売上高3兆9,600億円を記録し、世界第2位のアパレル小売企業となったことが報じられました。",
     "ids": [
-     "9babbc93d1088128",
-     "c12446fa633743d1"
+     "9babbc93d1088128"
     ]
    },
    {
-    "text": "ユニクロはセシリー・バンセンとの協業や、セオリーとのダウンコラボ復刻を発表。さらにファイナルファンタジーやハリー・ポッターなどの新作UTも続々登場する。",
+    "text": "ユニクロは「ONE PIECE」の熊本復興支援チャリティTシャツや、ファイナルファンタジー40周年記念UTなどを発表しました。",
     "ids": [
-     "2413305a0b98ac9b",
-     "04b43e0fa92df738",
-     "457c72b9e5656a98"
+     "c707fe5791a717c9",
+     "8137f6271c541190",
+     "04b43e0fa92df738"
     ]
    },
    {
-    "text": "自動化倉庫の導入による人員削減や韓国市場での好調な売上、バルセロナへの出店計画など国内外で新たな展開が進められている。",
+    "text": "自動化倉庫におけるICタグの活用で作業人員の9割減を実現するなど、効率的な運営体制の構築が進められています。",
     "ids": [
      "f7dcd45f4ada095e",
-     "8b20928f8fb10938",
-     "63f254fa6f67c19c"
+     "93916f97c60a1f4c"
     ]
    },
    {
-    "text": "SNSでは「ユニクロ パフテック」が33件投稿されるなど話題を集めている。",
+    "text": "SNSでは「ユニクロ パフテック」が話題となり、Xで3日に36件の投稿が確認されています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-20T07:41:32.840317+09:00",
-  "generated_at": "2026-12-23T07:41:40.223562+09:00",
+  "from": "2026-12-20T13:01:19.187444+09:00",
+  "generated_at": "2026-12-23T13:01:20.409983+09:00",
   "article_count": 24,
-  "sig": "cbcd5b855d57"
+  "sig": "8c99da6b9194"
  },
  "items": [
+  {
+   "id": "c707fe5791a717c9",
+   "url": "https://animemojo.com/shonen/one_piece/uniqlo-and-one-piece-launch-charity-utme-t-shirts-for-kumamoto-revival-project-a21359",
+   "title_original": "UNIQLO And One Piece Launch Charity UTme! T-Shirts For Kumamoto Revival Project",
+   "source": "AnimeMojo.com",
+   "image": "https://animemojo.com/images/articles/banners/uniqlo-and-one-piece-launch-charity-utme-t-shirts-for-kumamoto-revival-project-ab21359.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-23T01:00:00+00:00",
+   "title_ja": "ユニクロ、「ワンピース」と組んだ熊本復興支援のチャリティTシャツ",
+   "summary_ja": "ユニクロと「ONE PIECE」がコラボレーションし、熊本復興プロジェクトを支援するためのチャリティUTme! Tシャツを発売しました。（抜粋なしのため見出しより構成）",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "b60627800d8336f8",
+   "url": "https://news.yahoo.co.jp/articles/a8baf00f990a34a7e8b7c30e78348f65fa65512a/images/000",
+   "title_original": "東京モード学園とユニクロ新宿西口店がコラボ 学生作品を商品化、卒業生デザインのTシャツも販売中",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ41YGgemKh0bg7QtzhKHYGZlWkerG4Jt95z-8SjcYzAx13x__qJbR0svy_1Sl5DkqPg4hgjw9HqtqXJHVEMYQlZpCQ9D3JhRHaiyJnScbJHEP5LHn3-zOeO1xsKrdj3qj4g==",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-23T00:30:00+00:00",
+   "title_ja": "ユニクロ新宿西口店、東京モード学園とのコラボ学生作品を販売",
+   "summary_ja": "東京モード学園とユニクロ新宿西口店がタッグを組み、学生が手がけた作品を商品化して販売しています。卒業生のデザインも展開中です。（抜粋なしのため見出しより構成）",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "affc44476634a9e3",
    "url": "https://wedge.ismedia.jp/articles/-/41447",
@@ -322,7 +352,7 @@
    "category": "その他",
    "brand": "グループ",
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "84608769f74309f6",
@@ -563,6 +593,22 @@
    "brand": "ユニクロ",
    "importance": 4,
    "has_detail": true
+  },
+  {
+   "id": "c1eef9e1741f0e28",
+   "url": "https://www.fastretailing.com/careers/ja/mid-career/events/?id=2345",
+   "title_original": "1/20(水)オンライン開催 ファーストリテイリングEC事業サイト制作 候補者様説明会～現役中途社員との対話あり～",
+   "source": "Fast Retailing Co",
+   "image": "https://www.fastretailing.com/careers/assets/img/shared/ja/ogp.png?016ffb4a",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-21T10:39:20+00:00",
+   "title_ja": "ファーストリテイリングがEC事業の説明会を開催",
+   "summary_ja": "ファーストリテイリングが1月20日にオンラインでEC事業サイト制作の候補者向け説明会を実施します。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 2,
+   "detail_tries": 1
   },
   {
    "id": "7e4431fc962b8846",

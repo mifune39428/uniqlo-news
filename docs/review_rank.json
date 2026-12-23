@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T07:38:38.397486+09:00",
+ "updated_at": "2026-12-23T12:58:07.960509+09:00",
  "criteria": {
   "title": "レビュー人気の判断基準",
   "formula": "点数 ＝ 直近7日のレビュー増加数 × 勢い ＋ 見出しに出た回数 × 5",
@@ -19,7 +19,7 @@
  ],
  "history_since": "2026-09-19",
  "history_days": 17,
- "catalog_size": 3009,
+ "catalog_size": 3012,
  "count": 49,
  "items": [
   {
@@ -32,8 +32,8 @@
    ],
    "price": 2490,
    "promo": null,
-   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/471601/item/jpgoods_10_471601_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E471601-000/00?colorDisplayCode=10",
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/471601/item/jpgoods_09_471601_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E471601-000/00?colorDisplayCode=09",
    "rating": 4.4,
    "reviews": 17047,
    "reviews7": 150,
@@ -278,8 +278,48 @@
    "rising": false
   },
   {
-   "key": "UQ:E469836-000",
+   "key": "UQ:E478140-000",
    "rank": 11,
+   "brand": "ユニクロ",
+   "name": "ボアスウェットパンツ",
+   "genders": [
+    "キッズ"
+   ],
+   "price": 1290,
+   "promo": 1290,
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/478140/item/jpgoods_02_478140_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E478140-000/00?colorDisplayCode=02",
+   "rating": 4.6,
+   "reviews": 1127,
+   "reviews7": 65,
+   "capped": false,
+   "prev7": 36,
+   "mentions7": 4,
+   "mention_titles": [
+    {
+     "t": "「もうほかのパンツがはけない」「黒だけで2本買った」 ユニクロの3990円→2990円〈裏ボアスウェットパンツ〉が暖かいと好評「重ねばきせず1枚で十分」（LIMO）",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/08dfb2a6e8bd9d9448904685608234ae02dd4c67"
+    },
+    {
+     "t": "脱ぎたくない暖かさ！ユニクロの「ウォームボアスウェットパンツ」着用レビュー！",
+     "s": "BuzzFeed",
+     "u": "https://www.buzzfeed.com/jp/buzzfeedjapanlife/uniqlo-sherpa-lined-sweatpants-photo"
+    },
+    {
+     "t": "「毎年家族で5～6枚購入」 ユニクロの“裏ボアスウェットパンツ”が3990円→2990円に！ 「まるで毛布を履いているよう」「暖房なしの部屋でも十分過ごせる」（ねとらぼ）",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/3610b390977f080c924fbec823e280c94b60f751"
+    }
+   ],
+   "score": 93,
+   "momentum": 1.12,
+   "new": false,
+   "rising": false
+  },
+  {
+   "key": "UQ:E469836-000",
+   "rank": 12,
    "brand": "ユニクロ",
    "name": "ヒートテックレギンス/10分丈",
    "genders": [
@@ -303,7 +343,7 @@
   },
   {
    "key": "GU:E360801-000",
-   "rank": 12,
+   "rank": 13,
    "brand": "GU",
    "name": "スウェットライクニットオーバーサイズセーター",
    "genders": [
@@ -327,7 +367,7 @@
   },
   {
    "key": "UQ:E491208-000",
-   "rank": 13,
+   "rank": 14,
    "brand": "ユニクロ",
    "name": "ウォームフリースフルジップパーカ",
    "genders": [
@@ -351,7 +391,7 @@
   },
   {
    "key": "UQ:E479284-000",
-   "rank": 14,
+   "rank": 15,
    "brand": "ユニクロ",
    "name": "ブラッシュドジャージーワイドパンツ",
    "genders": [
@@ -376,7 +416,7 @@
   },
   {
    "key": "UQ:E491745-000",
-   "rank": 15,
+   "rank": 16,
    "brand": "ユニクロ",
    "name": "フェイクレザーワンハンドルバッグ",
    "genders": [
@@ -411,41 +451,6 @@
    ],
    "score": 86,
    "momentum": 1.78,
-   "new": false,
-   "rising": false
-  },
-  {
-   "key": "UQ:E478140-000",
-   "rank": 16,
-   "brand": "ユニクロ",
-   "name": "ボアスウェットパンツ",
-   "genders": [
-    "キッズ"
-   ],
-   "price": 1290,
-   "promo": 1290,
-   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/478140/item/jpgoods_02_478140_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E478140-000/00?colorDisplayCode=02",
-   "rating": 4.6,
-   "reviews": 1127,
-   "reviews7": 65,
-   "capped": false,
-   "prev7": 36,
-   "mentions7": 2,
-   "mention_titles": [
-    {
-     "t": "「毎年家族で5～6枚購入」 ユニクロの“裏ボアスウェットパンツ”が3990円→2990円に！ 「まるで毛布を履いているよう」「暖房なしの部屋でも十分過ごせる」（ねとらぼ）",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/3610b390977f080c924fbec823e280c94b60f751"
-    },
-    {
-     "t": "「まるで毛布を履いているよう」「毎年家族で5～6枚購入」 ユニクロの“裏ボアスウェットパンツ”が3990円→2990円に！ 「暖房なしの部屋でも十分過ごせる」「朝6時、気温5度でも全くヒンヤリしない」（画像） | ウェア ねとらぼリサーチ",
-     "s": "ねとらぼ",
-     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iZmEwNVRDajlISnZvQ2VsNDRRRFVwNXFxMXZIYUxmTnE4ajBhdkdnNWRNOGtyVThVTEthU19FLWZfendWWVVkTkFHUDBfeEZkTS1pVjBDU2pZZG5BWnpXck5uSmU3Qk02OEJ3?oc=5"
-    }
-   ],
-   "score": 83,
-   "momentum": 1.12,
    "new": false,
    "rising": false
   },
