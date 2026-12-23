@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T21:50:45.513796+09:00",
+ "updated_at": "2026-12-24T07:23:31.705429+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -217,20 +217,25 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 369,
- "detail_count": 226,
+ "count": 370,
+ "detail_count": 225,
  "digest": {
-  "headline": "ファーストリテイリング世界第2位浮上や各ブランドの新作情報まとめ",
+  "headline": "ファーストリテイリング世界第2位浮上や多彩なコラボ情報",
   "points": [
    {
-    "text": "ファーストリテイリングが売上高3兆9,600億円を記録し世界第2位のアパレルに浮上しました。また柳井正社長が売上高世界一への意気込みを語っています。",
+    "text": "ファーストリテイリングが売上高3兆9,600億円を記録し、世界第2位のアパレル小売企業となったことが報じられました。",
     "ids": [
-     "9babbc93d1088128",
-     "c12446fa633743d1"
+     "9babbc93d1088128"
     ]
    },
    {
-    "text": "ユニクロとセオリーのコラボによるダウンコートや復刻ダウンが元日より発売されるほか、セシリー・バンセンとの2026年秋冬コレクション展開も報じられました。",
+    "text": "ユニクロの2026年ヒット商品大賞には完売が相次いだバレルパンツが選ばれ、フリースやポロセーターも優秀賞を受賞しました。",
+    "ids": [
+     "da2e710aebbcb60c"
+    ]
+   },
+   {
+    "text": "ユニクロとセオリーによる洗練されたダウンコートが元日に発売されるほか、セシリー・バンセンとの秋冬協業も発表されました。",
     "ids": [
      "d30b1bacf4c21ca6",
      "2413305a0b98ac9b",
@@ -238,31 +243,23 @@
     ]
    },
    {
-    "text": "「ONE PIECE」の熊本復興支援チャリティTシャツや、ファイナルファンタジー40周年、ハリー・ポッターの新UTコレクションなどの発売が予定されています。",
+    "text": "「ONE PIECE」の熊本復興支援チャリティTシャツや、ファイナルファンタジー40周年などの新UTコレクションの発売が予定されています。",
     "ids": [
-     "c707fe5791a717c9",
+     "48612d8afe1137af",
      "c005e8c4af2ffec4",
      "457c72b9e5656a98"
     ]
    },
    {
-    "text": "先進的なICタグ活用による自動化倉庫での人員9割減や、韓国市場での売上高2兆ウォン突破、バルセロナへの出店など、国内外の経営・店舗展開が進められています。",
-    "ids": [
-     "f7dcd45f4ada095e",
-     "8b20928f8fb10938",
-     "63f254fa6f67c19c"
-    ]
-   },
-   {
-    "text": "SNSではユニクロのパフテックがXで41件投稿されるなど話題を集めています。",
+    "text": "SNSではユニクロのパフテックが話題となり、Xで3日に34件の投稿が確認されています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-20T22:02:55.611446+09:00",
-  "generated_at": "2026-12-23T22:02:57.531073+09:00",
+  "from": "2026-12-21T07:27:46.789107+09:00",
+  "generated_at": "2026-12-24T07:27:48.608761+09:00",
   "article_count": 24,
-  "sig": "c57d2a549a38"
+  "sig": "b5de80d98595"
  },
  "items": [
   {
@@ -298,6 +295,38 @@
    "has_detail": true
   },
   {
+   "id": "da2e710aebbcb60c",
+   "url": "https://news.yahoo.co.jp/articles/f6b39c3de98bd7e3395881c2a8a327114a302cd1/images/002",
+   "title_original": "【ユニクロの2026年ヒットモノ】大賞は完売続出の4,990円バレルパンツ！全世代指名買いフリース＆品薄ポロセーターも優秀賞",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ45osWU-RGdqJkogYiEcPTbWyGaSMkJJCaKQBXqdm88le1Nh7DJ47TU--U25_qFgSpmz6eOaYTHFcfZ8XI3OIPf1IGKEVamVKxFunfUI92BCMvh64p6r4XcnLpx6_mRZ1vA==",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-23T09:01:39+00:00",
+   "title_ja": "2026年ユニクロヒット商品大賞を発表",
+   "summary_ja": "2026年のユニクロのヒット商品が発表され、大賞には完売が相次いだ4,990円のバレルパンツが選ばれました。フリースやポロセーターも優秀賞に輝いています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "4a7f8d4c4d0be2d2",
+   "url": "https://news.yahoo.co.jp/articles/384650284521cd1674c9799b1fec1319e4cb9857",
+   "title_original": "ベスト電器やユニクロ撤退の「天久りうぼう楽市」にニトリ出店へ 来年3月オープン（沖縄タイムス）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01995165-okinawat-000-4-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-23T08:31:29+00:00",
+   "title_ja": "沖縄の商業施設「天久りうぼう楽市」にニトリが出店へ",
+   "summary_ja": "ベスト電器やユニクロが撤退した沖縄の商業施設「天久りうぼう楽市」に、来年3月にニトリがオープンする予定であることが報じられました。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
    "id": "50b4532885c0efc5",
    "url": "https://news.yahoo.co.jp/articles/187fa648ac4196877cbcbab497589974761d8af4",
    "title_original": "【ヤフコメで話題】「ユニクロの台頭でノースフェイスのブランド価値に変化」「ロゴや価格戦略への意見」 - ファッション市場での立ち位置を巡る議論",
@@ -314,19 +343,19 @@
    "has_detail": true
   },
   {
-   "id": "a4b8b6cb64b27e46",
-   "url": "https://www.lifestyleasia.com/hk/style/uniqlo-teases-one-piece-kumamoto-revival-project-charity-t-shirts",
-   "title_original": "UNIQLO teases ONE PIECE Kumamoto Revival Project charity T-shirts",
-   "source": "Lifestyle Asia Hong Kong",
+   "id": "48612d8afe1137af",
+   "url": "https://news.shoninsha.co.jp/csr/328273",
+   "title_original": "ユニクロnews｜｢ONE PIECE熊本復興プロジェクト｣支援Tシャツ12/25発売",
+   "source": "流通スーパーニュース",
    "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-12-23T08:19:00+00:00",
-   "title_ja": "ユニクロが『ONE PIECE』熊本復興プロジェクトのチャリティTシャツを予告",
-   "summary_ja": "ユニクロが『ONE PIECE』熊本復興プロジェクトの一環として、チャリティTシャツの展開を予告していることが分かった。被災地支援に向けたコラボレーション商品の詳細に注目が集まっている。",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-23T05:02:03+00:00",
+   "title_ja": "ユニクロ、「ONE PIECE熊本復興プロジェクト」支援Tシャツを発売",
+   "summary_ja": "ファーストリテイリングは、「ONE PIECE熊本復興プロジェクト」を支援するためのチャリティTシャツを12月25日に発売すると発表しました。",
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
-   "importance": 3,
+   "importance": 4,
    "detail_tries": 1
   },
   {
@@ -6151,22 +6180,6 @@
    "category": "サステナビリティ",
    "brand": "グループ",
    "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "177c3d55416c22f4",
-   "url": "https://wwd.com/sustainability/social-impact/emma-raducanu-uniqlo-little-village-heattech-uk-donation-1239462146",
-   "title_original": "Emma Raducanu Joins Uniqlo’s Commitment to Keep U.K. Families Warm This Winter",
-   "source": "WWD",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-23T16:17:43+00:00",
-   "title_ja": "エマ・ラドゥカヌがユニクロの英国向け防寒支援活動に参加",
-   "summary_ja": "テニス選手のエマ・ラドゥカヌが、英国の家庭を冬の寒さから守るユニクロの支援活動に参加する。地域社会を支援し温もりを届ける取り組みの一環として実施される。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
    "has_detail": true
   }
  ]
