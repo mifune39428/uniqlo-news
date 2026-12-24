@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T07:23:31.705429+09:00",
+ "updated_at": "2026-12-24T12:59:29.894669+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -88,6 +88,7 @@
   "Liverpool Echo",
   "MEN'S NON-NO WEB",
   "MarkHub24",
+  "MarkeZine",
   "Metro Mode",
   "Modaes",
   "Modern Notoriety",
@@ -205,11 +206,11 @@
   "流通スーパーニュース",
   "物流ニュースのLNEWS",
   "玩具人 TOY PEOPLE",
-  "環境ビジネスオンライン",
   "産経ニュース",
   "福島民友新聞社",
   "繊研新聞",
   "訪日ラボ",
+  "読売新聞",
   "超！アニメディア",
   "週刊エコノミスト Online",
   "국민일보",
@@ -217,51 +218,114 @@
   "파이낸셜뉴스",
   "헤럴드경제"
  ],
- "count": 370,
- "detail_count": 225,
+ "count": 371,
+ "detail_count": 223,
  "digest": {
-  "headline": "ファーストリテイリング世界第2位浮上や多彩なコラボ情報",
+  "headline": "世界2位躍進やネパール支援、新コラボなど注目の最新ニュース",
   "points": [
    {
-    "text": "ファーストリテイリングが売上高3兆9,600億円を記録し、世界第2位のアパレル小売企業となったことが報じられました。",
+    "text": "ファーストリテイリングが売上高3兆9,600億円を記録し、世界第2位のアパレル小売企業となりました。",
     "ids": [
      "9babbc93d1088128"
     ]
    },
    {
-    "text": "ユニクロの2026年ヒット商品大賞には完売が相次いだバレルパンツが選ばれ、フリースやポロセーターも優秀賞を受賞しました。",
+    "text": "韓国ユニクロの売上高が2兆ウォンを突破したほか、自動化倉庫の導入により作業人員の9割削減を実現しています。",
     "ids": [
-     "da2e710aebbcb60c"
+     "8b20928f8fb10938",
+     "f7dcd45f4ada095e"
     ]
    },
    {
-    "text": "ユニクロとセオリーによる洗練されたダウンコートが元日に発売されるほか、セシリー・バンセンとの秋冬協業も発表されました。",
+    "text": "ネパール水害への緊急支援発表や、ONE PIECE熊本復興支援Tシャツの発売など支援活動が進んでいます。",
+    "ids": [
+     "a9afc9444ccc486d",
+     "359d204f78c0f1ac"
+    ]
+   },
+   {
+    "text": "セオリーとのコラボダウンコートが元日に発売されるほか、セシリー・バンセンとの協業なども発表されました。",
     "ids": [
      "d30b1bacf4c21ca6",
-     "2413305a0b98ac9b",
-     "8a67077eccb89a39"
+     "2413305a0b98ac9b"
     ]
    },
    {
-    "text": "「ONE PIECE」の熊本復興支援チャリティTシャツや、ファイナルファンタジー40周年などの新UTコレクションの発売が予定されています。",
-    "ids": [
-     "48612d8afe1137af",
-     "c005e8c4af2ffec4",
-     "457c72b9e5656a98"
-    ]
-   },
-   {
-    "text": "SNSではユニクロのパフテックが話題となり、Xで3日に34件の投稿が確認されています。",
+    "text": "SNSでは、ユニクロのパフテックがXで3日に38件投稿されるなど話題となっています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-21T07:27:46.789107+09:00",
-  "generated_at": "2026-12-24T07:27:48.608761+09:00",
+  "from": "2026-12-21T13:05:45.526932+09:00",
+  "generated_at": "2026-12-24T13:06:23.355655+09:00",
   "article_count": 24,
-  "sig": "b5de80d98595"
+  "sig": "5895d676da32"
  },
  "items": [
+  {
+   "id": "58db84921cf5e0db",
+   "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261224-GYS1T00001",
+   "title_original": "Ｔシャツで熊本地震の復興支援、ユニクロが尾田栄一郎さん描き下ろし「ワンピース」…ミスターマックスも",
+   "source": "読売新聞",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-24T03:21:00+00:00",
+   "title_ja": "ユニクロが熊本地震復興支援Tシャツを発売 尾田栄一郎氏描き下ろし『ONE PIECE』柄",
+   "summary_ja": "ユニクロは熊本地震の復興支援として、人気漫画『ONE PIECE』の作者・尾田栄一郎氏が描き下ろしたデザインのTシャツを販売します。ミスターマックスなども参加する取り組みで、チャリティTシャツを通じて被災地への支援を行います。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "ccdf279ae453fd83",
+   "url": "https://markezine.jp/article/detail/78165",
+   "title_original": "ユニクロのフリースに学ぶ、定番商品のコミュニケーション 「懐かしいのに、新しい」はどう設計されたか (1/3)：commercezine",
+   "source": "MarkeZine",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-23T23:00:00+00:00",
+   "title_ja": "ユニクロのフリースに学ぶ定番商品のマーケティング",
+   "summary_ja": "ユニクロのフリースを題材に、長年愛される定番商品がいかにして現代的な魅力を再定義し、新しい価値を伝えているのかその背景に迫ります。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "359d204f78c0f1ac",
+   "url": "https://news.yahoo.co.jp/articles/7b6ee870d5874750ffd6311889bf3673c5b247bc/images/000",
+   "title_original": "尾田栄一郎氏描きおろし！ 【ユニクロ】「ONE PIECE熊本復興プロジェクト」コラボTシャツ12/25発売。熊本県内9店舗限定で売上の一部を寄付 (朝日新聞デジタルマガジン＆［and］)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ43sNm0r1YNDT2uaiKfXAE51qOIB5AFNaH78Ygag6bdw_EDdpcer1XI5chcj9n10_sKkIGO7os8fS_mkh0rGNcpPQrKext7T6CeJhWzJ-JIjS",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-23T22:20:20+00:00",
+   "title_ja": "ユニクロ、尾田栄一郎氏描きおろしワンピース熊本復興Tシャツ発売",
+   "summary_ja": "ユニクロは、尾田栄一郎氏描きおろしの「ONE PIECE熊本復興プロジェクト」コラボTシャツを12月25日に発売します。熊本県内9店舗限定で、売上の一部が寄付されます。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "a9afc9444ccc486d",
+   "url": "https://www.sanyonews.jp/article/1983909?kw=%E7%A6%8F%E7%A5%89",
+   "title_original": "【ネパール大規模洪水・土砂災害 緊急支援】 ファーストリテイリング支援により瓦礫撤去とコミュニティインフラの復旧支援が決定",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1https://prtimes.jp/img/35080/398/resize/d35080-398-ddfa61795218d89a55d1-0.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-23T21:44:58+00:00",
+   "title_ja": "ファーストリテイリングがネパール水害の緊急支援を発表",
+   "summary_ja": "ファーストリテイリングによるネパールの大規模洪水および土砂災害に対する緊急支援が決定しました。被災地の瓦礫撤去や生活インフラの復旧を支援します。",
+   "category": "サステナビリティ",
+   "brand": "グループ",
+   "importance": 4,
+   "detail_tries": 1
+  },
   {
    "id": "d30b1bacf4c21ca6",
    "url": "https://news.yahoo.co.jp/articles/190598e2212c5a756b05d91f5d2c39492b957dd7",
@@ -308,7 +372,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "4a7f8d4c4d0be2d2",
@@ -324,7 +388,7 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "50b4532885c0efc5",
@@ -356,7 +420,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "c707fe5791a717c9",
@@ -565,6 +629,22 @@
    "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
+  },
+  {
+   "id": "6d0c5868e13047c6",
+   "url": "https://news.yahoo.co.jp/articles/3365f3e529df9e5c94a1cbe1325c00801fec8f89/images/000",
+   "title_original": "20年前、亡き母が買ってくれたユニクロ商品→捨てようと店舗へ行くと、店員に止められ…… 280万表示の“神対応”に「お値段以上のサービス」投稿者に話を聞いた (ねとらぼ)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ48k93sc2422uY7hMbHolvjy2c3aRkIQiX5fVK2omhBdwnk_ZOkAV0Eb5ybB_OTgP5TTyaLCRkcBFHalJTclfpGvqGktW42jfcywUUB1Yxf_iNPK1p1_cinZpz_1UyQx4LA==",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-22T02:55:00+00:00",
+   "title_ja": "ユニクロ店舗でのスタッフの対応が話題に",
+   "summary_ja": "亡き母から贈られたユニクロの品を処分するため店舗を訪れたところ、店員の対応によって持ち続けることになったエピソードがSNSで広く拡散され、称賛の声が寄せられました。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "detail_tries": 1
   },
   {
    "id": "f7dcd45f4ada095e",
@@ -6116,70 +6196,6 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "993da82d76b3aa7a",
-   "url": "https://www.chiba-tv.com/plus/detail/2026112253490",
-   "title_original": "ユニクロ、「ハローキティ」新作ボクシーTは12月7日発売。“リボン”テーマに大人のシンプルデザイン全4種",
-   "source": "千葉テレビ放送",
-   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1497808618191242637/origin_1.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-24T03:56:50+00:00",
-   "title_ja": "ユニクロ、ハローキティ新作Tシャツを12月7日に発売",
-   "summary_ja": "「ハローキティ」のリボンをテーマにした大人のシンプルデザインの新作ボクシーTシャツ全4種類が、12月7日に発売される予定。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "e1bb18b1531da68e",
-   "url": "https://www.markhub24.com/post/uniqlo-s-lifewear-strategy-positioning-a-global-apparel-brand-around-everyday-clothing",
-   "title_original": "Uniqlo's LifeWear Strategy: Positioning a Global Apparel Brand Around Everyday Clothing",
-   "source": "MarkHub24",
-   "image": "https://static.wixstatic.com/media/8a841b_e20a74e04c4942119b69c16088e5d25d~mv2.jpg/v1/fill/w_1170,h_658,al_c,q_85/8a841b_e20a74e04c4942119b69c16088e5d25d~mv2.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-24T03:42:33.777000+00:00",
-   "title_ja": "ユニクロのライフウェア戦略とグローバル展開",
-   "summary_ja": "日常着を軸にしたユニクロのLifeWear戦略について、世界的なアパレルブランドとしてのポジションやそのブランディングの取り組みを解説しています。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "a0e9faf951d34067",
-   "url": "https://news.yahoo.co.jp/articles/56031c9e91c0fbc3acd932e99afe1a09c7df1183",
-   "title_original": "ユニクロの「浮世絵」UTが12月下旬発売！花見や蛍狩りなど日本の四季折々をモチーフにした、奥深い世界観が最高にオシャレ",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261124-00000017-isd-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-24T02:50:02+00:00",
-   "title_ja": "ユニクロの「浮世絵」UTが12月下旬に発売決定",
-   "summary_ja": "日本の四季折々をモチーフにした浮世絵のUTコレクションが12月下旬に発売されます。花見や蛍狩りなど、奥深い世界観をデザインに落とし込んでいます。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "d00fba1a3d58c148",
-   "url": "https://www.kankyo-business.jp/news/fe9b4ee0-646a-499c-99ad-6b04c461ca7c",
-   "title_original": "ファストリ、サステナ進捗公表 自社GHG93％減・欧州の関連法規制に対応",
-   "source": "環境ビジネスオンライン",
-   "image": "https://www.kankyo-business.jp/uploads/2026/11/23/1LTFEZHBPBwSYAqGDHEVOKfjBekZKegzibYhYl4z.webp",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-24T00:00:00+00:00",
-   "title_ja": "ファストリがサステナビリティ進捗を公表、GHG削減へ",
-   "summary_ja": "ファーストリテイリングがサステナビリティの取り組み状況を公表しました。自社温室効果ガスの大幅削減や欧州の関連法規制への対応を進めています。",
-   "category": "サステナビリティ",
-   "brand": "グループ",
-   "importance": 5,
    "has_detail": true
   }
  ]

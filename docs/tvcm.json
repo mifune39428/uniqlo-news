@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T07:27:46.788000+09:00",
+ "updated_at": "2026-12-24T13:05:45.525934+09:00",
  "criteria": [
   "ユニクロ公式YouTubeのCM動画と、公式のプレスリリース・ニュースの「新CM放映」の発表から集めています。",
   "公式発表やニュースでテレビCMと確かめられたもの、または公式のCM動画が10万回以上再生されているものを載せています。",
@@ -174,23 +174,6 @@
      "k": "公式発表"
     }
    ]
-  },
-  {
-   "key": "ユニクロ:uniqlokids:スフレヤーンニット",
-   "brand": "ユニクロ",
-   "product": "UNIQLO KIDS",
-   "name": "スフレヤーンニット",
-   "talents": [],
-   "song": "",
-   "start": "2026-09-30",
-   "until": "2026-12-24",
-   "until_reason": "推定",
-   "tv_confirmed": false,
-   "video_id": "vVhJouBMti8",
-   "views": 996424,
-   "url": "https://www.youtube.com/watch?v=vVhJouBMti8",
-   "image": "https://i.ytimg.com/vi/vVhJouBMti8/hqdefault.jpg",
-   "sources": []
   }
  ]
 }
