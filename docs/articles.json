@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T21:55:39.182052+09:00",
+ "updated_at": "2026-12-25T07:18:25.521952+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -85,6 +85,7 @@
   "Lifestyle Asia Hong Kong",
   "LionhearTV",
   "Liverpool Echo",
+  "Love Tennis Blog",
   "MEN'S NON-NO WEB",
   "MarkHub24",
   "MarkeZine",
@@ -106,7 +107,6 @@
   "Oui Speak Fashion (OSF)",
   "PAP Magazine",
   "PR Newswire",
-  "PR TIMES",
   "Pirates and Princesses",
   "Popbee",
   "PropNewsTime",
@@ -210,6 +210,7 @@
   "産経ニュース",
   "福島民友新聞社",
   "繊研新聞",
+  "西日本新聞me",
   "訪日ラボ",
   "読売新聞",
   "超！アニメディア",
@@ -218,19 +219,19 @@
   "매일경제",
   "파이낸셜뉴스"
  ],
- "count": 369,
- "detail_count": 221,
+ "count": 370,
+ "detail_count": 219,
  "digest": {
-  "headline": "ファーストリテイリングが世界第2位のアパレルに浮上、ユニクロの最新ニュースまとめ",
+  "headline": "ファーストリテイリングが初任給引き上げへ、各地の新商品情報も",
   "points": [
    {
-    "text": "ファーストリテイリングが売上高3兆9,600億円を記録し、世界第2位のアパレル小売企業となったことが報じられました。",
+    "text": "ファーストリテイリングは、2027年春から初任給を40万円に増額することを発表しました。",
     "ids": [
-     "9babbc93d1088128"
+     "c95c7572e33c4456"
     ]
    },
    {
-    "text": "ユニクロは2026年12月25日、尾田栄一郎氏描きおろしデザインの「ONE PIECE」熊本復興支援チャリティTシャツを発売します。",
+    "text": "ユニクロは尾田栄一郎氏描きおろしの「ONE PIECE熊本復興プロジェクト」コラボTシャツを発売しました。",
     "ids": [
      "359d204f78c0f1ac",
      "48612d8afe1137af",
@@ -238,33 +239,89 @@
     ]
    },
    {
-    "text": "2026年のヒット商品大賞にバレルパンツが選ばれたほか、ファイナルファンタジー40周年やハリー・ポッターの新UTコレクションなどの発売情報が発表されています。",
+    "text": "2026年のユニクロヒット商品大賞にバレルパンツが選ばれたほか、セオリーやセシリー・バンセンとのコラボ情報も発表されています。",
     "ids": [
+     "d30b1bacf4c21ca6",
      "da2e710aebbcb60c",
-     "04b43e0fa92df738",
-     "457c72b9e5656a98"
+     "2413305a0b98ac9b"
     ]
    },
    {
-    "text": "ユニクロの自動化倉庫がICタグを活用して人員9割減を実現したほか、韓国市場での売上高2兆ウォン突破などが伝えられています。",
-    "ids": [
-     "f7dcd45f4ada095e",
-     "93916f97c60a1f4c",
-     "8b20928f8fb10938"
-    ]
-   },
-   {
-    "text": "SNSでは「ユニクロ パフテック」がXで42件投稿されるなど話題を集めています。",
+    "text": "SNSではユニクロのパフテックが継続して人気を集めており、Xで31件の投稿が確認されています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-21T22:04:39.940871+09:00",
-  "generated_at": "2026-12-24T22:04:41.851384+09:00",
+  "from": "2026-12-22T07:26:24.435797+09:00",
+  "generated_at": "2026-12-25T07:26:27.652194+09:00",
   "article_count": 24,
-  "sig": "be024377cf6e"
+  "sig": "c89e9314cffb"
  },
  "items": [
+  {
+   "id": "700d82601a79e797",
+   "url": "https://www.nishinippon.co.jp/image/1116681",
+   "title_original": "ONE PIECEのキャラクターとくまモンをデザインしたユニクロのTシャツ - くまモン、ワンピース…Tシャツで熊本応援 ミスターマックスとユニクロ - 写真・画像(1/2)",
+   "source": "西日本新聞me",
+   "image": "https://www.nishinippon.co.jp/uploads/image/1973439/sns_IP261224JAA000150000.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T07:18:28+00:00",
+   "title_ja": "ユニクロがONE PIECEやくまモンをデザインした熊本応援Tシャツを展開",
+   "summary_ja": "ユニクロがアニメ『ONE PIECE』のキャラクターや熊本県のマスコット「くまモン」をプリントしたTシャツを発売し、熊本県の復興や地域応援を目的とした支援の取り組みを行っている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "fcf9789c46777454",
+   "url": "https://www.nishinippon.co.jp/item/1575846",
+   "title_original": "くまモン、ワンピース…Tシャツで熊本応援 ミスターマックスとユニクロ",
+   "source": "西日本新聞me",
+   "image": "https://www.nishinippon.co.jp/uploads/image/1973439/sns_IP261224JAA000150000.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-24T21:00:00+00:00",
+   "title_ja": "くまモンやONE PIECEのTシャツで熊本を支援するユニクロなどの取り組み",
+   "summary_ja": "ユニクロやミスターマックスが『ONE PIECE』のキャラクターや「くまモン」をあしらったTシャツを企画・展開し、Tシャツの販売を通じて熊本県を応援・支援する取り組みを実施している。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "2eb826d9eaf96b2f",
+   "url": "https://www.lovetennisblog.com/emma-raducanu-uniqlo-2027-gear",
+   "title_original": "Emma Raducanu Uniqlo 2027 gear",
+   "source": "Love Tennis Blog",
+   "image": "https://i0.wp.com/www.lovetennisblog.com/wp-content/uploads/2026/12/Screenshot_20261224_205831_Instagram-1.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-24T20:49:42+00:00",
+   "title_ja": "テニスのエマ・ラドゥカヌ選手が着用するユニクロの2027年向け新作ウエア",
+   "summary_ja": "女子プロテニス選手のエマ・ラドゥカヌが着用するユニクロの2027年シーズン向けウエアに関する情報。同ブランドのスポーツウェア展開や契約選手への提供アイテムとして注目が集まっている。",
+   "category": "広告・タレント",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "c95c7572e33c4456",
+   "url": "https://www.nikkei.com/article/DGXZQOUC2164N0R21C26A2000000",
+   "title_original": "ファストリ、27年春から初任給40万円 IT・コンサル除き国内最高水準",
+   "source": "日本経済新聞",
+   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4069397022122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=a8cbed90d49e2bee5de3ea2bac6c32aa",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-24T20:00:00+00:00",
+   "title_ja": "ファーストリテイリング、2027年春から初任給を40万円に引き上げへ",
+   "summary_ja": "ファーストリテイリングが2027年春から、初任給を40万円に増額することが分かりました。ITやコンサルティング業界を除けば国内で最高水準の給与体系となり、人件費投資を強化する動きとして注目されます。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
+   "detail_tries": 1
+  },
   {
    "id": "6782d80721750633",
    "url": "https://www.miamiherald.com/news/business/article318701308.html",
@@ -279,7 +336,7 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "af3182e9998bef2d",
@@ -298,6 +355,22 @@
    "has_detail": true
   },
   {
+   "id": "395f6d80c73d3fc0",
+   "url": "https://news.yahoo.co.jp/articles/e293deb4a4ebf3a948959594334f91bd797c0426",
+   "title_original": "【MEN編】ユニクロ、人気スタッフの“冬の着こなし”8選を紹介 アウター・ニットが主役の着こなしも（オリコン）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000470-oric-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-24T07:40:00+00:00",
+   "title_ja": "ユニクロがメンズの冬コーディネート8選を公開　人気スタッフの着こなしを提案",
+   "summary_ja": "ユニクロが人気店舗スタッフによるメンズの冬向けコーディネート8選を紹介した。アウターやニットをメインに据えた、冬の装いの参考になる具体的なスタイリングを提案している。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
    "id": "2adefb8e3e019bc3",
    "url": "https://travel.watch.impress.co.jp/docs/news/2167732.html",
    "title_original": "宝島社、パリジェンヌが着こなす「ユニクロ」コーデ本。毎日使える365スタイル",
@@ -311,7 +384,7 @@
    "category": "その他",
    "brand": "ユニクロ",
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "58db84921cf5e0db",
@@ -6104,70 +6177,6 @@
    "brand": "ユニクロ",
    "importance": 4,
    "detail_tries": 2
-  },
-  {
-   "id": "a9fdf0b147c43149",
-   "url": "https://www.lionheartv.net/2026/11/uniqlos-thank-you-festival-returns-this-november-to-celebrate-a-season-of-appreciation",
-   "title_original": "UNIQLO's Thank You Festival Returns This November to Celebrate a Season of Appreciation",
-   "source": "LionhearTV",
-   "image": "https://www.lionheartv.net/wp-content/uploads/2026/11/UNIQLOs-Thank-You-Festival-Returns-This-November-to-Celebrate-a-Se.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-24T20:55:33+00:00",
-   "title_ja": "ユニクロ、感謝祭を11月に開催へ",
-   "summary_ja": "日頃のご愛顧に感謝を込めて、ユニクロの大規模セールイベント「感謝祭」が11月に開催されることが発表されました。冬の定番アイテムをお得に購入できる恒例の企画です。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "3010a9bec5ee494d",
-   "url": "https://www.chiba-tv.com/plus/detail/2026112255874",
-   "title_original": "ユニクロ塚越社長が語った「世界一のブランドになるための個店経営」とは？",
-   "source": "千葉テレビ放送",
-   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1498058886649283660/origin_1.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-24T20:31:13+00:00",
-   "title_ja": "ユニクロ塚越社長が明かす「個店経営」の戦略",
-   "summary_ja": "ユニクロの塚越社長がインタビューに応じ、世界一のブランドを目指す上で不可欠となる「個店経営」の重要性や具体的な取り組みについて語りました。",
-   "category": "業績・経営",
-   "brand": "ユニクロ",
-   "importance": 5,
-   "detail_tries": 2
-  },
-  {
-   "id": "95f45c649eab669d",
-   "url": "https://prtimes.jp/main/html/rd/p/000000171.000068741.html",
-   "title_original": "全世界で100万点のヒートテックを届ける「The Heart of LifeWear」元サッカー日本代表・内田篤人さんと令和8年熊本地震の復興応援で熊本県を訪問",
-   "source": "PR TIMES",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-24T16:25:48+00:00",
-   "title_ja": "内田篤人さんが熊本を訪問、ヒートテック寄贈",
-   "summary_ja": "「The Heart of LifeWear」の一環として、元サッカー日本代表の内田篤人さんが熊本県を訪問しました。令和8年熊本地震の復興応援として、全世界で100万点のヒートテックを届ける活動が行われています。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "3cb3da4cc5fe9a3b",
-   "url": "https://news.yahoo.co.jp/articles/15961f2208824d332221762578b0fa3e3e6460b9",
-   "title_original": "「フリースより高見えする」 ユニクロ×セシリーバンセンの“3990円ベスト“が好評 「着膨れする感じもない」「オシャレ度100倍」「母にもプレゼントしました」（ねとらぼ）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261124-10178583-it_nlab-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-24T13:40:00+00:00",
-   "title_ja": "ユニクロ×セシリーバンセン、3990円ベストが好評",
-   "summary_ja": "ユニクロはセシリーバンセンと共同開発したベストを3990円で発売。フリースより高級感があり、膨らまずスッキリした着心地で、母へのプレゼントにも選ばれた。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
   }
  ]
 }
