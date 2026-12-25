@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T12:51:21.592134+09:00",
+ "updated_at": "2026-12-25T21:58:52.946934+09:00",
  "criteria": {
   "title": "BuZZの判断基準",
   "points": [
@@ -21,6 +21,49 @@
  "source": "Yahoo!リアルタイム検索（X）",
  "tracked": 60,
  "rising": [
+  {
+   "key": "ユニクロ:キッズダウン",
+   "brand": "ユニクロ",
+   "name": "キッズダウン",
+   "official_name": "",
+   "genders": [
+    "キッズ"
+   ],
+   "image": "",
+   "url": "",
+   "price": null,
+   "promo": null,
+   "search_url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%A6%E3%83%8B%E3%82%AF%E3%83%AD+%E3%82%AD%E3%83%83%E3%82%BA%E3%83%80%E3%82%A6%E3%83%B3&ei=UTF-8&md=h",
+   "daily": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2,
+    0
+   ],
+   "top_reactions": 70,
+   "capped": false,
+   "recent_posts": 3,
+   "recent_reactions": 70,
+   "growth": 2.2,
+   "rising_score": 286,
+   "is_rising": true,
+   "covered_days": 14,
+   "active_days": 7,
+   "posts_per_day": 0.6,
+   "reactions_per_day": 6,
+   "steady_score": 238,
+   "is_steady": false
+  },
   {
    "key": "GU:フランネルガウン",
    "brand": "GU",
@@ -86,21 +129,21 @@
     0,
     5,
     2,
-    1,
+    2,
     0
    ],
    "top_reactions": 204,
    "capped": false,
-   "recent_posts": 3,
+   "recent_posts": 4,
    "recent_reactions": 4,
-   "growth": 1.57,
-   "rising_score": 101,
+   "growth": 2.1,
+   "rising_score": 176,
    "is_rising": true,
    "covered_days": 14,
    "active_days": 5,
-   "posts_per_day": 0.7,
+   "posts_per_day": 0.8,
    "reactions_per_day": 24,
-   "steady_score": 530,
+   "steady_score": 550,
    "is_steady": false
   }
  ],
@@ -133,20 +176,20 @@
     19,
     14,
     10,
-    64
+    69
    ],
    "top_reactions": 1,
    "capped": true,
-   "recent_posts": 88,
+   "recent_posts": 93,
    "recent_reactions": 108,
-   "growth": 1.88,
-   "rising_score": 3504,
+   "growth": 1.98,
+   "rising_score": 3902,
    "is_rising": false,
    "covered_days": 14,
    "active_days": 14,
-   "posts_per_day": 18.6,
+   "posts_per_day": 18.9,
    "reactions_per_day": 82,
-   "steady_score": 6353,
+   "steady_score": 6453,
    "is_steady": true
   },
   {

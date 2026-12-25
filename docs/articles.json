@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T12:46:11.996637+09:00",
+ "updated_at": "2026-12-25T21:47:20.194953+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -47,7 +47,6 @@
   "Dellows News",
   "Dosya Haber",
   "Dtimes",
-  "ET BrandEquity",
   "Enduins",
   "Essential Japan",
   "Excite エキサイト",
@@ -88,6 +87,7 @@
   "Liverpool Echo",
   "Love Tennis Blog",
   "MEN'S NON-NO WEB",
+  "Manila Standard",
   "MarkHub24",
   "MarkeZine",
   "Metro Mode",
@@ -144,7 +144,6 @@
   "The Times of India",
   "TheBusinessDesk.com",
   "TheGamer",
-  "Times Now",
   "TipRanks",
   "Togetter",
   "Tomorrow's News Today - Atlanta",
@@ -152,6 +151,7 @@
   "Trend Hunter",
   "UOMO",
   "UP TO DATE",
+  "UQライフ",
   "Vietnam.vn",
   "Vogue Japan",
   "WSB-TV",
@@ -188,7 +188,6 @@
   "オリコンニュース",
   "クーリエ・ジャポン",
   "コラボカフェ",
-  "サッカーキング",
   "スポーツナビ",
   "トラベル Watch",
   "ファッションプレス",
@@ -208,6 +207,7 @@
   "日本経済新聞",
   "日経CNBC online",
   "時事ドットコム",
+  "朝日新聞",
   "流通スーパーニュース",
   "流通ニュース",
   "物流ニュースのLNEWS",
@@ -220,57 +220,53 @@
   "読売新聞",
   "超！アニメディア",
   "週刊エコノミスト Online",
+  "風傳媒日本語版",
   "국민일보",
   "매일경제",
   "파이낸셜뉴스"
  ],
- "count": 379,
- "detail_count": 224,
+ "count": 387,
+ "detail_count": 226,
  "digest": {
-  "headline": "ファストリ新卒初任給40万円へ引き上げ、熊本支援Tシャツ発売",
+  "headline": "ファストリの初任給40万円引き上げやコラボ、話題商品をまとめ",
   "points": [
    {
-    "text": "ファーストリテイリングは、国内外の優秀なグローバル人材獲得に向け、国内の新卒初任給を40万円に引き上げる。年収目安は約640万円となる。",
+    "text": "ファーストリテイリングが、国内新卒や幹部候補の初任給を40万円に引き上げる方針を発表した。",
     "ids": [
-     "4b4c075f55fca01d",
      "398b94d41f75ce6d",
-     "f44f7462bb58dca3"
+     "f44f7462bb58dca3",
+     "bb31010465c298ca"
     ]
    },
    {
-    "text": "ユニクロは「ONE PIECE 熊本復興プロジェクト」とコラボしたチャリティTシャツを、熊本県内9店舗限定で本日より発売開始した。",
+    "text": "柳井正会長兼社長が、世界で存在感を失いつつある日本企業へ警鐘を鳴らし、本気で取り組む姿勢を強調した。",
+    "ids": [
+     "a85dc4ca8ba2bc66"
+    ]
+   },
+   {
+    "text": "ユニクロが「ONE PIECE 熊本復興プロジェクト」とコラボしたTシャツを熊本県内限定で発売した。",
     "ids": [
      "8264c47b86a258e9",
-     "359d204f78c0f1ac",
-     "48612d8afe1137af"
+     "359d204f78c0f1ac"
     ]
    },
    {
-    "text": "2026年のヒット商品大賞に「バレルパンツ」が選出。また、クレア・ウェイ・ケラーの新レーベルや、セオリーとのコラボダウン発売も発表された。",
+    "text": "ファーストリテイリングがネパールでの大規模な洪水や土砂災害に対する緊急支援の実施を発表した。",
     "ids": [
-     "da2e710aebbcb60c",
-     "cccb40695b4f4b5f",
-     "d30b1bacf4c21ca6"
+     "a9afc9444ccc486d"
     ]
    },
    {
-    "text": "ネパール水害への緊急支援を決定。また、ファイナルファンタジー40周年記念UTやハリー・ポッターの新コレクションなど、多数のコラボも展開される。",
-    "ids": [
-     "a9afc9444ccc486d",
-     "c005e8c4af2ffec4",
-     "457c72b9e5656a98"
-    ]
-   },
-   {
-    "text": "SNSでは「ユニクロ パフテック」が継続的に注目を集めており、Xで3日に88件の投稿がありました。",
+    "text": "SNSでは「ユニクロ パフテック」が話題を集めており、Xで3日に93件投稿されている。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-22T12:51:37.201463+09:00",
-  "generated_at": "2026-12-25T12:51:39.496894+09:00",
+  "from": "2026-12-22T21:59:08.977842+09:00",
+  "generated_at": "2026-12-25T21:59:59.935628+09:00",
   "article_count": 24,
-  "sig": "98a332205ed7"
+  "sig": "c9f6e9f0295e"
  },
  "items": [
   {
@@ -287,7 +283,71 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 5,
+   "detail_tries": 2
+  },
+  {
+   "id": "53340ba2204266dc",
+   "url": "https://s.animeanime.jp/article/img/2026/12/25/105974/973746.html",
+   "title_original": "ユニクロ×サンリオのベビー向けパジャマが元日に登場！ハローキティ＆ミミィや、ポチャッコとシナモロールのペアデザインも 6枚目の写真・画像",
+   "source": "アニメ！アニメ！",
+   "image": "https://animeanime.jp/imgs/p/NcazPEtonLq4wGm7jqOYM8SjEK3arq_oqaqr/973746.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T10:45:02+00:00",
+   "title_ja": "ユニクロとサンリオのコラボベビーパジャマが元日に発売",
+   "summary_ja": "ユニクロからサンリオとコラボレーションしたベビー向けパジャマが元日に登場します。ハローキティやミミィのほか、ポチャッコとシナモロールを組み合わせたペアデザインなどが展開される予定です。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
    "detail_tries": 1
+  },
+  {
+   "id": "5002882f0aaf9f09",
+   "url": "https://hypebeast.com/2026/12/sofia-coppola-uniqlo-ut-important-flowers-t-shirts-japan-release",
+   "title_original": "Sofia Coppola Takes Her Important Flowers Planner to UNIQLO UT",
+   "source": "Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Fsofia-coppola-uniqlo-ut-important-flowers-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-25T10:38:09+00:00",
+   "title_ja": "ソフィア・コッポラとユニクロ「UT」の新たなコラボアイテムが登場",
+   "summary_ja": "映画監督のソフィア・コッポラが、自身の「Important Flowers Planner」をユニクロのグラフィックTシャツブランド「UT」で展開します。注目のデザインを落とし込んだコレクションが登場します。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "a85dc4ca8ba2bc66",
+   "url": "https://news.yahoo.co.jp/articles/12094eb6e992f4099ed5ef1db01a26e8d6e5a710",
+   "title_original": "ユニクロ柳井正氏「もっと本気でやらないと」 世界で存在感を失う日本企業に何が足りないのか",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000001-economist-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T08:42:28+00:00",
+   "title_ja": "柳井正氏が日本企業へ警鐘「本気でやらないと」世界での存在感低下に言及",
+   "summary_ja": "ファーストリテイリングの柳井正会長兼社長が、世界の中で存在感を失いつつある日本企業に対して持論を展開。企業が本気で取り組むべき姿勢や、世界で競うために足りない要素について言及した。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "cb2e7a5a8eb193ba",
+   "url": "https://collabo-cafe.com/events/collabo/sanrio-uniqlo-baby-pajamas-2027",
+   "title_original": "サンリオ × ユニクロ 1月1日よりベビーパジャマ全3種発売!",
+   "source": "コラボカフェ",
+   "image": "https://collabo-cafe.com/wp-content/uploads/sanrio-uniqlo-baby-pajamas-2027-main.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T08:13:13+00:00",
+   "title_ja": "サンリオとユニクロのコラボベビーパジャマ全3種が1月1日より発売",
+   "summary_ja": "ユニクロはサンリオとのコラボレーションによるベビーパジャマ全3種を1月1日より発売する。人気キャラクターが描かれた、新年から着用できる注目のベビー向け新作アイテムとなっている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "700d82601a79e797",
@@ -304,6 +364,102 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
+  },
+  {
+   "id": "bb31010465c298ca",
+   "url": "https://www.asahi.com/articles/ASVDT22CFVDTULFA020M.html",
+   "title_original": "ユニクロやジーユー、幹部候補の初任給40万円へ 3年連続引き上げ",
+   "source": "朝日新聞",
+   "image": "https://imgopt.asahi.com/ogp/AS20261225002723_comm.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T06:32:44+00:00",
+   "title_ja": "ユニクロとGU、幹部候補の初任給を40万円に引き上げへ",
+   "summary_ja": "ファーストリテイリングは、ユニクロやジーユーなどを展開するグループ幹部候補の初任給を40万円に引き上げる。引き上げは3年連続となり、人材の確保や成長環境の充実に向けた取り組みを進める。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "2d8b89cf0f2da4e8",
+   "url": "https://manilastandard.net/shopping/uniqlo-drops-limited-collab-featuring-spongebob-characters",
+   "title_original": "Uniqlo drops limited collab featuring SpongeBob characters",
+   "source": "Manila Standard",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-25T06:32:23+00:00",
+   "title_ja": "ユニクロが人気アニメ「スポンジ・ボブ」との限定コラボ商品を発売",
+   "summary_ja": "ユニクロが「スポンジ・ボブ」のキャラクターをあしらった限定コラボレーションアイテムの販売を開始した。人気キャラクターたちがデザインされた特別仕様のラインナップとなっている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "586797933fd5f84b",
+   "url": "http://www.excite.co.jp/news/article/TBSNews_1509072720614408687",
+   "title_original": "初任給を最大40万円まで引き上げ ユニクロなど展開のファーストリテイリングが発表 年収は約590万円→約640万円になる見込み",
+   "source": "Excite エキサイト",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T06:11:46+00:00",
+   "title_ja": "ファーストリテイリング、初任給を最大40万円に引き上げ　年収は640万円に",
+   "summary_ja": "ユニクロなどを運営するファーストリテイリングは初任給を最大40万円へ引き上げると発表した。これにより想定年収は従来の約590万円から約640万円に増加する見通しである。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "d0a50e5436ab67b5",
+   "url": "https://s.inside-games.jp/article/2026/12/25/193337.html",
+   "title_original": "ユニクロ×「ワンピース」熊本復興支援Tシャツが発売！尾田栄一郎氏描き下ろしのルフィたちとくまモンが共演",
+   "source": "インサイド",
+   "image": "https://www.inside-games.jp/imgs/ogp_f/1826074.png",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T06:00:03+00:00",
+   "title_ja": "ユニクロが『ワンピース』熊本復興支援Tシャツ発売　くまモンも登場",
+   "summary_ja": "ユニクロは『ONE PIECE』とコラボした熊本復興支援Tシャツを発売した。原作者の尾田栄一郎氏による描き下ろしイラストが使用され、ルフィたちとともに熊本県のくまモンが共演している。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "fb33bbb9407cadde",
+   "url": "https://japan.storm.mg/articles/1194447",
+   "title_original": "ユニクロの幹部候補の初任給、日本は40万円へ、台湾は約33万円から 過去30 年の統計で読み解く日台の賃金格差",
+   "source": "風傳媒日本語版",
+   "image": "https://images.storm.mg/cloud/300d9655bee8d9d6cca59be20e23ae45fe3c5e32.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2094658%2Fk2qlzMgmSz7wdxHTCKnugBgi1YomqHHuK1qhS29H.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T05:45:00+00:00",
+   "title_ja": "ユニクロの幹部候補初任給が日本で40万円へ、台湾との賃金格差を検証",
+   "summary_ja": "ユニクロを運営するファーストリテイリングが日本の幹部候補における初任給を40万円に引き上げる方針を受け、台湾の給与水準との比較や過去のデータから日台の賃金格差についての検証が行われています。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "7f63994dd333438f",
+   "url": "https://portal.uqmobile.jp/detail/1/3/6/10403_6_r_20261225_1798176606657361",
+   "title_original": "ユニクロなどで初任給40万円に引き上げへ",
+   "source": "UQライフ",
+   "image": "https://www.uqwimax.jp/common2/images/ogp.png",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T05:19:00+00:00",
+   "title_ja": "ユニクロなどの国内グループ企業で初任給を40万円に引き上げ",
+   "summary_ja": "ファーストリテイリングが運営するユニクロなどのグループ企業において、新入社員の初任給を40万円へと引き上げる改定を行う見通しであることが伝えられています。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "detail_tries": 1
   },
   {
    "id": "8af1aec7c9379e8c",
@@ -338,6 +494,22 @@
    "has_detail": true
   },
   {
+   "id": "4b03f3bec48554d4",
+   "url": "https://www.sanyonews.jp/photo/detail?article_id=2044358",
+   "title_original": "ファストリ初任給４０万円 リーダー候補、来年３月",
+   "source": "山陽新聞",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T02:39:36+00:00",
+   "title_ja": "ファーストリテイリング、来年3月入社のリーダー候補の初任給を40万円に改定",
+   "summary_ja": "ファーストリテイリングは、2026年3月以降に入社するグローバルリーダー候補の初任給を40万円に引き上げる方針を固めた。優秀な人材を獲得し、グローバルでの事業成長を加速させる狙いがある。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
    "id": "398b94d41f75ce6d",
    "url": "https://www.ryutsuu.biz/strategy/s122541.html",
    "title_original": "ファーストリテイリング／新卒初任給を37万円→40万円に引き上げ、年収目安640万円",
@@ -351,7 +523,23 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 5,
-   "detail_tries": 1
+   "detail_tries": 2
+  },
+  {
+   "id": "136e7bbcbf16b0ca",
+   "url": "https://finance.biggo.com/news/b291d2c8-7da2-4bb4-b00e-808e730c6af2",
+   "title_original": "Fast Retailing to Raise Starting Salary to ¥400,000 as Japan's Retailer Battles for Global Talent with Third Straight Increase",
+   "source": "BigGo Finance",
+   "image": "https://img.biggo.com/tbdj698QL2RbT42r0_9NJKtKVoUc-YcsE7IfxeHVcT0/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2IyOTFkMmM4LTdkYTItNGJiNC1iMDBlLTgwOGU3MzBjNmFmMl8xNzk4MTY0NjIwX2RlZmF1bHQuanBn.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-25T02:05:23+00:00",
+   "title_ja": "ファーストリテイリングが3年連続で初任給引き上げ、月額40万円に増額へ",
+   "summary_ja": "ファーストリテイリングは世界的な優秀人材の獲得競争に対応するため、初任給を40万円に引き上げる。3年連続の改定となり、世界市場での更なる成長に向けた採用体制の強化を進める。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "has_detail": true
   },
   {
    "id": "f44f7462bb58dca3",
@@ -415,7 +603,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 5,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "8d82434900b7d44c",
@@ -428,6 +616,22 @@
    "published": "2026-12-25T00:03:00+00:00",
    "title_ja": "ユニクロのファストリ、初任給40万円へ 8年で約2倍に",
    "summary_ja": "ファーストリテイリングが展開するユニクロなどの運営において、新入社員の初任給が40万円となり、ここ8年で約2倍の水準に達することが伝えられています。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "detail_tries": 2
+  },
+  {
+   "id": "a75df60be8fd2918",
+   "url": "https://www.tradingview.com/news/binance_news:07797d689094b:0-fast-retailing-to-raise-starting-pay-for-global-management-candidate-hires-in-japan",
+   "title_original": "Fast Retailing to Raise Starting Pay for Global Management Candidate Hires in Japan",
+   "source": "TradingView",
+   "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-24T23:53:13+00:00",
+   "title_ja": "ファーストリテイリング、グローバル経営幹部候補の日本国内での初任給を引き上げ",
+   "summary_ja": "ファーストリテイリングは、日本国内で採用するグローバル経営幹部候補生の初任給を引き上げる方針を発表した。国内外における優秀な人材確保を目指す取り組みの一環として実施される。",
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 4,
@@ -447,7 +651,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 5,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "fcf9789c46777454",
@@ -6255,86 +6459,6 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "fa4863c9e6e2ad51",
-   "url": "https://brandequity.economictimes.indiatimes.com/amp/news/business-of-brands/uniqlo-eyes-faster-expansion-in-india-to-increase-sourcing-for-local-and-global-markets/136159967",
-   "title_original": "Uniqlo eyes faster expansion in India, to increase sourcing for local and global markets",
-   "source": "ET BrandEquity",
-   "image": "https://etimg.etb2bimg.com/thumb/msid-136159967,imgsize-57476,width-1200,height=627,overlay-etbrandequity,resizemode-75/business-of-brands/uniqlo-eyes-faster-expansion-in-india-to-increase-sourcing-for-local-and-global-markets.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-25T11:51:32+00:00",
-   "title_ja": "ユニクロ、インドでの出店拡大を加速へ　国内外向け調達も拡大方針",
-   "summary_ja": "ユニクロがインド市場における店舗網の拡大スピードを速める意向を示しました。また、インド国内および世界各国の店舗に向けた商品の調達・生産についても強化を図る方針です。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "3f1a29dfe85fd3ab",
-   "url": "https://www.timesnownews.com/business-economy/companies/uniqlo-plans-faster-india-expansion-to-boost-sourcing-for-local-and-global-markets-article-156564792",
-   "title_original": "UNIQLO Plans Faster India Expansion, To Boost Sourcing For Local And Global Markets",
-   "source": "Times Now",
-   "image": "https://images.timesnownews.com/thumb/msid-156564829,thumbsize-28340,width-1280,height-720,resizemode-75/156564829.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-25T11:02:52+00:00",
-   "title_ja": "ユニクロ、インドでの出店加速と調達拡大を計画",
-   "summary_ja": "ユニクロがインドにおける出店ペースを加速させる方針を固めました。国内市場だけでなく世界市場への供給に向けた現地調達の拡大も進める計画で、急成長するインド市場での事業基盤強化とグローバルサプライチェーンの拡充を図ります。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "21b273d6dd351a55",
-   "url": "https://news.yahoo.co.jp/articles/a956fb7a3c28594c4ae1dd74049b4c4407e91b5b/images/005",
-   "title_original": "11/20発売【ユニクロ】限定コラボのシアーTが優秀すぎる｜VERY (magacol)",
-   "source": "Yahoo!ニュース",
-   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26rrokRmjeyTBy_l166rLm_Mg9palytdYbYPHFSlDLXeOCSNjFC3GiNLt6VucxeImbW8mgQcEcwb83gwtvwSnvQPKIdNP6BLLq5uO5xVlFlEvk9X9wZWbCBWyT7HFI13nIg==",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-25T11:00:00+00:00",
-   "title_ja": "11月20日発売のユニクロ限定コラボシアーT",
-   "summary_ja": "11月20日に発売されたユニクロの限定コラボレーションによるシアーTシャツについて、優秀なアイテムとして紹介されています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "3b6724f9c145cc8b",
-   "url": "https://animemojo.com/shonen/pokemon/uniqlo-opens-the-second-pokmon-30th-anniversary-ut-collection-in-japan-with-monochrome-dot-art-tees-a21300",
-   "title_original": "UNIQLO Opens The Second Pokémon 30th Anniversary UT Collection In Japan, With Monochrome Dot-Art Tees",
-   "source": "AnimeMojo.com",
-   "image": "https://animemojo.com/images/articles/banners/uniqlo-opens-the-second-pokmon-30th-anniversary-ut-collection-in-japan-with-monochrome-dot-art-tees-ab21300.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-25T11:00:00+00:00",
-   "title_ja": "ユニクロ、ポケモン30周年記念「UT」第2弾を日本で発売　モノクロドット柄など",
-   "summary_ja": "ユニクロは、ポケモン30周年を記念したUTコレクションの第2弾を日本国内で開始しました。今回のラインナップでは、モノクロのドットアートを描いたTシャツなどが展開されています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "189411f41b1f4706",
-   "url": "https://www.soccer-king.jp/news/japan/japan_other/20261125/2231182.html",
-   "title_original": "ユニクロサッカーキッズ、熊本自身復興応援の一環で特別開催 内田篤人が被災地訪問",
-   "source": "サッカーキング",
-   "image": "https://www.soccer-king.jp/wp-content/uploads/2026/11/20261125_uniqlo-4.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-25T09:33:34+00:00",
-   "title_ja": "ユニクロサッカーキッズが熊本で開催、内田篤人さんが被災地訪問",
-   "summary_ja": "熊本地震の復興支援の一環として「ユニクロサッカーキッズ」が特別開催された。イベントには元サッカー日本代表の内田篤人さんが参加し、被災地を訪れて子供たちと交流した。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 3,
    "has_detail": true
   }
  ]
