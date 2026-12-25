@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T07:23:27.564147+09:00",
+ "updated_at": "2026-12-25T12:49:04.612813+09:00",
  "criteria": {
   "title": "レビュー人気の判断基準",
   "formula": "点数 ＝ 直近7日のレビュー増加数 × 勢い ＋ 見出しに出た回数 × 5",
@@ -19,7 +19,7 @@
  ],
  "history_since": "2026-09-19",
  "history_days": 17,
- "catalog_size": 3005,
+ "catalog_size": 3028,
  "count": 47,
  "items": [
   {

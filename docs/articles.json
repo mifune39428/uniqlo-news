@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T07:18:25.521952+09:00",
+ "updated_at": "2026-12-25T12:46:11.996637+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -33,6 +33,7 @@
   "Battersea Power Station",
   "BeritaJejaring.co.id",
   "BigGo Finance",
+  "BigGo ファイナンス",
   "Bilyonaryo Business",
   "Bloomberg",
   "BusinessLine",
@@ -166,6 +167,7 @@
   "Yahoo!ニュース",
   "Your Oregon News",
   "fashion headline",
+  "https://mediadogs.jp/",
   "lasisa.net",
   "mi-mollet（ミモレ）",
   "openPR.com",
@@ -181,6 +183,7 @@
   "ねとらぼ",
   "まいどなニュース",
   "アニメ！アニメ！",
+  "イザ！",
   "インサイド",
   "オリコンニュース",
   "クーリエ・ジャポン",
@@ -194,6 +197,7 @@
   "ヨムーノ",
   "リアルエコノミー",
   "中日新聞Web",
+  "企業家倶楽部",
   "信濃毎日新聞デジタル",
   "千葉テレビ放送",
   "千葉テレビ放送株式会社",
@@ -205,6 +209,7 @@
   "日経CNBC online",
   "時事ドットコム",
   "流通スーパーニュース",
+  "流通ニュース",
   "物流ニュースのLNEWS",
   "玩具人 TOY PEOPLE",
   "産経ニュース",
@@ -219,45 +224,71 @@
   "매일경제",
   "파이낸셜뉴스"
  ],
- "count": 370,
- "detail_count": 219,
+ "count": 379,
+ "detail_count": 224,
  "digest": {
-  "headline": "ファーストリテイリングが初任給引き上げへ、各地の新商品情報も",
+  "headline": "ファストリ新卒初任給40万円へ引き上げ、熊本支援Tシャツ発売",
   "points": [
    {
-    "text": "ファーストリテイリングは、2027年春から初任給を40万円に増額することを発表しました。",
+    "text": "ファーストリテイリングは、国内外の優秀なグローバル人材獲得に向け、国内の新卒初任給を40万円に引き上げる。年収目安は約640万円となる。",
     "ids": [
-     "c95c7572e33c4456"
+     "4b4c075f55fca01d",
+     "398b94d41f75ce6d",
+     "f44f7462bb58dca3"
     ]
    },
    {
-    "text": "ユニクロは尾田栄一郎氏描きおろしの「ONE PIECE熊本復興プロジェクト」コラボTシャツを発売しました。",
+    "text": "ユニクロは「ONE PIECE 熊本復興プロジェクト」とコラボしたチャリティTシャツを、熊本県内9店舗限定で本日より発売開始した。",
     "ids": [
+     "8264c47b86a258e9",
      "359d204f78c0f1ac",
-     "48612d8afe1137af",
-     "c707fe5791a717c9"
+     "48612d8afe1137af"
     ]
    },
    {
-    "text": "2026年のユニクロヒット商品大賞にバレルパンツが選ばれたほか、セオリーやセシリー・バンセンとのコラボ情報も発表されています。",
+    "text": "2026年のヒット商品大賞に「バレルパンツ」が選出。また、クレア・ウェイ・ケラーの新レーベルや、セオリーとのコラボダウン発売も発表された。",
     "ids": [
-     "d30b1bacf4c21ca6",
      "da2e710aebbcb60c",
-     "2413305a0b98ac9b"
+     "cccb40695b4f4b5f",
+     "d30b1bacf4c21ca6"
     ]
    },
    {
-    "text": "SNSではユニクロのパフテックが継続して人気を集めており、Xで31件の投稿が確認されています。",
+    "text": "ネパール水害への緊急支援を決定。また、ファイナルファンタジー40周年記念UTやハリー・ポッターの新コレクションなど、多数のコラボも展開される。",
+    "ids": [
+     "a9afc9444ccc486d",
+     "c005e8c4af2ffec4",
+     "457c72b9e5656a98"
+    ]
+   },
+   {
+    "text": "SNSでは「ユニクロ パフテック」が継続的に注目を集めており、Xで3日に88件の投稿がありました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-22T07:26:24.435797+09:00",
-  "generated_at": "2026-12-25T07:26:27.652194+09:00",
+  "from": "2026-12-22T12:51:37.201463+09:00",
+  "generated_at": "2026-12-25T12:51:39.496894+09:00",
   "article_count": 24,
-  "sig": "c89e9314cffb"
+  "sig": "98a332205ed7"
  },
  "items": [
+  {
+   "id": "4b4c075f55fca01d",
+   "url": "https://www.nishinippon.co.jp/image/1116814",
+   "title_original": "「ファーストリテイリング」のロゴ - ファストリ初任給40万円 リーダー候補、来年3月 - 写真・画像(1/1)",
+   "source": "西日本新聞me",
+   "image": "https://www.nishinippon.co.jp/uploads/image/1973527/sns_PN2026122501000583.-.-.CI0003.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T12:46:14+00:00",
+   "title_ja": "ファーストリテイリング、来年3月に初任給40万円へ",
+   "summary_ja": "ファーストリテイリングは、来年3月よりリーダー候補の初任給を40万円に引き上げる方針を明らかにしました。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
+   "detail_tries": 1
+  },
   {
    "id": "700d82601a79e797",
    "url": "https://www.nishinippon.co.jp/image/1116681",
@@ -272,6 +303,150 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
+   "detail_tries": 2
+  },
+  {
+   "id": "8af1aec7c9379e8c",
+   "url": "https://www.iza.ne.jp/article/20261225-RLFPJNVRJVCRTKYTHJHO2DGO5U",
+   "title_original": "「ユニクロ」のファストリ、新卒初任給を40万円に 2019年比でほぼ倍増に驚きと羨望の声",
+   "source": "イザ！",
+   "image": "https://www.iza.ne.jp/resizer/v2/7YPRU7JHSZHI5M3OKV3R2CYY4Q.JPG?auth=800f6afbdc85431a56755ec2c9c403a34cea52cd8b054a370ba64fbe822c2f17&quality=50&smart=true&width=1200&height=675",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T03:10:51+00:00",
+   "title_ja": "ファーストリテイリングの新卒初任給40万円に驚きと羨望の声",
+   "summary_ja": "ファーストリテイリングが新卒初任給を40万円に引き上げたことが話題となっている。2019年の水準と比較してほぼ倍増となったことで、ネット上では驚きと羨望の声が上がっている。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "8264c47b86a258e9",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2167716.html",
+   "title_original": "ユニクロ、「ONE PIECE 熊本復興プロジェクト」コラボTシャツ本日発売。1枚につき500円寄付、熊本9店舗限定",
+   "source": "トラベル Watch",
+   "image": "https://travel.watch.impress.co.jp/img/trw/list/2167/716/03.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T03:00:00+00:00",
+   "title_ja": "ユニクロ、ワンピース熊本復興コラボTシャツを限定発売",
+   "summary_ja": "ユニクロは、「ONE PIECE 熊本復興プロジェクト」とコラボレーションしたTシャツを本日より熊本県内の9店舗限定で発売する。Tシャツ1枚につき500円が復興支援として寄付される。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "398b94d41f75ce6d",
+   "url": "https://www.ryutsuu.biz/strategy/s122541.html",
+   "title_original": "ファーストリテイリング／新卒初任給を37万円→40万円に引き上げ、年収目安640万円",
+   "source": "流通ニュース",
+   "image": "https://www.ryutsuu.biz/main/images/2026/10/uniqlo-signboard-1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T02:30:00+00:00",
+   "title_ja": "ファーストリテイリング、新卒初任給を37万円から40万円に",
+   "summary_ja": "ファーストリテイリングは、国内の新卒社員の初任給をこれまでの37万円から40万円に引き上げることを発表した。年収目安は640万円となる。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
+   "detail_tries": 1
+  },
+  {
+   "id": "f44f7462bb58dca3",
+   "url": "https://finance.biggo.jp/news/b291d2c8-7da2-4bb4-b00e-808e730c6af2",
+   "title_original": "ファストリ、初任給を40万円に グローバル人材争奪へ3年連続引き上げ",
+   "source": "BigGo ファイナンス",
+   "image": "https://img.biggo.com/tbdj698QL2RbT42r0_9NJKtKVoUc-YcsE7IfxeHVcT0/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2IyOTFkMmM4LTdkYTItNGJiNC1iMDBlLTgwOGU3MzBjNmFmMl8xNzk4MTY0NjIwX2RlZmF1bHQuanBn.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T02:05:23+00:00",
+   "title_ja": "ファーストリテイリング、グローバル人材獲得へ初任給40万円へ",
+   "summary_ja": "ファーストリテイリングは、優秀なグローバル人材を獲得するため初任給を40万円に引き上げる。3年連続での賃上げ実施となり、国内外の採用競争力をさらに高めていく方針だ。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
+   "has_detail": true
+  },
+  {
+   "id": "72036a8052187e58",
+   "url": "https://kigyoka.com/archives/20261225.html",
+   "title_original": "【オフィス訪問】ファーストリテイリング執行役員ユニクロＲ＆Ｄ統括責任者 勝田幸宏",
+   "source": "企業家倶楽部",
+   "image": "http://kigyoka.com/user/blog/151/jjkdjpl8dtqebb911v_9ru9askseb7sm.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T01:22:47+00:00",
+   "title_ja": "ファーストリテイリング執行役員ユニクロR&D統括責任者のオフィスを訪問",
+   "summary_ja": "ファーストリテイリングの執行役員であり、ユニクロR&D統括責任者を務める勝田幸宏氏のオフィスを訪問した記事。",
+   "category": "その他",
+   "brand": "グループ",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "99c24ece97377ee4",
+   "url": "https://senken.co.jp/posts/fastretailing-261225",
+   "title_original": "ファストリグループ 国内新卒社員の初任給引き上げ 37万円から40万円に",
+   "source": "繊研新聞",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T01:15:00+00:00",
+   "title_ja": "ファストリグループ、国内新卒社員の初任給を37万円から40万円へ",
+   "summary_ja": "ファーストリテイリンググループは、国内の新卒社員の初任給を従来の37万円から40万円に引き上げることを決定した。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
+   "has_detail": true
+  },
+  {
+   "id": "bdc06afe66dd8cc5",
+   "url": "https://mediadogs.jp/2026/12/25/uniqlo-starting-salary-400000-yen",
+   "title_original": "ユニクロ初任給40万円に、年収の目安は約640万円 残業代は別で、地域正社員は30万円 21万円からの推移",
+   "source": "https://mediadogs.jp/",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T00:45:59+00:00",
+   "title_ja": "ユニクロ、新卒初任給を40万円に引き上げ 年収目安は約640万円",
+   "summary_ja": "ユニクロなどを展開するファーストリテイリングは、国内の新卒初任給を40万円に引き上げる。年収目安は約640万円で、残業代は別途支給される。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
+   "detail_tries": 1
+  },
+  {
+   "id": "8d82434900b7d44c",
+   "url": "https://news.yahoo.co.jp/articles/e365e79782f668bc147406585a5f55fbf01ced48",
+   "title_original": "「ユニクロ」のファストリ初任給40万円に 8年で約2倍（WWDJAPAN.com）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-02583476-wwdjapan-000-2-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T00:03:00+00:00",
+   "title_ja": "ユニクロのファストリ、初任給40万円へ 8年で約2倍に",
+   "summary_ja": "ファーストリテイリングが展開するユニクロなどの運営において、新入社員の初任給が40万円となり、ここ8年で約2倍の水準に達することが伝えられています。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "f00bededb69a29b4",
+   "url": "https://www.marketscreener.com/quote/stock/FAST-RETAILING-CO-LTD-6491478/news/Fast-Retailing-to-Further-Raise-Starting-Salaries-for-New-Graduates-in-Japan-Joining-as-Future-Glo-55012790",
+   "title_original": "Fast Retailing : to Further Raise Starting Salaries for New Graduates in Japan Joining as Future Global Leaders",
+   "source": "www.marketscreener.com",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-24T23:43:03+00:00",
+   "title_ja": "ファーストリテイリング、国内の新卒初任給をさらなる引き上げへ",
+   "summary_ja": "将来のグローバルリーダーとして入社する国内の新卒社員を対象に、ファーストリテイリングが初任給をさらに引き上げる方針を示しています。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
    "detail_tries": 1
   },
   {
@@ -288,7 +463,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "2eb826d9eaf96b2f",
@@ -304,7 +479,7 @@
    "category": "広告・タレント",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "c95c7572e33c4456",
@@ -320,7 +495,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 5,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "6782d80721750633",
@@ -6161,22 +6336,6 @@
    "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
-  },
-  {
-   "id": "f8df86a033e37de9",
-   "url": "https://news.yahoo.co.jp/articles/acec3eed76bdd66520e2805f9776c932d4e97239/images/000",
-   "title_original": "ユニクロで「ムーミン」グッズが12月7日発売！ムーミン谷の仲間たちを描いた、愛らしいベビー用ボディスーツ全6種 (インサイド)",
-   "source": "Yahoo!ニュース",
-   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26kdKDgsjF7_Kzp-kkQ_3sC2r7c8JJsNFIRUxq5602Ynr-HnQsCvVEyptP-XIzb9tgVeOu1rYADOn8n65XRfgkKZvUhG7TWup40tAklqgPi-a",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-25T03:00:03+00:00",
-   "title_ja": "ユニクロ、ムーミン谷の仲間たちを描いたベビー用ボディスーツを12月7日発売",
-   "summary_ja": "ユニクロは、愛らしいムーミン谷の仲間たちを描いたベビー用ボディスーツ全6種を12月7日に発売すると発表した。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
   }
  ]
 }
