@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T07:18:59.759874+09:00",
+ "updated_at": "2026-12-26T12:45:43.276702+09:00",
  "criteria": {
   "title": "レビュー人気の判断基準",
   "formula": "点数 ＝ 直近7日のレビュー増加数 × 勢い ＋ 見出しに出た回数 × 5",
@@ -19,7 +19,7 @@
  ],
  "history_since": "2026-09-19",
  "history_days": 17,
- "catalog_size": 3011,
+ "catalog_size": 3016,
  "count": 46,
  "items": [
   {
@@ -456,26 +456,42 @@
    "rising": false
   },
   {
-   "key": "UQ:E480727-000",
+   "key": "UQ:E494624-000",
    "rank": 17,
    "brand": "ユニクロ",
-   "name": "ヒートテックソックス/ルーズ",
+   "name": "ダウンコート",
    "genders": [
     "ウィメンズ"
    ],
-   "price": 590,
+   "price": 19900,
    "promo": null,
-   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/480727/item/goods_01_480727_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E480727-000/00?colorDisplayCode=01",
-   "rating": 4.6,
-   "reviews": 3447,
-   "reviews7": 66,
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/494624/item/jpgoods_09_494624_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E494624-000/00?colorDisplayCode=09",
+   "rating": 0,
+   "reviews": 0,
+   "reviews7": 0,
    "capped": false,
-   "prev7": 64,
-   "mentions7": 0,
-   "mention_titles": [],
-   "score": 69,
-   "momentum": 1.04,
+   "prev7": 0,
+   "mentions7": 14,
+   "mention_titles": [
+    {
+     "t": "「ボコボコがなくてすっきり」「きれいめにもカジュアルにも着られる」の声！ユニクロの〈フードなしダウンコート〉が1万4900円→7990円に値下げ（LIMO）",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/3f9267df8f9c1dcc66d9bd37412a5d359b5d5e89"
+    },
+    {
+     "t": "「もっと早く買えばよかった」ユニクロのダウンコートが好評「軽くて暖かい」「見た目がすっきり」 (Fav-Log by ITmedia)",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/4c5889ac7f89d54f885ec0f806b38f06893fbfbd/images/000"
+    },
+    {
+     "t": "「スタイル良く見えます」 ユニクロのシンプルデザインのダウンコートが好評 「スーツに合う、スッキリシルエット」「プライベートでも大活躍」（1/2） | コート・ジャケット Fav-Log by ITmedia",
+     "s": "ねとらぼ",
+     "u": "https://nlab.itmedia.co.jp/fav/articles/4165441"
+    }
+   ],
+   "score": 70,
+   "momentum": 1,
    "new": false,
    "rising": false
   },
@@ -591,7 +607,7 @@
    ],
    "price": 1990,
    "promo": 1990,
-   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491268/item/jpgoods_08_491268_3x4.jpg",
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/491268/item/jpgoods_19_491268_3x4.jpg",
    "url": "https://www.uniqlo.com/jp/ja/products/E491268-000/00?colorDisplayCode=08",
    "rating": 4.3,
    "reviews": 369,
