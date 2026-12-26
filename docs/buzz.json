@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T12:48:55.781539+09:00",
+ "updated_at": "2026-12-26T21:12:30.991950+09:00",
  "criteria": {
   "title": "BuZZの判断基準",
   "points": [
@@ -20,7 +20,51 @@
  ],
  "source": "Yahoo!リアルタイム検索（X）",
  "tracked": 60,
- "rising": [],
+ "rising": [
+  {
+   "key": "ユニクロ:キッズダウン",
+   "brand": "ユニクロ",
+   "name": "キッズダウン",
+   "official_name": "",
+   "genders": [
+    "キッズ"
+   ],
+   "image": "",
+   "url": "",
+   "price": null,
+   "promo": null,
+   "search_url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%A6%E3%83%8B%E3%82%AF%E3%83%AD+%E3%82%AD%E3%83%83%E3%82%BA%E3%83%80%E3%82%A6%E3%83%B3&ei=UTF-8&md=h",
+   "daily": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2,
+    0,
+    1
+   ],
+   "top_reactions": 70,
+   "capped": false,
+   "recent_posts": 3,
+   "recent_reactions": 0,
+   "growth": 1.83,
+   "rising_score": 110,
+   "is_rising": true,
+   "covered_days": 14,
+   "active_days": 8,
+   "posts_per_day": 0.6,
+   "reactions_per_day": 6,
+   "steady_score": 258,
+   "is_steady": false
+  }
+ ],
  "steady": [
   {
    "key": "ユニクロ:パフテック",
@@ -50,20 +94,20 @@
     14,
     10,
     69,
-    31
+    69
    ],
-   "top_reactions": 2,
+   "top_reactions": 0,
    "capped": true,
-   "recent_posts": 110,
+   "recent_posts": 148,
    "recent_reactions": 108,
-   "growth": 2.47,
-   "rising_score": 5711,
+   "growth": 3.33,
+   "rising_score": 10214,
    "is_rising": false,
    "covered_days": 14,
    "active_days": 14,
-   "posts_per_day": 19.5,
+   "posts_per_day": 22.2,
    "reactions_per_day": 78,
-   "steady_score": 6554,
+   "steady_score": 7314,
    "is_steady": true
   },
   {
@@ -93,21 +137,21 @@
     1,
     0,
     1,
-    0,
+    1,
     1
    ],
    "top_reactions": 2143,
    "capped": false,
-   "recent_posts": 2,
+   "recent_posts": 3,
    "recent_reactions": 4,
-   "growth": 0.52,
-   "rising_score": 23,
+   "growth": 0.79,
+   "rising_score": 50,
    "is_rising": false,
    "covered_days": 14,
-   "active_days": 10,
-   "posts_per_day": 1.1,
+   "active_days": 11,
+   "posts_per_day": 1.2,
    "reactions_per_day": 226,
-   "steady_score": 3477,
+   "steady_score": 3497,
    "is_steady": true
   },
   {

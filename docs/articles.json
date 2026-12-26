@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T12:43:53.879387+09:00",
+ "updated_at": "2026-12-26T21:04:25.387604+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -50,25 +50,21 @@
   "Enduins",
   "Essential Japan",
   "Excite エキサイト",
-  "Fashion Times UK",
   "Fashion United",
   "FashionNetwork - The World's Fashion Business News",
   "FashionNetwork France",
   "Fashionsnap.com",
   "Fast Company",
   "Fast Retailing Co",
-  "FlipItMoney",
   "Forbes",
   "FullCleared",
   "GGRecon",
   "GMA Network",
   "GoNintendo",
-  "Good Housekeeping",
   "GoodsPress Web",
   "Grazia Singapore",
   "HOME広島ホームテレビ",
   "Howl.Link",
-  "Hypebae",
   "Hypebeast",
   "ITmedia",
   "Insider Media Ltd",
@@ -80,7 +76,6 @@
   "Kids Well-being",
   "Korea JoongAng Daily",
   "Kstyle",
-  "L'Officiel Philippines",
   "LASISA",
   "LIMO | くらしとお金の経済メディア",
   "Lifestyle Asia Hong Kong",
@@ -95,15 +90,12 @@
   "Miami Herald",
   "Modaes",
   "Modern Notoriety",
-  "Moneycontrol.com",
   "MySA",
   "National Retail Federation | NRF",
   "NewsBreak: Local News & Alerts",
-  "NewsBytes",
   "Newswav",
   "Nintendo DREAM WEB",
   "Nintendo Life",
-  "Options, The Edge",
   "OregonLive.com",
   "Oui Speak Fashion",
   "Oui Speak Fashion (OSF)",
@@ -164,7 +156,6 @@
   "Wisevoter",
   "Women Love Tech",
   "Yahoo",
-  "Yahoo Life UK",
   "Yahoo!ニュース",
   "Your Oregon News",
   "fashion headline",
@@ -229,47 +220,59 @@
   "매일경제",
   "파이낸셜뉴스"
  ],
- "count": 396,
- "detail_count": 228,
+ "count": 384,
+ "detail_count": 220,
  "digest": {
-  "headline": "ファーストリテイリングが新卒初任給を40万円に引き上げ",
+  "headline": "ファストリ初任給引き上げ発表や熊本限定コラボが話題",
   "points": [
    {
-    "text": "ファーストリテイリングは、国内の新卒社員の初任給をこれまでの37万円から40万円に引き上げることを発表した。",
+    "text": "ファーストリテイリングは優秀な人材獲得に向け新卒社員や幹部候補の初任給を40万円に引き上げる方針を発表した。",
     "ids": [
-     "398b94d41f75ce6d"
-    ]
-   },
-   {
-    "text": "ユニクロやジーユーなどを展開するグループ幹部候補の初任給引き上げは3年連続となり、人材の確保や成長環境の充実に向けた取り組みを進める。",
-    "ids": [
+     "398b94d41f75ce6d",
+     "f44f7462bb58dca3",
      "bb31010465c298ca"
     ]
    },
    {
-    "text": "ファーストリテイリングの柳井正会長兼社長が、世界の中で存在感を失いつつある日本企業に対して持論を展開した。",
+    "text": "柳井正会長兼社長は世界で存在感を失いつつある日本企業に警鐘を鳴らし、世界で競うために本気で取り組む姿勢を求めた。",
     "ids": [
      "a85dc4ca8ba2bc66"
     ]
    },
    {
-    "text": "ユニクロは、「ONE PIECE 熊本復興プロジェクト」とコラボレーションしたTシャツを熊本県内の9店舗限定で発売する。",
+    "text": "ユニクロは熊本県内9店舗限定でONE PIECE熊本復興コラボTシャツを発売し復興支援を行う。",
     "ids": [
      "8264c47b86a258e9"
     ]
    },
    {
-    "text": "ユニクロ パフテックはXで3日に110件投稿された。",
+    "text": "SNSではユニクロ パフテックが話題を集めており、Xで3日に148件投稿された。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-23T12:49:11.891755+09:00",
-  "generated_at": "2026-12-26T12:49:16.231841+09:00",
+  "from": "2026-12-23T21:12:47.014220+09:00",
+  "generated_at": "2026-12-26T21:13:04.237368+09:00",
   "article_count": 24,
-  "sig": "5d9f4dd42ac7"
+  "sig": "e59623f5ecbf"
  },
  "items": [
+  {
+   "id": "e28d0d08fec4bdde",
+   "url": "https://www.wwdjapan.com/articles/2584153",
+   "title_original": "「ユニクロ」×「セオリー」のダウンや「ドクターマーチン」の未年を祝う新作など！ 来週発売のファッションアイテム6選【12/28〜1/3】",
+   "source": "WWDJAPAN",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-26T09:02:01+00:00",
+   "title_ja": "ユニクロとセオリーのコラボダウンなど注目新作が来週発売へ",
+   "summary_ja": "ユニクロとセオリーのコラボレーションによるダウンアイテムをはじめとする注目のファッション新作が、年末年始の期間に発売されます。来週発売される話題のアイテムの一つとして紹介されています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "4b3e0a736de7e400",
    "url": "https://dmksnowboard.com/uniqlo-support-ayumu-hirano-2026",
@@ -300,7 +303,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 5,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "4b4c075f55fca01d",
@@ -652,7 +655,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 5,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "754945a7a39c7269",
@@ -668,7 +671,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 5,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "d999c5f6bce6370a",
@@ -6395,214 +6398,6 @@
    "summary_ja": "ファーストリテイリングが実施するグローバル経営者育成プログラムに関する情報が公開されました。東京を舞台に参加者を募る取り組みが行われています。",
    "category": "海外展開",
    "brand": "グループ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "a91b2a9b671da082",
-   "url": "https://www.tipranks.com/news/company-announcements/fast-retailing-board-resolves-to-issue-stock-based-compensation-options",
-   "title_original": "Fast Retailing Board Resolves to Issue Stock-Based Compensation Options",
-   "source": "TipRanks",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T11:14:10+00:00",
-   "title_ja": "ファーストリテイリング、株式報酬型ストックオプション発行へ",
-   "summary_ja": "ファーストリテイリングの取締役会は、株式報酬としてストックオプションを発行することを決議しました。企業としての役員報酬制度に関する動きです。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "b6aebf0b8b7cedd6",
-   "url": "https://news.yahoo.co.jp/articles/0051cfb2e4bd995db8cac1066cf1579fa8811bd9",
-   "title_original": "【ユニクロ】フリース“再ブーム”の波に乗る！「レディースだと丈が足りない…」再販要望殺到のアイテムが11月30日ついに復活",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261126-00015000-lasisa-000-3-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-26T11:02:00+00:00",
-   "title_ja": "ユニクロ、再販要望が殺到したフリースアイテムを11月30日に復活",
-   "summary_ja": "フリースブームの波に乗り、丈の足りなさから再販の要望が多数寄せられていたユニクロの人気レディースフリースアイテムが、11月30日に待望の復活を果たします。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "1a1e3909f49e9661",
-   "url": "https://lasisa.net/post/172519",
-   "title_original": "【ユニクロ】メンズの「ファーリーフリース」が11月30日に待望の復活！再販要望殺到の\"理由\"とは",
-   "source": "LASISA",
-   "image": "https://lasisa.net/wp-content/uploads/2027/11/20261126_uniqlo_men_furry_fleece_fullzip_jacket_01.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-26T10:30:00+00:00",
-   "title_ja": "ユニクロ、メンズ「ファーリーフリース」を11月30日再販",
-   "summary_ja": "多くの再販要望が寄せられていたユニクロのメンズ「ファーリーフリース」が、11月30日に待望の復活を果たします。高い人気を誇る定番アウターの再登場に注目が集まっています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "14435a632384c1a6",
-   "url": "https://hypebae.com/2026/11/cecilie-bahnsen-uniqlo-collaboration-collection-fleece-kidswear-where-to-buy",
-   "title_original": "Cecilie Bahnsen Talks Femininity, Fleece and Her Latest UNIQLO Collaboration",
-   "source": "Hypebae",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fbae.hypebeast.com%2Ffiles%2F2026%2F11%2F25%2FTW-SIZE-74.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T10:22:40+00:00",
-   "title_ja": "セシリー・バンセンがユニクロとのコラボを語る",
-   "summary_ja": "デザイナーのセシリー・バンセンが、ユニクロとの最新コレクションにおけるフリースやフェミニンなデザインの魅力について語りました。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "6e7a5c9fda399413",
-   "url": "https://news.yahoo.co.jp/articles/aa465a377ed334eb3e077075df55d763799c2856/images/000",
-   "title_original": "【きょう深夜まで】ユニクロ「感謝祭」、店舗営業後も“オンライン”購入可 (オリコン)",
-   "source": "Yahoo!ニュース",
-   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26iq1MIym8YnDyRvKq2nXJSkFzONdo8pVntXnm0B2l_yJ275wwxyiTluoRMf_pl9i4IFBYCgUdOdA3ekIJ6Yle3OgMmWaEtiXpuJR5J6cKo9I",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-26T10:10:00+00:00",
-   "title_ja": "ユニクロ「感謝祭」、店舗営業終了後もオンラインで購入可能",
-   "summary_ja": "開催中のユニクロ「感謝祭」は、実店舗の営業が終了した深夜でもオンラインストアを通じて購入することができます。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "5301af46350501bb",
-   "url": "https://uk.style.yahoo.com/second-uniqlo-x-cecilie-bahnsen-095328927.html",
-   "title_original": "The Second Uniqlo x Cecilie Bahnsen Collection Is Here – 9 Cold Weather Essentials To Shop First",
-   "source": "Yahoo Life UK",
-   "image": "https://s.yimg.com/lo/mysterio/api/5e9d9f9419c4107c02a4bf75e1c1a842b039f8b83b06176f06ba7575e92ed988/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgrazia_490%2F5e0b71a76c7cfabbe59edb4b8d5ceab7.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T09:53:28+00:00",
-   "title_ja": "ユニクロとセシリー・バンセンの第2弾が登場",
-   "summary_ja": "ユニクロとセシリー・バンセンによる第2弾コレクションが発売され、寒い季節に活躍する注目の9アイテムが展開されています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "6700535c90592a72",
-   "url": "https://www.lofficielph.com/fashion/uniqlo-winter-essentials-travel-guide-tokyo-promo",
-   "title_original": "UNIQLO Makes Winter Travelling More Enticing with New Guide and Shop & Win Promo",
-   "source": "L'Officiel Philippines",
-   "image": "https://www.datocms-assets.com/42755/1795648887-kv-pc.avif?auto=format&fit=max&w=1200",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T08:44:38+00:00",
-   "title_ja": "ユニクロ、冬の旅行を彩る新ガイドとキャンペーンを発表",
-   "summary_ja": "ユニクロが冬の旅行をより魅力的にするトラベルガイドの公開と、ショッピングが楽しめるプレゼントキャンペーンを実施します。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "6a63638b747af4a2",
-   "url": "https://flipit.money/flips/uniqlo-targets-growth-in-india-as-demand-for-functional-clothing-rises",
-   "title_original": "Uniqlo targets growth in India as demand for functional clothing rises",
-   "source": "FlipItMoney",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T08:10:08+00:00",
-   "title_ja": "ユニクロ、機能性衣料の需要が高まるインドで成長へ",
-   "summary_ja": "機能性衣料へのニーズが拡大しているインド市場において、さらなる事業成長を目指す方針を掲げています。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "9b861dfb861f4b54",
-   "url": "https://www.newsbytesapp.com/news/business/uniqlo-india-targets-40-sales-jump-kenji-inoue-says/tldr",
-   "title_original": "Uniqlo India targets 40% sales jump, Kenji Inoue says",
-   "source": "NewsBytes",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T08:09:15+00:00",
-   "title_ja": "インドユニクロ、売上高40％増を目指す方針",
-   "summary_ja": "インド事業を統括する井上康司氏が、売上高の大幅な伸びを目標に掲げて事業拡大に注力する方針を示しています。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "9f18481b66451b87",
-   "url": "https://www.moneycontrol.com/news/business/uniqlo-eyes-growth-boost-in-india-as-more-consumers-bet-on-functional-clothing-14089535.html",
-   "title_original": "Uniqlo eyes growth boost in India as more consumers bet on functional clothing",
-   "source": "Moneycontrol.com",
-   "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261126075422_Kenji-Inoue.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T07:56:50+00:00",
-   "title_ja": "インド市場で高まる機能性衣料の需要と成長戦略",
-   "summary_ja": "ユニクロがインド市場において機能性衣料への支持を背景に、さらなる成長と事業拡大を目指す動きが注目されています。現地での認知度向上と需要取り込みを図ります。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "4ae0d04a5336edfc",
-   "url": "https://www.goodhousekeeping.com/uk/fashion/style-advice/a74532861/uniqlo-cecilie-bahnsen-collab-fleece",
-   "title_original": "Cosy fleeces get a pretty makeover in Uniqlo’s new designer collab – and there are matching accessories, too",
-   "source": "Good Housekeeping",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/ecbe8dc8-6395-4640-bcd9-57084508783b.jpg?crop=1.00xw:0.755xh;0,0.202xh&resize=1200:*",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T07:00:04+00:00",
-   "title_ja": "ユニクロの新作デザイナーコラボから登場したフリース",
-   "summary_ja": "ユニクロの新しいデザイナーコラボレーションから、フェミニンな魅力を持つフリースと、揃えて使えるアクセサリーが登場しています。冬の防寒着に新しい選択肢を提供します。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "dd9a9f4164cc6176",
-   "url": "https://www.fashiontimes.co.uk/uniqlo-cecilie-bahnsen-aw26-uk-collection-1768551",
-   "title_original": "Uniqlo X Cecilie Bahnsen Brings Romantic Silhouettes for Winter With Soft Knits and Sculptural Silhouettes",
-   "source": "Fashion Times UK",
-   "image": "https://d.fashiontimes.co.uk/en/full/1787006/uniqlo-x-cecilie-bahnsen.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T06:31:59+00:00",
-   "title_ja": "ユニクロとセシリー・バンセンの冬の新作コレクション",
-   "summary_ja": "ユニクロとセシリー・バンセンによるコラボレーションが、冬に向けた柔らかなニットや立体的なロマンチックなシルエットのアイテムを展開しています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "ab1f0474aed0ce57",
-   "url": "https://www.optionstheedge.com/topic/style/uniqlos-peace-all-campaign-turns-humble-t-shirt-instrument-change",
-   "title_original": "Uniqlo's Peace for All campaign turns the humble T-shirt into an instrument for change",
-   "source": "Options, The Edge",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T04:19:51+00:00",
-   "title_ja": "ユニクロの「PEACE FOR ALL」チャリティTシャツ",
-   "summary_ja": "ユニクロが展開するチャリティTシャツプロジェクト「PEACE FOR ALL」について、日常のTシャツを通じた社会貢献の取り組みとして報じられています。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
   }
