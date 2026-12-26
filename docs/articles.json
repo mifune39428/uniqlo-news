@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T21:04:25.387604+09:00",
+ "updated_at": "2026-12-27T06:11:26.149160+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -23,7 +23,6 @@
   "AFR",
   "ALBA Net",
   "AOL.com",
-  "Academia Mag",
   "AdverTimes.（アドタイ） by 宣伝会議",
   "AnimeMojo.com",
   "AppBank",
@@ -37,7 +36,6 @@
   "Bilyonaryo Business",
   "Bloomberg",
   "BusinessLine",
-  "BusinessMirror",
   "CBS News",
   "Chain Store Age",
   "Chosunbiz",
@@ -188,7 +186,6 @@
   "ムーミン公式サイト | Moomin Official Website",
   "ヨムーノ",
   "リアルエコノミー",
-  "中日新聞Web",
   "京都新聞デジタル",
   "企業家倶楽部",
   "信濃毎日新聞デジタル",
@@ -220,41 +217,49 @@
   "매일경제",
   "파이낸셜뉴스"
  ],
- "count": 384,
- "detail_count": 220,
+ "count": 379,
+ "detail_count": 216,
  "digest": {
-  "headline": "ファストリ初任給引き上げ発表や熊本限定コラボが話題",
+  "headline": "ファーストリテイリング、初任給40万円への引き上げを発表",
   "points": [
    {
-    "text": "ファーストリテイリングは優秀な人材獲得に向け新卒社員や幹部候補の初任給を40万円に引き上げる方針を発表した。",
+    "text": "ファーストリテイリングは、国内の新卒社員やリーダー候補の初任給を40万円に引き上げる方針を発表した。",
     "ids": [
+     "4b4c075f55fca01d",
      "398b94d41f75ce6d",
-     "f44f7462bb58dca3",
-     "bb31010465c298ca"
+     "f44f7462bb58dca3"
     ]
    },
    {
-    "text": "柳井正会長兼社長は世界で存在感を失いつつある日本企業に警鐘を鳴らし、世界で競うために本気で取り組む姿勢を求めた。",
+    "text": "3年連続での賃上げ実施となり、優秀なグローバル人材の獲得競争力をさらに高めていく狙いがある。",
+    "ids": [
+     "f44f7462bb58dca3",
+     "bb31010465c298ca",
+     "136e7bbcbf16b0ca"
+    ]
+   },
+   {
+    "text": "柳井正会長兼社長が世界の中で存在感を失いつつある日本企業に対して持論を展開した。",
     "ids": [
      "a85dc4ca8ba2bc66"
     ]
    },
    {
-    "text": "ユニクロは熊本県内9店舗限定でONE PIECE熊本復興コラボTシャツを発売し復興支援を行う。",
+    "text": "ユニクロはONE PIECE 熊本復興プロジェクトとコラボレーションしたTシャツを熊本県内の9店舗限定で発売した。",
     "ids": [
      "8264c47b86a258e9"
     ]
    },
    {
-    "text": "SNSではユニクロ パフテックが話題を集めており、Xで3日に148件投稿された。",
+    "text": "ユニクロ 50足ソックスはXで15件投稿された。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-23T21:12:47.014220+09:00",
-  "generated_at": "2026-12-26T21:13:04.237368+09:00",
+  "from": "2026-12-24T06:16:33.319732+09:00",
+  "generated_at": "2026-12-27T06:16:34.822712+09:00",
   "article_count": 24,
-  "sig": "e59623f5ecbf"
+  "sig": "74263b456b19"
  },
  "items": [
   {
@@ -271,7 +276,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "4b3e0a736de7e400",
@@ -656,6 +661,22 @@
    "brand": "グループ",
    "importance": 5,
    "detail_tries": 2
+  },
+  {
+   "id": "7fd33a3fa908286d",
+   "url": "https://news.yahoo.co.jp/articles/4b81dd98dd5254fdde35d3463fdd64228b61e180/images/000",
+   "title_original": "ファストリ初任給40万円 リーダー候補、来年3月 (共同通信)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ41DYRffPcRoou_X1sBtCs45jxVoS5IC2z8znUFNd4YeilrqWQLycqhGFst28eDrQNEnJTbocouD6hBrPrAOi_ELpGen755T1stliw-T7AFzJ",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T01:52:38+00:00",
+   "title_ja": "ファストリが初任給40万円へ、リーダー候補対象",
+   "summary_ja": "ファーストリテイリングは、来年3月以降に入社するリーダー候補の社員を対象に、初任給を40万円に引き上げる方針を明らかにした。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
+   "detail_tries": 1
   },
   {
    "id": "754945a7a39c7269",
@@ -6304,102 +6325,6 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "7f4e690f978261f6",
-   "url": "https://www.chunichi.co.jp/article/1345509",
-   "title_original": "難民支援に子ども服9003着 名張市の英心高桔梗が丘校生、1カ月で集める",
-   "source": "中日新聞Web",
-   "image": "https://static.chunichi.co.jp/image/article/size1/0/b/2/2/0b22d3d0642e74a4ff0a4d52d99461f2_1.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-26T20:05:00+00:00",
-   "title_ja": "名張市の高校生が難民支援へ子ども服9003着を集める",
-   "summary_ja": "名張市の英心高校桔梗が丘校の生徒たちが、1カ月間で子ども服9003着を回収。ファーストリテイリングが実施する難民支援のリサイクル活動に協力しました。",
-   "category": "サステナビリティ",
-   "brand": "グループ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "91ad0e142950154b",
-   "url": "https://www.oricon.co.jp/news/2494303/full",
-   "title_original": "【きょうから第2弾】ジーユー×「ちいかわ」、ルームウェア販売へ テーマは“さむ～い雪の日も楽しもう!”",
-   "source": "オリコンニュース",
-   "image": "https://contents.oricon.co.jp/upimg/news/2495000/2494303/20261119_154037_p_o_39848315.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-26T20:05:00+00:00",
-   "title_ja": "ジーユー×「ちいかわ」コラボ第2弾が本日発売！冬のルームウェアが登場",
-   "summary_ja": "ジーユーと人気キャラクター「ちいかわ」のコラボレーション第2弾が本日より発売された。寒い冬の雪の日を楽しむことをテーマに、温かいルームウェアなどのアイテムを展開する。",
-   "category": "新商品・コラボ",
-   "brand": "GU",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "39f1469c6ea596ba",
-   "url": "https://in.apparelresources.com/business-news/retail/uniqlo-india-builds-local-sourcing-base-eyes-30-target-fdi-norms",
-   "title_original": "UNIQLO India Builds Local Sourcing Base, Eyes 30% Target Under FDI Norms",
-   "source": "Apparel Resources",
-   "image": "https://in.apparelresources.com/wp-content/uploads/sites/3/2026/11/UNIQLO-India-Builds-Local-Sourcing-Base-Eyes-30-Target-Under-FDI-Norms-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T18:10:43+00:00",
-   "title_ja": "ユニクロインド、現地調達比率の引き上げへ前進",
-   "summary_ja": "ユニクロのインド事業において、国内での調達基盤の強化が進められています。海外直接投資の規制ルールに基づき、一定の調達割合の達成を目指しています。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "74b2d7db2bbdb122",
-   "url": "https://www.lionheartv.net/2026/11/uniqlos-holiday-celebrations-present-the-gifts-that-bring-us-together",
-   "title_original": "UNIQLO’s Holiday Celebrations Present the Gifts that Bring Us Together",
-   "source": "LionhearTV",
-   "image": "https://www.lionheartv.net/wp-content/uploads/2026/11/UNIQLOs-Holiday-Celebrations-P-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T17:55:07+00:00",
-   "title_ja": "ユニクロ、ホリデーシーズンのギフト提案キャンペーン",
-   "summary_ja": "ユニクロは、大切な人との絆を深めるホリデーシーズンのギフトに最適なアイテムを紹介するキャンペーンを展開しています。心温まる贈り物を通じて、人々を繋ぐ特別な企画を提案します。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "fdb91bc76bd35b58",
-   "url": "https://businessmirror.com.ph/2026/11/27/uniqlo-brings-more-ways-to-say-thank-you-with-sm-nuvali-store-opening-on-november-27",
-   "title_original": "UNIQLO brings more ways to say Thank You with SM Nuvali store opening on November 27",
-   "source": "BusinessMirror",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T16:00:00+00:00",
-   "title_ja": "フィリピンに新店舗、SMヌバリ店がオープン",
-   "summary_ja": "ユニクロがSMヌバリ店を11月27日にオープンし、感謝を伝えるための多彩なショッピング体験を提供します。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "667baeaa3b1628bb",
-   "url": "https://academiamag.com/student-guide/uniqlo-global-management-program-2027",
-   "title_original": "Fully-Funded UNIQLO Global Management Program 2027, Tokyo",
-   "source": "Academia Mag",
-   "image": "https://academiamag.com/wp-content/uploads/2026/11/UNIQLO-Global-Management-Program-2027.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T14:06:50+00:00",
-   "title_ja": "東京で開催されるユニクロのグローバル研修プログラム",
-   "summary_ja": "ファーストリテイリングが実施するグローバル経営者育成プログラムに関する情報が公開されました。東京を舞台に参加者を募る取り組みが行われています。",
-   "category": "海外展開",
-   "brand": "グループ",
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
