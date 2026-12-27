@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T12:17:27.446468+09:00",
+ "updated_at": "2026-12-27T21:18:09.062129+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -214,51 +214,140 @@
   "매일경제",
   "파이낸셜뉴스"
  ],
- "count": 375,
- "detail_count": 213,
+ "count": 380,
+ "detail_count": 218,
  "digest": {
-  "headline": "ファーストリテイリング、初任給40万円への引き上げを発表",
+  "headline": "ファーストリテイリングが初任給40万円への引き上げを発表、集英社100周年UTな",
   "points": [
    {
-    "text": "ファーストリテイリングは、国内の新卒社員やリーダー候補の初任給を40万円に引き上げる方針を発表した。",
+    "text": "ファーストリテイリングは、優秀なグローバル人材の獲得や待遇改善のため、国内の新卒社員やリーダー候補の初任給を40万円に引き上げる方針を明らかにした。",
     "ids": [
-     "4b4c075f55fca01d",
+     "76176a1765480ac5",
      "398b94d41f75ce6d",
-     "f44f7462bb58dca3"
+     "7fd33a3fa908286d"
     ]
    },
    {
-    "text": "3年連続での賃上げ実施となり、優秀なグローバル人材の獲得競争力をさらに高めていく狙いがある。",
+    "text": "ユニクロは、集英社の創業100周年を記念した「集英社100周年UT」第1弾の2027年発売を発表し、『ハイキュー!!』などの人気漫画8作品をフィーチャーする。",
     "ids": [
-     "f44f7462bb58dca3",
-     "bb31010465c298ca",
-     "136e7bbcbf16b0ca"
+     "91dfc8b58cd1cf8d",
+     "3802a846df94bd63"
     ]
    },
    {
-    "text": "柳井正会長兼社長が世界の中で存在感を失いつつある日本企業に対して持論を展開した。",
+    "text": "原作者の尾田栄一郎氏が熊本をテーマに描き下ろした麦わらの一味のイラストを使用した、「ONE PIECE」との新たなコラボTシャツが発表された。",
     "ids": [
-     "a85dc4ca8ba2bc66"
+     "1e67403ad97bd2f0"
     ]
    },
    {
-    "text": "ユニクロはONE PIECE 熊本復興プロジェクトとコラボレーションしたTシャツを熊本県内の9店舗限定で発売した。",
-    "ids": [
-     "8264c47b86a258e9"
-    ]
-   },
-   {
-    "text": "ユニクロ 50足ソックスはXで15件投稿された。",
+    "text": "ユニクロの「50足ソックス」がSNSで話題を集め、Xで3日に16件の投稿が確認されている。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-24T06:16:33.319732+09:00",
-  "generated_at": "2026-12-27T06:16:34.822712+09:00",
+  "from": "2026-12-24T21:31:15.386523+09:00",
+  "generated_at": "2026-12-27T21:31:18.012338+09:00",
   "article_count": 24,
-  "sig": "74263b456b19"
+  "sig": "80b2c54ff0e3"
  },
  "items": [
+  {
+   "id": "91dfc8b58cd1cf8d",
+   "url": "https://news.yahoo.co.jp/articles/91016124dfc886d16a06a8a8806c2237bdf00464",
+   "title_original": "ユニクロの「集英社100周年UT」2027年 第1弾に注目！「カグラバチ」「ハイキュー!!」など人気の8作品（インサイド）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000023-isd-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-27T09:30:02+00:00",
+   "title_ja": "ユニクロの集英社100周年記念「UT」第1弾が2027年発売",
+   "summary_ja": "ユニクロは、集英社の創業100周年を記念したグラフィックTシャツ「UT」コレクションの2027年第1弾を展開する。「カグラバチ」や「ハイキュー!!」を含む人気漫画8作品をフィーチャーしたラインナップとなる。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "3802a846df94bd63",
+   "url": "https://s.inside-games.jp/article/img/2026/12/27/193420/1822439.html",
+   "title_original": "ユニクロの「集英社100周年UT」2027年 第1弾に注目！「カグラバチ」「ハイキュー!!」など人気の8作品 6枚目の写真・画像",
+   "source": "インサイド",
+   "image": "https://www.inside-games.jp/imgs/p/qCesLc4C5kgKEmOgg5jIu28IuwZxBQQDAgEA/1822439.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-27T09:30:02+00:00",
+   "title_ja": "ユニクロが2027年に「集英社100周年UT」第1弾を発売 『ハイキュー!!』など人気作が登場",
+   "summary_ja": "ユニクロは集英社創業100周年を記念したTシャツコレクション「集英社100周年UT」の第1弾を2027年に発売する。『カグラバチ』や『ハイキュー!!』といった人気漫画の8作品を題材にしたラインナップが展開される予定だ。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "643441ce545a147f",
+   "url": "https://www.mk.co.kr/jp/business/12243764",
+   "title_original": "韓国人は「回り回ってまたユニクロ」…トップテン・ムシンサ、海外に照準",
+   "source": "매일경제",
+   "image": "https://pimg.mk.co.kr/news/cms/202612/27/news-p.v1.20261227.8f57773327674340b8355dff13c3ba6f_R.png",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-27T09:02:22+00:00",
+   "title_ja": "韓国市場でユニクロ人気が再燃 現地アパレルブランドは海外進出を加速",
+   "summary_ja": "韓国の衣料品市場でユニクロへ回帰する消費者が増えている。現地ブランドのトップテンやムシンサは国内での競争激化を受け、海外市場への進出を強める動きを見せている。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "27a0f63f633a78d6",
+   "url": "https://www.mk.co.kr/en/business/12243764",
+   "title_original": "Koreans: “After All That, It’s Uniqlo Again” ... TOPTEN10 and Musinsa Look Overseas",
+   "source": "매일경제",
+   "image": "https://pimg.mk.co.kr/news/cms/202612/27/news-p.v1.20261227.8f57773327674340b8355dff13c3ba6f_R.png",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-27T09:02:22+00:00",
+   "title_ja": "韓国でユニクロ人気が再び高まる トップテンやムシンサなど現地競合は海外市場へ",
+   "summary_ja": "韓国市場において消費者が再びユニクロを選ぶ傾向が強まっている。これを受け、現地のアパレルブランドであるトップテンやムシンサなどは、国内競争を避けて海外展開へと舵を切っている。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "1e67403ad97bd2f0",
+   "url": "https://hypebeast.com/2026/12/one-piece-uniqlo-collaboration-collection-release-info",
+   "title_original": "Eiichiro Oda Sends the Straw Hats to Kumamoto for New 'ONE PIECE' x UNIQLO T-Shirts",
+   "source": "Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fone-piece-uniqlo-collaboration-collection-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-27T04:30:34+00:00",
+   "title_ja": "ユニクロが尾田栄一郎のイラストを使用した「ONE PIECE」熊本Tシャツを発表",
+   "summary_ja": "ユニクロから漫画「ONE PIECE」との新たなコラボTシャツが登場します。原作者の尾田栄一郎氏が熊本をテーマに描き下ろした麦わらの一味のイラストが落とし込まれています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "76176a1765480ac5",
+   "url": "https://en.sedaily.com/world/2026/12/26/uniqlo-owner-raises-starting-pay-8-percent-to-400000-yen-a",
+   "title_original": "Uniqlo Owner Raises Starting Pay 8% to 400,000 Yen a Month",
+   "source": "Seoul Economic Daily",
+   "image": "https://wimg.sedaily.com/news/cms/2026/12/26/news-p.v1.20261226.c6f5d2f0d4594901bf11bd96413be338_P1.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-26T13:14:14+00:00",
+   "title_ja": "ユニクロの親会社、新卒初任給を8%引き上げ月給40万円に",
+   "summary_ja": "ファーストリテイリングが新卒採用の初任給を引き上げ、月額40万円に設定したことが報じられました。優秀な人材の確保を目指します。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
+   "has_detail": true
+  },
   {
    "id": "e28d0d08fec4bdde",
    "url": "https://www.wwdjapan.com/articles/2584153",
@@ -6241,22 +6330,6 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "4f40f4abecc941ec",
-   "url": "https://www.nikkei.com/nkd/disclosure/ednr/20261127S100ZJIE",
-   "title_original": "ファーストリテイリング[9983]：内部統制報告書－第65期(2025/09/01－2026/08/31) (有価証券報告書) ：日経会社情報DIGITAL",
-   "source": "日本経済新聞",
-   "image": "https://www.nikkei.com/nkd/disclosure/ednr/20261127S100ZJIE/thumbnail/?ttype=ogp",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-27T08:58:28+00:00",
-   "title_ja": "ファーストリテイリングが第65期内部統制報告書を提出",
-   "summary_ja": "ファーストリテイリングは、2025年9月1日から2026年8月31日までの第65期事業年度に関する内部統制報告書を提出した。自社の財務報告に係る内部統制の有効性を評価し、報告を行っている。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 1,
    "detail_tries": 2
   }
  ]
