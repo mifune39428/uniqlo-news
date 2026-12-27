@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T06:13:37.045997+09:00",
+ "updated_at": "2026-12-27T12:18:16.047305+09:00",
  "criteria": {
   "title": "レビュー人気の判断基準",
   "formula": "点数 ＝ 直近7日のレビュー増加数 × 勢い ＋ 見出しに出た回数 × 5",
@@ -19,8 +19,8 @@
  ],
  "history_since": "2026-09-19",
  "history_days": 17,
- "catalog_size": 2978,
- "count": 46,
+ "catalog_size": 2995,
+ "count": 47,
  "items": [
   {
    "key": "UQ:E471601-000",
@@ -59,8 +59,8 @@
    "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/479525/item/jpgoods_09_479525_3x4.jpg",
    "url": "https://www.uniqlo.com/jp/ja/products/E479525-000/00?colorDisplayCode=09",
    "rating": 4.6,
-   "reviews": 2276,
-   "reviews7": 111,
+   "reviews": 2275,
+   "reviews7": 110,
    "capped": false,
    "prev7": 111,
    "mentions7": 1,
@@ -71,7 +71,7 @@
      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FdEctUnE1bVU3ak04V2pPRmlZZVMxOGVJTUtXYXBjTXRlTms0REU1emo1cER6Rml5NE9fNHR6cjZhS2ZndnNoLTdLdkRNZTBOajJRMTRTcDg1c2VDcmk0NjNKNA?oc=5"
     }
    ],
-   "score": 127,
+   "score": 126,
    "momentum": 1.1,
    "new": false,
    "rising": false
@@ -503,43 +503,26 @@
    "rising": false
   },
   {
-   "key": "UQ:E450195-000",
+   "key": "UQ:E469836-000",
    "rank": 19,
    "brand": "ユニクロ",
-   "name": "フリースジャケット",
+   "name": "ヒートテックレギンス/10分丈",
    "genders": [
-    "ウィメンズ",
-    "メンズ"
+    "ウィメンズ"
    ],
-   "price": 1990,
-   "promo": 1990,
-   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/450195/item/jpgoods_09_450195_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E450195-000/00?colorDisplayCode=09",
-   "rating": 4.4,
-   "reviews": 6542,
-   "reviews7": 46,
+   "price": 990,
+   "promo": 990,
+   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469836/item/goods_08_469836_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E469836-000/00?colorDisplayCode=08",
+   "rating": 4.5,
+   "reviews": 3669,
+   "reviews7": 63,
    "capped": false,
-   "prev7": 64,
-   "mentions7": 4,
-   "mention_titles": [
-    {
-     "t": "「ポカポカ暖かい」ユニクロの“1990円フリースジャケット”が好評「フワフワで幸せ」「ぬいぐるみと一緒にいるみたい」",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/7bda964648189fe8e7ee3b5bbaf86d67ac3354ba"
-    },
-    {
-     "t": "【値下げ】「これはホントに風を通さない」 ユニクロの防風フリースジャケットが好評 「だいぶ温かい」「ちゃんとアウター」",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/5d1b6289c9251ac1aaec20ca4f5c2f25d40db5a8"
-    },
-    {
-     "t": "【年末祭】「下は半袖でも寒くない」 ユニクロの“フリースジャケット“が2990円→1990円に！ 「我が家のネコに奪われました」「首元までぬくぬく」「職場で皆も愛用しています」（ねとらぼ）",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/9f1a64834df1c6ad071608cd4222db90950bd834"
-    }
-   ],
-   "score": 66,
-   "momentum": 1.01,
+   "prev7": 102,
+   "mentions7": 0,
+   "mention_titles": [],
+   "score": 65,
+   "momentum": 1.03,
    "new": false,
    "rising": false
   },
@@ -575,8 +558,49 @@
    "rising": false
   },
   {
-   "key": "UQ:E488760-000",
+   "key": "UQ:E450195-000",
    "rank": 21,
+   "brand": "ユニクロ",
+   "name": "フリースジャケット",
+   "genders": [
+    "ウィメンズ",
+    "メンズ"
+   ],
+   "price": 1990,
+   "promo": 1990,
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/450195/item/jpgoods_09_450195_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E450195-000/00?colorDisplayCode=09",
+   "rating": 4.4,
+   "reviews": 6542,
+   "reviews7": 46,
+   "capped": false,
+   "prev7": 64,
+   "mentions7": 3,
+   "mention_titles": [
+    {
+     "t": "「ポカポカ暖かい」ユニクロの“1990円フリースジャケット”が好評「フワフワで幸せ」「ぬいぐるみと一緒にいるみたい」",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/7bda964648189fe8e7ee3b5bbaf86d67ac3354ba"
+    },
+    {
+     "t": "【値下げ】「これはホントに風を通さない」 ユニクロの防風フリースジャケットが好評 「だいぶ温かい」「ちゃんとアウター」",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/5d1b6289c9251ac1aaec20ca4f5c2f25d40db5a8"
+    },
+    {
+     "t": "【年末祭】「下は半袖でも寒くない」 ユニクロの“フリースジャケット“が2990円→1990円に！ 「我が家のネコに奪われました」「首元までぬくぬく」「職場で皆も愛用しています」（ねとらぼ）",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/9f1a64834df1c6ad071608cd4222db90950bd834"
+    }
+   ],
+   "score": 61,
+   "momentum": 1.01,
+   "new": false,
+   "rising": false
+  },
+  {
+   "key": "UQ:E488760-000",
+   "rank": 22,
    "brand": "ユニクロ",
    "name": "ラムVネックカーディガン",
    "genders": [
@@ -612,7 +636,7 @@
   },
   {
    "key": "UQ:E478140-000",
-   "rank": 22,
+   "rank": 23,
    "brand": "ユニクロ",
    "name": "ボアスウェットパンツ",
    "genders": [
@@ -652,7 +676,7 @@
   },
   {
    "key": "GU:E361495-000",
-   "rank": 23,
+   "rank": 24,
    "brand": "GU",
    "name": "フラッフィーボストンバッグ",
    "genders": [
@@ -676,7 +700,7 @@
   },
   {
    "key": "GU:E361692-001",
-   "rank": 24,
+   "rank": 25,
    "brand": "GU",
    "name": "フラッフィーニットカーディガン Harry Potter",
    "genders": [
@@ -700,7 +724,7 @@
   },
   {
    "key": "GU:E361235-001",
-   "rank": 25,
+   "rank": 26,
    "brand": "GU",
    "name": "マシュマロフィールラウンジセット(長袖) Harry Potter",
    "genders": [
@@ -725,7 +749,7 @@
   },
   {
    "key": "UQ:E491700-000",
-   "rank": 26,
+   "rank": 27,
    "brand": "ユニクロ",
    "name": "エアリズム3Dマスク/2枚組",
    "genders": [
@@ -751,7 +775,7 @@
   },
   {
    "key": "GU:E360800-000",
-   "rank": 27,
+   "rank": 28,
    "brand": "GU",
    "name": "ボーダーオーバーサイズニットチュニック",
    "genders": [
@@ -775,7 +799,7 @@
   },
   {
    "key": "GU:E360868-000",
-   "rank": 28,
+   "rank": 29,
    "brand": "GU",
    "name": "フェイクムートンショートブーツ",
    "genders": [
@@ -799,7 +823,7 @@
   },
   {
    "key": "GU:E362721-000",
-   "rank": 29,
+   "rank": 30,
    "brand": "GU",
    "name": "カットソーラウンジセット(長袖＆ロングパンツ)",
    "genders": [
@@ -823,7 +847,7 @@
   },
   {
    "key": "GU:E360809-000",
-   "rank": 30,
+   "rank": 31,
    "brand": "GU",
    "name": "メランジVネックカーディガン",
    "genders": [
@@ -847,7 +871,7 @@
   },
   {
    "key": "GU:E360835-000",
-   "rank": 31,
+   "rank": 32,
    "brand": "GU",
    "name": "フラワージャカードオーバーサイズニットチュニック",
    "genders": [
@@ -871,7 +895,7 @@
   },
   {
    "key": "UQ:E488826-000",
-   "rank": 32,
+   "rank": 33,
    "brand": "ユニクロ",
    "name": "クルーネックT",
    "genders": [
@@ -911,7 +935,7 @@
   },
   {
    "key": "GU:E361035-000",
-   "rank": 33,
+   "rank": 34,
    "brand": "GU",
    "name": "コージーメルトン3Dバレルパンツ",
    "genders": [
@@ -935,7 +959,7 @@
   },
   {
    "key": "GU:E360547-000",
-   "rank": 34,
+   "rank": 35,
    "brand": "GU",
    "name": "パフィータッチニットオーバーサイズハイネックセーター",
    "genders": [
@@ -959,7 +983,7 @@
   },
   {
    "key": "GU:E361183-000",
-   "rank": 35,
+   "rank": 36,
    "brand": "GU",
    "name": "ウォームスーパーワイドユーティリティパンツ ENGINEERED GARMENTS",
    "genders": [
@@ -984,7 +1008,7 @@
   },
   {
    "key": "GU:E361463-000",
-   "rank": 36,
+   "rank": 37,
    "brand": "GU",
    "name": "パデッドスタンドチェックブルゾン",
    "genders": [
@@ -1009,7 +1033,7 @@
   },
   {
    "key": "UQ:E478634-000",
-   "rank": 37,
+   "rank": 38,
    "brand": "ユニクロ",
    "name": "超極暖ヒートテッククルーネックTシャツ",
    "genders": [
@@ -1033,7 +1057,7 @@
   },
   {
    "key": "GU:E361430-000",
-   "rank": 38,
+   "rank": 39,
    "brand": "GU",
    "name": "フラッフィーボアCPOジャケット(オーバーサイズフィット)",
    "genders": [
@@ -1058,7 +1082,7 @@
   },
   {
    "key": "UQ:E493115-000",
-   "rank": 39,
+   "rank": 40,
    "brand": "ユニクロ",
    "name": "腹巻きレギンス",
    "genders": [
@@ -1082,7 +1106,7 @@
   },
   {
    "key": "UQ:E490387-000",
-   "rank": 40,
+   "rank": 41,
    "brand": "ユニクロ",
    "name": "バレルパンツ",
    "genders": [
@@ -1122,7 +1146,7 @@
   },
   {
    "key": "UQ:E478123-000",
-   "rank": 41,
+   "rank": 42,
    "brand": "ユニクロ",
    "name": "パフテックウォッシャブルパーカ",
    "genders": [
@@ -1146,7 +1170,7 @@
   },
   {
    "key": "UQ:E478127-000",
-   "rank": 42,
+   "rank": 43,
    "brand": "ユニクロ",
    "name": "ウォームイージーパンツ",
    "genders": [
@@ -1170,7 +1194,7 @@
   },
   {
    "key": "UQ:E478628-000",
-   "rank": 43,
+   "rank": 44,
    "brand": "ユニクロ",
    "name": "極暖ヒートテックコットンクルーネックTシャツ",
    "genders": [
@@ -1194,7 +1218,7 @@
   },
   {
    "key": "UQ:E486624-000",
-   "rank": 44,
+   "rank": 45,
    "brand": "ユニクロ",
    "name": "ダウンパーカ",
    "genders": [
@@ -1229,7 +1253,7 @@
   },
   {
    "key": "UQ:E475389-000",
-   "rank": 45,
+   "rank": 46,
    "brand": "ユニクロ",
    "name": "ヒートテックUネックTシャツ/9分袖",
    "genders": [
@@ -1253,7 +1277,7 @@
   },
   {
    "key": "UQ:E486658-000",
-   "rank": 46,
+   "rank": 47,
    "brand": "ユニクロ",
    "name": "ソフトニットフリースクルーネックTシャツ",
    "genders": [

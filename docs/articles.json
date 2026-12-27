@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T06:11:26.149160+09:00",
+ "updated_at": "2026-12-27T12:17:27.446468+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -121,7 +121,6 @@
   "Smartkarma",
   "SoraNews24",
   "StyleDemocracy",
-  "Sugar & Cream",
   "Sustainable Japan",
   "TORSO JACK",
   "TRILL",
@@ -143,7 +142,6 @@
   "UOMO",
   "UP TO DATE",
   "UQライフ",
-  "Vietnam.vn",
   "Vogue Japan",
   "WSB-TV",
   "WWD",
@@ -205,7 +203,6 @@
   "物流ニュースのLNEWS",
   "玩具人 TOY PEOPLE",
   "産経ニュース",
-  "福島民友新聞社",
   "繊研新聞",
   "西日本新聞me",
   "訪日ラボ",
@@ -217,8 +214,8 @@
   "매일경제",
   "파이낸셜뉴스"
  ],
- "count": 379,
- "detail_count": 216,
+ "count": 375,
+ "detail_count": 213,
  "digest": {
   "headline": "ファーストリテイリング、初任給40万円への引き上げを発表",
   "points": [
@@ -443,7 +440,7 @@
    "url": "http://www.excite.co.jp/news/article/TBSNews_1509072720614408687",
    "title_original": "初任給を最大40万円まで引き上げ ユニクロなど展開のファーストリテイリングが発表 年収は約590万円→約640万円になる見込み",
    "source": "Excite エキサイト",
-   "image": "",
+   "image": "https://s.eximg.jp/exnews/feed/TBSNews/2e/TBSNews_1509072720614408687/TBSNews_1509072720614408687_1.jpg",
    "lang": "ja",
    "region": "jp",
    "published": "2026-12-25T06:11:46+00:00",
@@ -676,7 +673,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 5,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "754945a7a39c7269",
@@ -6260,70 +6257,6 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 1,
-   "detail_tries": 2
-  },
-  {
-   "id": "b840ec5775a8dcec",
-   "url": "https://sugarandcream.co/desalto-x-uniqlo-where-design-meets-everyday-life-desaltoxuniqlo-uniqlopiazzacordusio-francescorota-marckrusin-theunlimitedseating-miniclaysidetable-milan-piazzacordusio-onlinemagazine",
-   "title_original": "DESALTO X UNIQLO: WHERE DESIGN MEETS EVERYDAY LIFE",
-   "source": "Sugar & Cream",
-   "image": "https://sugarandcream.co/wp-content/uploads/2026/11/thumb-45-212x300.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-27T01:23:35+00:00",
-   "title_ja": "ユニクロがデザインと日常を融合する企画を展開",
-   "summary_ja": "デザルトとユニクロがコラボレーションし、デザインと日常生活の調和をテーマにした取り組みを行っています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "d620ac569561311d",
-   "url": "https://www.vietnam.vn/ja/thi-truong-viet-nam-trong-buc-tranh-tang-truong-toan-cau-cua-uniqlo",
-   "title_original": "ユニクロのグローバル成長戦略におけるベトナム市場の位置づけ。",
-   "source": "Vietnam.vn",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/27/1795741719256_quag4850-17957107984351999953990-207-0-1547-2560-crop-17957112589871918815594.jpeg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-27T01:00:00+00:00",
-   "title_ja": "ユニクロのグローバル成長におけるベトナム市場の重要性",
-   "summary_ja": "ファーストリテイリングが推進するグローバル展開の中で、ベトナム市場がどのような位置づけを持ち、今後の成長戦略にどう関わっているのかを解説しています。",
-   "category": "海外展開",
-   "brand": "グループ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "b5694aaa20ed0d42",
-   "url": "https://www.vietnam.vn/en/thi-truong-viet-nam-trong-buc-tranh-tang-truong-toan-cau-cua-uniqlo",
-   "title_original": "The Vietnamese market in UNIQLO's global growth picture.",
-   "source": "Vietnam.vn",
-   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/27/1795741719256_quag4850-17957107984351999953990-207-0-1547-2560-crop-17957112589871918815594.jpeg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-27T01:00:00+00:00",
-   "title_ja": "ユニクロの世界的な成長戦略におけるベトナム市場の重要性と存在感",
-   "summary_ja": "ユニクロのグローバルな成長戦略において、ベトナム市場が重要な位置を占めている。世界規模での事業拡大が続く中、同国における市場の成長と貢献に期待が集まっている。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "506a222701e3fa61",
-   "url": "https://www.minyu-net.com/news/detail/2026112708442157737",
-   "title_original": "イオンモール伊達移転のユニクロがオリジナルTシャツ:地域ニュース",
-   "source": "福島民友新聞社",
-   "image": "https://www.minyu-net.com/common/news/2026112708442157737_0.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-26T23:40:00+00:00",
-   "title_ja": "イオンモール伊達移転のユニクロがオリジナルTシャツ発売",
-   "summary_ja": "イオンモール伊達への移転に伴い、ユニクロが地域向けのオリジナルTシャツを販売するニュースが報じられています。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
    "detail_tries": 2
   }
  ]
