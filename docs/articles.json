@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T12:48:06.734129+09:00",
+ "updated_at": "2026-12-29T00:01:27.956736+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -33,7 +33,6 @@
   "BeritaJejaring.co.id",
   "BigGo Finance",
   "BigGo ファイナンス",
-  "Billionaires.Africa",
   "Bloomberg",
   "BusinessLine",
   "CBS News",
@@ -181,6 +180,7 @@
   "トラベル Watch",
   "ファッションプレス",
   "ファミ通",
+  "マイナビニュース",
   "ムーミン公式サイト | Moomin Official Website",
   "ヨムーノ",
   "リアルエコノミー",
@@ -189,6 +189,7 @@
   "信濃毎日新聞デジタル",
   "千葉テレビ放送",
   "千葉テレビ放送株式会社",
+  "四国新聞",
   "地域ニュースサイト号外NET",
   "宮田理江",
   "寝屋川つーしん",
@@ -216,53 +217,67 @@
   "재경일보",
   "파이낸셜뉴스"
  ],
- "count": 383,
+ "count": 386,
  "detail_count": 219,
  "digest": {
-  "headline": "ファーストリテイリングが初任給40万円へ引き上げ、ハリポタなど新作UTも発表",
+  "headline": "ファストリ初任給増額や韓国市場での好調、新作UT発表が話題",
   "points": [
    {
-    "text": "ファーストリテイリングが来年3月より新卒社員やリーダー候補の初任給を40万円に引き上げ、優秀な人材の確保と成長環境の充実を図ります。",
+    "text": "ファーストリテイリングが優秀な人材確保に向け、新卒初任給を8%引き上げ月給40万円に設定することが報じられました。",
     "ids": [
      "76176a1765480ac5",
-     "4b4c075f55fca01d",
-     "bb31010465c298ca"
+     "a1f4b24a5dfb8201"
     ]
    },
    {
-    "text": "ユニクロのグラフィックTシャツブランド「UT」から、映画『ハリー・ポッター』やスタジオジブリ、集英社創業100周年記念の新作コレクションが発表されました。",
-    "ids": [
-     "01489159c1638a8f",
-     "3a7c4fafa15ff0cb",
-     "91dfc8b58cd1cf8d"
-    ]
-   },
-   {
-    "text": "アニメ『ONE PIECE』のコラボTシャツや尾田栄一郎氏描き下ろしの熊本Tシャツ、『ONE PIECE』の注目コレクションが続々と登場しています。",
-    "ids": [
-     "aa11217f1bb97c26",
-     "1e67403ad97bd2f0"
-    ]
-   },
-   {
-    "text": "韓国市場においてユニクロの国内売上高が2兆ウォンを突破し、現地アパレルブランドとの競争や海外展開の動きとともに再び人気が高まっています。",
+    "text": "ユニクロの韓国国内売上高が2兆ウォンを突破し、現地で消費者がユニクロへ回帰する動きが強まっています。",
     "ids": [
      "49310ebe25c2fee9",
      "643441ce545a147f"
     ]
    },
    {
-    "text": "SNSでは「ユニクロ リブタートルネック」が急上昇し、Xで3日に130件投稿されています。",
+    "text": "ファーストリテイリングを軸とした専門店市場のM&Aや新たな陣地争いの動向に関する解説が掲載されました。",
+    "ids": [
+     "ae5ac5abb582ab78"
+    ]
+   },
+   {
+    "text": "集英社100周年記念やハリー・ポッター、ポケモンなど注目の新作UTコレクションが相次いで発表されました。",
+    "ids": [
+     "91dfc8b58cd1cf8d",
+     "01489159c1638a8f",
+     "9f2c94a3691300bb"
+    ]
+   },
+   {
+    "text": "SNSでは「GU スヌーピー ルームウェア」が話題となっており、Xで3日に8件投稿されています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-25T12:53:09.464213+09:00",
-  "generated_at": "2026-12-28T12:53:12.780324+09:00",
-  "article_count": 24,
-  "sig": "6cca0193bce9"
+  "from": "2026-12-26T00:08:19.217809+09:00",
+  "generated_at": "2026-12-29T00:08:39.036444+09:00",
+  "article_count": 21,
+  "sig": "03a4336a5882"
  },
  "items": [
+  {
+   "id": "73f4aed19c400b48",
+   "url": "https://news.mynavi.jp/techplus/article/20261228-5616294",
+   "title_original": "ユニクロの経営 【 私の雑記帳 】",
+   "source": "マイナビニュース",
+   "image": "https://news.mynavi.jp/techplus/article/20261228-5616294/index_images/index.octet-stream",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-28T06:00:00+00:00",
+   "title_ja": "コラム「ユニクロの経営」における事業視点の考察",
+   "summary_ja": "マイナビニュースのコラムコーナー「私の雑記帳」において、ファーストリテイリングが展開するユニクロの経営手法や独自の事業戦略に関する考察が掲載されている。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 1,
+   "has_detail": true
+  },
   {
    "id": "01489159c1638a8f",
    "url": "https://nijimen.kusuguru.co.jp/articles/693379",
@@ -293,7 +308,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "a436cf460b7d2115",
@@ -309,7 +324,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "c95cb24095c53bf5",
@@ -325,7 +340,7 @@
    "category": "海外展開",
    "brand": "グループ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "49310ebe25c2fee9",
@@ -357,7 +372,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "e09d89940201eada",
@@ -373,7 +388,7 @@
    "category": "その他",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "ae5ac5abb582ab78",
@@ -389,7 +404,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "91dfc8b58cd1cf8d",
@@ -456,6 +471,38 @@
    "has_detail": true
   },
   {
+   "id": "5d04148198c8908f",
+   "url": "https://www.sanyonews.jp/article/1955056?kw=4",
+   "title_original": "【ユニクロ2026秋冬】新作「ラウンジ＆インナーウェア」コレクションで自分だけのリラックスタイム",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/8/6/e/d/86ed9ec6e289bd44edb3a0c31e9835f9_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-27T06:24:16+00:00",
+   "title_ja": "ユニクロが2026年秋冬の新作ラウンジ＆インナーウェアを発表",
+   "summary_ja": "ユニクロは2026年秋冬の新作アイテムとして「ラウンジ＆インナーウェア」コレクションを発表。自分だけのリラックスタイムを過ごすための心地よいアイテムを展開する。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "a2fefad03bdcafd4",
+   "url": "https://www.excite.co.jp/news/article/Nijimen_0000000000693349/image/13",
+   "title_original": "ユニクロ「ポケモン UT」新作は“生態調査”がテーマ！全10デザインが2027年4月下旬に販売予定",
+   "source": "Excite エキサイト",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-27T06:14:00+00:00",
+   "title_ja": "ユニクロが「ポケモン UT」新作を2027年4月下旬に発売予定",
+   "summary_ja": "ユニクロは「ポケモン UT」の新作コレクションを2027年4月下旬から販売すると発表した。ポケモンの「生態調査」をテーマにした全10種類のデザインが登場する。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
    "id": "1e67403ad97bd2f0",
    "url": "https://hypebeast.com/2026/12/one-piece-uniqlo-collaboration-collection-release-info",
    "title_original": "Eiichiro Oda Sends the Straw Hats to Kumamoto for New 'ONE PIECE' x UNIQLO T-Shirts",
@@ -472,20 +519,20 @@
    "has_detail": true
   },
   {
-   "id": "4cdb22c626ddf6fa",
-   "url": "https://www.billionaires.africa/2026/12/27/japanese-billionaire-tadashi-yanais-uniqlo-raises-graduate-pay-8-to-2-548-a-month",
-   "title_original": "Japanese billionaire Tadashi Yanai's Uniqlo raises graduate pay 8% to $2,548 a month",
-   "source": "Billionaires.Africa",
-   "image": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/2026/12/Tadashi-Yanai.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-12-27T00:22:44+00:00",
-   "title_ja": "ファーストリテイリング、大卒初任給を8%引き上げ",
-   "summary_ja": "ファーストリテイリングの柳井正会長兼社長率いるユニクロが、新卒社員の初任給を約8%引き上げ、月額2,548ドルに改定したことが報じられました。",
-   "category": "業績・経営",
-   "brand": "グループ",
+   "id": "9f2c94a3691300bb",
+   "url": "https://www.inside-games.jp/article/2026/12/27/193411.html",
+   "title_original": "ユニクロの『ポケモン』新作UTにワクワク！図鑑みたいなイーブイの進化図、暗闇から覗くゲンガーなど“生態調査・研究”テーマの全10デザイン",
+   "source": "インサイド",
+   "image": "https://www.inside-games.jp/imgs/ogp_f/1817919.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-27T01:30:03+00:00",
+   "title_ja": "ユニクロが「ポケモン」テーマの新作UTを発表 イーブイやゲンガーなど全10種が登場",
+   "summary_ja": "ユニクロのTシャツブランド「UT」から、ポケモンをテーマにした新作コレクションが登場する。ポケモンの生態調査や研究をテーマに、イーブイの進化図やゲンガーなどがデザインされた全10種類のアイテムを展開する。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
    "importance": 4,
-   "has_detail": true
+   "detail_tries": 1
   },
   {
    "id": "76176a1765480ac5",
@@ -534,6 +581,22 @@
    "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
+  },
+  {
+   "id": "a1f4b24a5dfb8201",
+   "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026122600000004700",
+   "title_original": "ファストリ初任給４０万円に｜四国新聞WEB朝刊",
+   "source": "四国新聞",
+   "image": "http://www.shikoku-np.co.jp/dg/img/ogp2.png",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T19:29:20+00:00",
+   "title_ja": "ファーストリテイリングが初任給を40万円に引き上げへ",
+   "summary_ja": "ファーストリテイリングが初任給を40万円に引き上げることが報じられた。ファーストリテイリンググループにおける人事制度や待遇改善の一環であり、今後の人材採用活動や給与体系の動きが注目される。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
+   "detail_tries": 1
   },
   {
    "id": "c6e15a05462ac2e6",
@@ -6374,22 +6437,6 @@
    "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
-  },
-  {
-   "id": "7e67b3ac283ade6b",
-   "url": "https://limo.media/articles/-/149050",
-   "title_original": "ユニクロでずっと買えなかった「ファーリーフリースフルジップジャケット」が再販決定！真冬でも使えると評判のあたたかさで2990円は嬉しい！冬ギフトにもいいかも",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://img.limo.media/mw/21d6dcf7d0eb365264226a7be8c4932c366854.jpg?v=1&variant=ogp",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-28T09:30:00+00:00",
-   "title_ja": "ユニクロが人気アウター「ファーリーフリースフルジップジャケット」の再販を決定",
-   "summary_ja": "ユニクロは、高い防寒性で評判を集め品薄状態が続いていた「ファーリーフリースフルジップジャケット」の再販売を決定しました。価格は2,990円で、冬の防寒対策やギフト需要にも対応する注目アイテムとして再び展開されます。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
   }
  ]
 }
