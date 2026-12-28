@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T06:40:08.799690+09:00",
+ "updated_at": "2026-12-28T12:48:06.734129+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -33,7 +33,7 @@
   "BeritaJejaring.co.id",
   "BigGo Finance",
   "BigGo ファイナンス",
-  "Bilyonaryo Business",
+  "Billionaires.Africa",
   "Bloomberg",
   "BusinessLine",
   "CBS News",
@@ -156,6 +156,7 @@
   "https://mediadogs.jp/",
   "lasisa.net",
   "mi-mollet（ミモレ）",
+  "mkbn.mk.co.kr",
   "openPR.com",
   "stupidDOPE",
   "stylemagazines.com.au",
@@ -166,6 +167,7 @@
   "│BABYDOT（ベイビードット）",
   "いわき民報社",
   "ぐんぐるブログ",
+  "にじめん",
   "ねとらぼ",
   "まいどなニュース",
   "アニメ！アニメ！",
@@ -198,6 +200,7 @@
   "朝日新聞",
   "流通スーパーニュース",
   "流通ニュース",
+  "激流オンライン",
   "物流ニュースのLNEWS",
   "玩具人 TOY PEOPLE",
   "産経ニュース",
@@ -210,47 +213,184 @@
   "風傳媒日本語版",
   "국민일보",
   "매일경제",
+  "재경일보",
   "파이낸셜뉴스"
  ],
- "count": 376,
- "detail_count": 218,
+ "count": 383,
+ "detail_count": 219,
  "digest": {
-  "headline": "ファーストリテイリングが新卒初任給を40万円へ引き上げ、集英社100周年UT第1",
+  "headline": "ファーストリテイリングが初任給40万円へ引き上げ、ハリポタなど新作UTも発表",
   "points": [
    {
-    "text": "ファーストリテイリングは、優秀なグローバル人材の獲得を目指し、国内の新卒社員やリーダー候補の初任給を40万円に引き上げる方針を発表した。",
+    "text": "ファーストリテイリングが来年3月より新卒社員やリーダー候補の初任給を40万円に引き上げ、優秀な人材の確保と成長環境の充実を図ります。",
     "ids": [
-     "398b94d41f75ce6d",
-     "f44f7462bb58dca3",
-     "7fd33a3fa908286d"
+     "76176a1765480ac5",
+     "4b4c075f55fca01d",
+     "bb31010465c298ca"
     ]
    },
    {
-    "text": "ユニクロは、集英社の創業100周年を記念したグラフィックTシャツ「UT」コレクションの第1弾を2027年に発売すると発表し、人気漫画8作品がラインナップされる。",
+    "text": "ユニクロのグラフィックTシャツブランド「UT」から、映画『ハリー・ポッター』やスタジオジブリ、集英社創業100周年記念の新作コレクションが発表されました。",
     "ids": [
-     "91dfc8b58cd1cf8d",
-     "3802a846df94bd63"
+     "01489159c1638a8f",
+     "3a7c4fafa15ff0cb",
+     "91dfc8b58cd1cf8d"
     ]
    },
    {
-    "text": "ユニクロは、原作者の尾田栄一郎氏が熊本をテーマに描き下ろした「ONE PIECE」のイラストを使用した熊本復興コラボTシャツを限定発売する。",
+    "text": "アニメ『ONE PIECE』のコラボTシャツや尾田栄一郎氏描き下ろしの熊本Tシャツ、『ONE PIECE』の注目コレクションが続々と登場しています。",
     "ids": [
-     "1e67403ad97bd2f0",
-     "8264c47b86a258e9"
+     "aa11217f1bb97c26",
+     "1e67403ad97bd2f0"
     ]
    },
    {
-    "text": "SNSでは「ユニクロ ONE PIECE 熊本復興支援Tシャツ」が話題となり、Xで3日に2件の投稿が見られた。",
+    "text": "韓国市場においてユニクロの国内売上高が2兆ウォンを突破し、現地アパレルブランドとの競争や海外展開の動きとともに再び人気が高まっています。",
+    "ids": [
+     "49310ebe25c2fee9",
+     "643441ce545a147f"
+    ]
+   },
+   {
+    "text": "SNSでは「ユニクロ リブタートルネック」が急上昇し、Xで3日に130件投稿されています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-25T06:44:15.374185+09:00",
-  "generated_at": "2026-12-28T06:44:17.420664+09:00",
+  "from": "2026-12-25T12:53:09.464213+09:00",
+  "generated_at": "2026-12-28T12:53:12.780324+09:00",
   "article_count": 24,
-  "sig": "a32c15ca517f"
+  "sig": "6cca0193bce9"
  },
  "items": [
+  {
+   "id": "01489159c1638a8f",
+   "url": "https://nijimen.kusuguru.co.jp/articles/693379",
+   "title_original": "どの寮を着る？ ユニクロ「ハリー・ポッター」新作UT全6型が2027年3月下旬に販売予定",
+   "source": "にじめん",
+   "image": "https://nijimen.kusuguru.co.jp/uploads/01MAX6SGVKZ175Z9MRA3S57PEH.png",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-28T02:15:25.440000+00:00",
+   "title_ja": "ユニクロ「ハリー・ポッター」新作UT全6型が登場",
+   "summary_ja": "映画『ハリー・ポッター』の世界観をデザインした新作UT全6型が、2027年3月下旬に発売される予定です。各寮をモチーフにしたラインナップが楽しめます。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "aa11217f1bb97c26",
+   "url": "https://hypebeast.com/jp/2026/12/one-piece-uniqlo-collaboration-collection-release-info",
+   "title_original": "UNIQLO が『ONE PIECE』とのコラボTシャツを発売",
+   "source": "Hypebeast",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fjp.hypebeast.com%2Ffiles%2F2026%2F12%2Fone-piece-uniqlo-collaboration-collection-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-28T01:32:12+00:00",
+   "title_ja": "ユニクロが『ONE PIECE』コラボTシャツを発売",
+   "summary_ja": "人気アニメ『ONE PIECE』の世界観を落とし込んだコラボレーションTシャツが発売されました。ファン必見のデザインが特徴の注目コレクションです。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "a436cf460b7d2115",
+   "url": "https://news.yahoo.co.jp/articles/7732752c38159f31fa8ea7c5d80dc9470f50e9c6",
+   "title_original": "ユニクロで「ハリー・ポッター」コラボUT登場！ホグワーツの各寮やエンブレムなど、魔法世界を表現したTシャツ全6種（インサイド）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00000005-isd-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-28T01:15:03+00:00",
+   "title_ja": "ユニクロ、「ハリー・ポッター」コラボUTを発売",
+   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」より、「ハリー・ポッター」をモチーフにした新作コレクションが登場します。ホグワーツの各寮のエンブレムなど、魔法世界を表現した全6種類のデザインを展開します。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "c95cb24095c53bf5",
+   "url": "https://mkbn.mk.co.kr/news/english/12243913",
+   "title_original": "Korean fast-fashion brands look overseas as Uniqlo regains domestic dominance",
+   "source": "mkbn.mk.co.kr",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-28T00:33:42+00:00",
+   "title_ja": "韓国ファストファッションが海外展開を加速、ユニクロは国内首位を奪還",
+   "summary_ja": "韓国市場でユニクロが国内の優位性を再び高める中、地元のファストファッションブランドが海外市場への進出を活発化させています。競争環境の変化や各社の動向に注目が集まっています。",
+   "category": "海外展開",
+   "brand": "グループ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "49310ebe25c2fee9",
+   "url": "https://news.jkn.co.kr/editions/japanese/post/1201765",
+   "title_original": "ユニクロの国内売上高が2兆ウォンを突破…TOPTEN10とMUSINSAは海外へ",
+   "source": "재경일보",
+   "image": "https://images.jkn.co.kr/data/images/full/118/48/1184840.jpg?v=1798389142&width=1200&aspect_ratio=40:21",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-27T23:35:07+00:00",
+   "title_ja": "ユニクロ、国内売上高が2兆ウォンを突破",
+   "summary_ja": "ユニクロの韓国国内売上高が2兆ウォンを突破したことが明らかになった。他社ブランドの海外展開の動きとともに伝えられている。",
+   "category": "業績・経営",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "3a7c4fafa15ff0cb",
+   "url": "https://stupiddope.com/2026/12/uniqlo-x-studio-ghibli-ut-brings-9-tees-to-the-us-in-late-january-and-the-robot-soldier-is-one-of-them",
+   "title_original": "UNIQLO x Studio Ghibli UT Brings 9 Tees to the US in Late January, and the Robot Soldier Is One of Them",
+   "source": "stupidDOPE",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-27T21:15:10+00:00",
+   "title_ja": "米ユニクロ、スタジオジブリコラボUTを1月下旬発売",
+   "summary_ja": "アメリカのユニクロがスタジオジブリとのコラボUT全9種類を1月下旬に発売する。ロボット兵のデザインなどがラインナップに含まれている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "e09d89940201eada",
+   "url": "https://www.sanyonews.jp/article/2019653?rct=oricon_geino&kw=.jtzb",
+   "title_original": "『サタプラ』、新コーナー「ましましアップデート術」スタート 初回は“ユニクロ活用術”披露",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/9/c/b/0/9cb085fd928dcc05fe6238ae4f9374b4_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-27T17:52:07+00:00",
+   "title_ja": "「サタプラ」の新企画でユニクロ活用術を特集",
+   "summary_ja": "テレビ番組『サタプラ』の新コーナー「ましましアップデート術」の初回放送で、ユニクロの上手な活用術が披露されました。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "ae5ac5abb582ab78",
+   "url": "https://gekiryu-online.jp/2026/12/264419",
+   "title_original": "特集「流通業界2027年全予測」⑦ 専門店／別格ファストリを軸に起こるM&Aと新市場争奪戦",
+   "source": "激流オンライン",
+   "image": "https://gekiryu-online.jp/wp-content/uploads/2026/12/1-11.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-27T17:40:12+00:00",
+   "title_ja": "ファーストリテイリングを軸に進む流通業界のM&Aと新市場争奪戦",
+   "summary_ja": "2027年の流通業界を予測する特集記事において、圧倒的な存在感を持つファーストリテイリングを軸とした専門店市場のM&Aや、新たな陣地争いの動向について詳しく解説しています。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "detail_tries": 1
+  },
   {
    "id": "91dfc8b58cd1cf8d",
    "url": "https://news.yahoo.co.jp/articles/91016124dfc886d16a06a8a8806c2237bdf00464",
@@ -328,6 +468,22 @@
    "summary_ja": "ユニクロから漫画「ONE PIECE」との新たなコラボTシャツが登場します。原作者の尾田栄一郎氏が熊本をテーマに描き下ろした麦わらの一味のイラストが落とし込まれています。",
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "4cdb22c626ddf6fa",
+   "url": "https://www.billionaires.africa/2026/12/27/japanese-billionaire-tadashi-yanais-uniqlo-raises-graduate-pay-8-to-2-548-a-month",
+   "title_original": "Japanese billionaire Tadashi Yanai's Uniqlo raises graduate pay 8% to $2,548 a month",
+   "source": "Billionaires.Africa",
+   "image": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/2026/12/Tadashi-Yanai.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-27T00:22:44+00:00",
+   "title_ja": "ファーストリテイリング、大卒初任給を8%引き上げ",
+   "summary_ja": "ファーストリテイリングの柳井正会長兼社長率いるユニクロが、新卒社員の初任給を約8%引き上げ、月額2,548ドルに改定したことが報じられました。",
+   "category": "業績・経営",
+   "brand": "グループ",
    "importance": 4,
    "has_detail": true
   },
@@ -6234,38 +6390,6 @@
    "brand": "ユニクロ",
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "ea471d19abb1d25c",
-   "url": "https://bilyonaryo.com/uniqlo-leads-chinas-winter-jacket-sales-as-shoppers-question-premium-prices-for-canada-goose-moncler",
-   "title_original": "Uniqlo leads China’s winter jacket sales as shoppers question premium prices for Canada Goose, Moncler",
-   "source": "Bilyonaryo Business",
-   "image": "https://imgs.bilyonaryo.com/wp-content/uploads/2026/11/uniqlo.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-28T02:14:42+00:00",
-   "title_ja": "中国の冬のジャケット市場でユニクロが販売を牽引",
-   "summary_ja": "消費者が高級ブランドの高価格帯に疑問を持つ中、中国市場においてユニクロの冬用ジャケットの売上が好調を維持し市場をリードしている。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "3ecd4d9ce156e908",
-   "url": "https://news.yahoo.co.jp/articles/1135058b14ee320b9094815ee5ec76aa5c2c91fc",
-   "title_original": "ユニクロ「UT」の「サンリオキャラクターズ」新作コレクションに注目！デコレーションシール風デザインのキッズ向けシャツ全3種",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00000017-isd-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-28T00:30:03+00:00",
-   "title_ja": "ユニクロ「UT」からサンリオキャラクターズの新作キッズシャツ登場",
-   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」より、サンリオキャラクターズをデザインしたキッズ向けシャツ全3種が新たに発売されます。デコレーションシール風のデザインが特徴です。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T06:41:22.307669+09:00",
+ "updated_at": "2026-12-28T12:50:24.362343+09:00",
  "criteria": {
   "title": "レビュー人気の判断基準",
   "formula": "点数 ＝ 直近7日のレビュー増加数 × 勢い ＋ 見出しに出た回数 × 5",
@@ -19,7 +19,7 @@
  ],
  "history_since": "2026-09-19",
  "history_days": 17,
- "catalog_size": 3018,
+ "catalog_size": 3026,
  "count": 47,
  "items": [
   {
@@ -35,13 +35,13 @@
    "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/471601/item/jpgoods_09_471601_3x4.jpg",
    "url": "https://www.uniqlo.com/jp/ja/products/E471601-000/00?colorDisplayCode=09",
    "rating": 4.4,
-   "reviews": 17160,
-   "reviews7": 131,
+   "reviews": 17159,
+   "reviews7": 130,
    "capped": false,
    "prev7": 191,
    "mentions7": 0,
    "mention_titles": [],
-   "score": 134,
+   "score": 133,
    "momentum": 1.02,
    "new": false,
    "rising": false
@@ -838,48 +838,8 @@
    "rising": true
   },
   {
-   "key": "UQ:E488826-000",
-   "rank": 32,
-   "brand": "ユニクロ",
-   "name": "クルーネックT",
-   "genders": [
-    "キッズ"
-   ],
-   "price": 990,
-   "promo": 990,
-   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488826/item/goods_71_488826_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E488826-000/00?colorDisplayCode=71",
-   "rating": 4.1,
-   "reviews": 12,
-   "reviews7": 1,
-   "capped": false,
-   "prev7": 2,
-   "mentions7": 5,
-   "mention_titles": [
-    {
-     "t": "「ないと困る」ユニクロの2490円“極暖”クルーネックTが好評「薄くて軽く肌触りがいい」「着ぶくれしない」 (Fav-Log by ITmedia)",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/58867051ab338dbf88a79638528c46bdd3dae3e5/images/000"
-    },
-    {
-     "t": "「ないと困る」ユニクロの2490円“極暖”クルーネックTが好評「薄くて軽く肌触りがいい」「着ぶくれしない」（1/2） | トップス Fav-Log by ITmedia",
-     "s": "ねとらぼ",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hVWdDU093WUlzV1VnNlREeFRyTjY1NFdmb0xqbFUyUFZQWU5GXzJJdzJTdDc5WkRtZkhKUEt0aGl5eE1FR0VnQ2lMeXFCajhjRXlBTUU5Q1IwbklO0gFiQVVfeXFMTXg5Q3BYZEhtTVRpNlk4RF8zNi0zMG1pX1AwWUVyZ2J3Mkg0UU9uM1VONTBod1RsWXNDMVk4LS1XS1YzQ0w5aDdHRjY4Sk45N01abC1VMWRjSmhhMjItT0JtV0E?oc=5"
-    },
-    {
-     "t": "「ビックリするほど暖かいです！」ユニクロの“超極暖ヒートテッククルーネックT”が好評。裏起毛で通常ヒートテックの約2.25倍の暖かさ",
-     "s": "All About ニュース",
-     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FdEctUnE1bVU3ak04V2pPRmlZZVMxOGVJTUtXYXBjTXRlTms0REU1emo1cER6Rml5NE9fNHR6cjZhS2ZndnNoLTdLdkRNZTBOajJRMTRTcDg1c2VDcmk0NjNKNA?oc=5"
-    }
-   ],
-   "score": 26,
-   "momentum": 1.17,
-   "new": false,
-   "rising": false
-  },
-  {
    "key": "GU:E360835-000",
-   "rank": 33,
+   "rank": 32,
    "brand": "GU",
    "name": "フラワージャカードオーバーサイズニットチュニック",
    "genders": [
@@ -903,7 +863,7 @@
   },
   {
    "key": "GU:E360547-000",
-   "rank": 34,
+   "rank": 33,
    "brand": "GU",
    "name": "パフィータッチニットオーバーサイズハイネックセーター",
    "genders": [
@@ -927,7 +887,7 @@
   },
   {
    "key": "GU:E361035-000",
-   "rank": 35,
+   "rank": 34,
    "brand": "GU",
    "name": "コージーメルトン3Dバレルパンツ",
    "genders": [
@@ -951,7 +911,7 @@
   },
   {
    "key": "GU:E361041-000",
-   "rank": 36,
+   "rank": 35,
    "brand": "GU",
    "name": "コーデュロイ3Dバレルパンツ",
    "genders": [
@@ -975,7 +935,7 @@
   },
   {
    "key": "UQ:E478127-000",
-   "rank": 37,
+   "rank": 36,
    "brand": "ユニクロ",
    "name": "ウォームイージーパンツ",
    "genders": [
@@ -999,7 +959,7 @@
   },
   {
    "key": "UQ:E478634-000",
-   "rank": 38,
+   "rank": 37,
    "brand": "ユニクロ",
    "name": "超極暖ヒートテッククルーネックTシャツ",
    "genders": [
@@ -1023,7 +983,7 @@
   },
   {
    "key": "GU:E361183-000",
-   "rank": 39,
+   "rank": 38,
    "brand": "GU",
    "name": "ウォームスーパーワイドユーティリティパンツ ENGINEERED GARMENTS",
    "genders": [
@@ -1048,7 +1008,7 @@
   },
   {
    "key": "UQ:E490387-000",
-   "rank": 40,
+   "rank": 39,
    "brand": "ユニクロ",
    "name": "バレルパンツ",
    "genders": [
@@ -1088,7 +1048,7 @@
   },
   {
    "key": "UQ:E478123-000",
-   "rank": 41,
+   "rank": 40,
    "brand": "ユニクロ",
    "name": "パフテックウォッシャブルパーカ",
    "genders": [
@@ -1107,6 +1067,46 @@
    "mention_titles": [],
    "score": 19,
    "momentum": 1.04,
+   "new": false,
+   "rising": false
+  },
+  {
+   "key": "UQ:E488826-000",
+   "rank": 41,
+   "brand": "ユニクロ",
+   "name": "クルーネックT",
+   "genders": [
+    "キッズ"
+   ],
+   "price": 990,
+   "promo": 990,
+   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488826/item/goods_71_488826_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E488826-000/00?colorDisplayCode=71",
+   "rating": 4.1,
+   "reviews": 12,
+   "reviews7": 1,
+   "capped": false,
+   "prev7": 2,
+   "mentions7": 3,
+   "mention_titles": [
+    {
+     "t": "「ないと困る」ユニクロの2490円“極暖”クルーネックTが好評「薄くて軽く肌触りがいい」「着ぶくれしない」 (Fav-Log by ITmedia)",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/58867051ab338dbf88a79638528c46bdd3dae3e5/images/000"
+    },
+    {
+     "t": "「ないと困る」ユニクロの2490円“極暖”クルーネックTが好評「薄くて軽く肌触りがいい」「着ぶくれしない」（1/2） | トップス Fav-Log by ITmedia",
+     "s": "ねとらぼ",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hVWdDU093WUlzV1VnNlREeFRyTjY1NFdmb0xqbFUyUFZQWU5GXzJJdzJTdDc5WkRtZkhKUEt0aGl5eE1FR0VnQ2lMeXFCajhjRXlBTUU5Q1IwbklO0gFiQVVfeXFMTXg5Q3BYZEhtTVRpNlk4RF8zNi0zMG1pX1AwWUVyZ2J3Mkg0UU9uM1VONTBod1RsWXNDMVk4LS1XS1YzQ0w5aDdHRjY4Sk45N01abC1VMWRjSmhhMjItT0JtV0E?oc=5"
+    },
+    {
+     "t": "「ビックリするほど暖かいです！」ユニクロの“超極暖ヒートテッククルーネックT”が好評。裏起毛で通常ヒートテックの約2.25倍の暖かさ",
+     "s": "All About ニュース",
+     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FdEctUnE1bVU3ak04V2pPRmlZZVMxOGVJTUtXYXBjTXRlTms0REU1emo1cER6Rml5NE9fNHR6cjZhS2ZndnNoLTdLdkRNZTBOajJRMTRTcDg1c2VDcmk0NjNKNA?oc=5"
+    }
+   ],
+   "score": 16,
+   "momentum": 1.17,
    "new": false,
    "rising": false
   },
@@ -1164,6 +1164,8 @@
    "brand": "ユニクロ",
    "name": "ソフトフラッフィブランケット",
    "genders": [
+    "ウィメンズ",
+    "メンズ",
     "キッズ"
    ],
    "price": 2490,
@@ -1207,37 +1209,26 @@
    "rising": false
   },
   {
-   "key": "UQ:E486624-000",
+   "key": "UQ:E486660-000",
    "rank": 46,
    "brand": "ユニクロ",
-   "name": "ダウンパーカ",
+   "name": "フリースフルジップジャケット",
    "genders": [
     "キッズ"
    ],
-   "price": 7990,
-   "promo": 7990,
-   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486624/item/jpgoods_09_486624_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E486624-000/00?colorDisplayCode=09",
-   "rating": 3.9,
-   "reviews": 10,
-   "reviews7": 2,
+   "price": 1290,
+   "promo": 1290,
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486660/item/jpgoods_57_486660_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E486660-000/00?colorDisplayCode=57",
+   "rating": 4.6,
+   "reviews": 82,
+   "reviews7": 10,
    "capped": false,
-   "prev7": 2,
-   "mentions7": 2,
-   "mention_titles": [
-    {
-     "t": "1万4900円→9990円に値下げ！ユニクロの冬アウター〈ハイブリッドダウンパーカ〉は男女兼用。「着膨れしにくくて動きやすい」「雨の日も暖かくて快適」の声も【2026年12月27日まで】",
-     "s": "LIMO | くらしとお金の経済メディア",
-     "u": "https://limo.media/articles/-/155764"
-    },
-    {
-     "t": "ユニクロ「感謝祭」、“オフ価格”アイテム紹介 2000円引き「シームレスダウンパーカ」など",
-     "s": "山陽新聞",
-     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01ZVdtMjFEcGl0TFN4aExxT3dpN0RlRkItOXlMWERuNTYycnJJS092YWwtdmFGdjUwUXpqeVp6djNKNEo2SHZnZ1YwenB3S2lSUHZBdjRRd3B5RUpJS1hzbElNR21obWpSTUU1SEoyOA?oc=5"
-    }
-   ],
-   "score": 13,
-   "momentum": 1.4,
+   "prev7": 8,
+   "mentions7": 0,
+   "mention_titles": [],
+   "score": 12,
+   "momentum": 1.24,
    "new": false,
    "rising": false
   },
