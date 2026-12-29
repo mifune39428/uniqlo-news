@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T23:10:21.137422+09:00",
+ "updated_at": "2026-12-30T07:55:30.232704+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -126,6 +126,7 @@
   "TORSO JACK",
   "TRILL",
   "Tennis Tonic",
+  "Tennisuptodate.com",
   "The Business Journals",
   "The Courier Mail",
   "The Korea Daily",
@@ -224,28 +225,35 @@
   "재경일보",
   "파이낸셜뉴스"
  ],
- "count": 390,
- "detail_count": 225,
+ "count": 387,
+ "detail_count": 226,
  "digest": {
-  "headline": "ユニクロの海外展開拡大とポケモンなどの新作コラボが話題",
+  "headline": "ユニクロの国内外の動向や新作コラボ、注目のトピックス",
   "points": [
    {
-    "text": "ユニクロは韓国市場や北米事業で売上を大きく伸ばし、不買運動からの支持回復や店舗拡大を進めています。",
+    "text": "テニス選手のエマ・ラドゥカヌが全豪オープンに向けたユニクロの新しいブランド衣装やカプセルコレクションを初公開しました。",
+    "ids": [
+     "f1023f8528e02b48",
+     "5c89674fc1f9adea"
+    ]
+   },
+   {
+    "text": "ユニクロは韓国市場で過去最高の売上高を更新し、現地消費者の支持と信頼を回復していることが報じられました。",
     "ids": [
      "1fecb5442e5d66bd",
-     "ac1b2b78e9c2e5cb",
-     "2d8fce0254c28532"
+     "2d8fce0254c28532",
+     "49310ebe25c2fee9"
     ]
    },
    {
-    "text": "世界67店舗へ拡大した衣服修理サービスや、流通業界のM&Aにおけるファーストリテイリングの動向が伝えられています。",
+    "text": "2026年に北米事業が35％成長したユニクロは、米ジョージア州での店舗展開などさらなる事業拡大を計画しています。",
     "ids": [
-     "9c60be40ae0cff5f",
-     "ae5ac5abb582ab78"
+     "ac1b2b78e9c2e5cb",
+     "86aec59c7a50fec8"
     ]
    },
    {
-    "text": "フランスでのポケモン新作Tシャツをはじめ、ハリー・ポッター、ONE PIECE、スタジオジブリ、集英社100周年記念などのコラボUTが続々と発表されています。",
+    "text": "フランスでのポケモン新作Tシャツやハリー・ポッター、集英社100周年記念など、多彩なコラボUTの発売予定が発表されました。",
     "ids": [
      "161c02a992f1e154",
      "01489159c1638a8f",
@@ -253,17 +261,65 @@
     ]
    },
    {
-    "text": "SNSではユニクロ ポケモン UTが急上昇し、Xで10件投稿されています。",
+    "text": "ユニクロのタックワイドパンツはXで9件投稿され、155件の反応を集めています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-26T23:24:02.137381+09:00",
-  "generated_at": "2026-12-29T23:24:34.315762+09:00",
+  "from": "2026-12-27T08:00:25.077661+09:00",
+  "generated_at": "2026-12-30T08:00:28.475300+09:00",
   "article_count": 24,
-  "sig": "0386f351cc2d"
+  "sig": "b4911be0e482"
  },
  "items": [
+  {
+   "id": "5f48fb846d52b65d",
+   "url": "https://www.appbank.net/2026/12/30/goods-books/3218186.php",
+   "title_original": "ユニクロ、『ハリー・ポッター』新作UT全6種を2027年3月下旬に販売予定",
+   "source": "AppBank",
+   "image": "https://www.appbank.net/wp-content/uploads/2026/12/official-site-c3df2cec72c4c3da.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-29T22:50:00+00:00",
+   "title_ja": "ユニクロが『ハリー・ポッター』の新作UTを2027年3月下旬に発売予定",
+   "summary_ja": "ユニクロは、人気作品『ハリー・ポッター』をモチーフにした新作UTを2027年3月下旬に販売する予定です。ラインナップは全6種類で、ファン注目のコレクションとなっています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "233c7fac9cee2cd5",
+   "url": "https://www.chiba-tv.com/plus/detail/2026122369977",
+   "title_original": "ダウンから羽が1本、出かける前に見つけたらどうする？ ユニクロ公式に学ぶ、穴を広げない戻し方",
+   "source": "千葉テレビ放送株式会社",
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1510666517014496913/origin_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-29T21:15:26+00:00",
+   "title_ja": "ダウンから飛び出た羽の対処法をユニクロ公式が解説 生地を傷めず戻すコツ",
+   "summary_ja": "ダウンジャケットから羽毛が1本飛び出した際の適切な対処法を、ユニクロ公式が提案しています。抜かずに裏側から引き戻すことで、生地の穴を広げずに整える方法を解説しています。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
+   "id": "f1023f8528e02b48",
+   "url": "https://tennisuptodate.com/wta/new-brand-new-look-new-beginning-emma-raducanu-unveils-first-uniqlo-outfit-for-australian-open",
+   "title_original": "New brand, new look, new beginning: Emma Raducanu unveils first Uniqlo outfit for Australian Open",
+   "source": "Tennisuptodate.com",
+   "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/enlarge:1/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Ftennisuptodate.com%2Fimages%2F2026-06%2Femma-raducanu-queens-club-championships-2026-6a2ae3537a177.jpg@jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-29T18:10:00+00:00",
+   "title_ja": "エマ・ラドゥカヌ選手、全豪オープン向けユニクロ初披露",
+   "summary_ja": "テニス選手のエマ・ラドゥカヌが、全豪オープンに向けてユニクロの新しいブランド衣装を初公開しました。新しいパートナーシップによる新鮮なスタイルが注目を集めています。",
+   "category": "広告・タレント",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "5c89674fc1f9adea",
    "url": "https://tennistonic.com/tennis-news/1091970/emma-raducanu-reveals-new-uniqlo-capsule-collection-ahead-of-australian-competitive-comeback",
@@ -294,7 +350,7 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "ac1b2b78e9c2e5cb",
@@ -342,7 +398,7 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "5e44c71d11bdf3ee",
@@ -6407,102 +6463,6 @@
    "brand": "グループ",
    "importance": 4,
    "has_detail": true
-  },
-  {
-   "id": "066978df44f6c83e",
-   "url": "https://www.wwdjapan.com/articles/2563728",
-   "title_original": "「ヒートテック」は累計販売18億点 ユニクロ柳井会長、東レとの協業20年を語る",
-   "source": "WWDJAPAN",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-29T22:33:57+00:00",
-   "title_ja": "ヒートテック累計18億点突破、柳井会長が東レとの20年を振り返る",
-   "summary_ja": "ファーストリテイリングの柳井会長が東レとの協業20年について語りました。ヒートテックの累計販売数が18億点を突破したことも明かされています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 5,
-   "detail_tries": 2
-  },
-  {
-   "id": "bf32ab577c4d0ef4",
-   "url": "https://news.yahoo.co.jp/articles/45bfeeb8c43211cc047b62a444e4dded8095e7d1",
-   "title_original": "「ヒートテック」は累計販売18億点 ユニクロ柳井会長、東レとの協業20年を語る（WWDJAPAN.com）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-02563728-wwdjapan-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-29T22:30:00+00:00",
-   "title_ja": "ユニクロ、東レとの協業20年とヒートテック",
-   "summary_ja": "ユニクロの柳井会長が東レとの20年にわたるパートナーシップや、累計販売18億点を突破したヒートテックについて語りました。",
-   "category": "業績・経営",
-   "brand": "ユニクロ",
-   "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "b6a6d3ad48b5ef33",
-   "url": "https://news.yahoo.co.jp/articles/9076ab81ba41aa3e21e741f369a6b78c7e4246c8/images/000",
-   "title_original": "パリでユニクロ追う無印良品 米国の民事再生から大型旗艦店戦略へ (日経ビジネス)",
-   "source": "Yahoo!ニュース",
-   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26iZ6fTkX6FP4tNky32BXlSCe0oQ4Sl0XHvfs0KD26ZJJz53hnTVJ4N7dqySh3DKDJlq_RUDdgxxF5NmrijZzYMHoJTHit4R3HOiepRXThgC0_xeOATtI2PHlIucVezBIhw==",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-29T22:00:00+00:00",
-   "title_ja": "パリでユニクロを追う無印良品、米国での民事再生から大型旗艦店戦略へ",
-   "summary_ja": "無印良品の海外展開に関する動きを報じる記事です。パリにおけるユニクロの動向や、無印良品の米国における大型旗艦店戦略について伝えています。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "921a0254c6e03261",
-   "url": "https://www.sanyonews.jp/article/1966180?kw=%E7%A6%8F",
-   "title_original": "熊本駅直結「アミュプラザくまもと」きょうから通常営業 ユニクロ「お客様と従業員の安全を最優先」 マクドナルドなど一部店舗は臨時休業中【令和8年熊本地震】",
-   "source": "山陽新聞",
-   "image": "https://static.sanyonews.jp/image/article/size1/d/4/b/6/d4b683bfa9489f1194f50beacc476001_1.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-29T21:55:19+00:00",
-   "title_ja": "熊本駅「アミュプラザくまもと」が通常営業、ユニクロは安全最優先で対応",
-   "summary_ja": "地震の影響を受けていた熊本駅直結の商業施設「アミュプラザくまもと」が通常営業を再開した。ユニクロは来店客と従業員の安全確保を最優先とした姿勢で営業を続けている。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "f2fc0f421341371f",
-   "url": "https://www.gmanetwork.com/lifestyle/fashion-beauty/141705/global-retail-brand-partners-with-cecilie-bahnsen-for-2026-fallwinter-collection/story",
-   "title_original": "Global retail brand partners with Cecilie Bahnsen for 2026 Fall/Winter Collection",
-   "source": "GMA Network",
-   "image": "https://aphrodite.gmanetwork.com/entertainment/articles/900_675_Main2026-21_1129_29-11-2026-1815_-20261129181525.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-29T18:15:28+00:00",
-   "title_ja": "グローバルブランドがセシリー・バンセンと2026年秋冬でコラボ発表",
-   "summary_ja": "グローバルファッションブランドが、デザイナーのセシリー・バンセンとパートナーシップを締結し、2026年秋冬コレクションを展開することが発表されました。新たなコラボレーションとして注目を集めています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "f5de92be25a2dab8",
-   "url": "https://www.inside-games.jp/article/2026/11/30/191769.html",
-   "title_original": "「サンリオキャラクターズ」新作ユニクロUTコレクション第1弾がいよいよ発売！デコレーションシール風デザインのキッズ向けシャツ全3種",
-   "source": "インサイド",
-   "image": "https://www.inside-games.jp/imgs/ogp_f/1798902.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-29T15:10:03+00:00",
-   "title_ja": "サンリオキャラクターズの新作ユニクロUT第1弾が発売",
-   "summary_ja": "サンリオキャラクターズをデザインしたキッズ向けの新作ユニクロUTコレクション第1弾が発売されました。シール風のデザインが特徴の全3種類です。（119文字）",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
   }
  ]
 }
