@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T10:20:51.072584+09:00",
+ "updated_at": "2026-12-29T23:10:21.137422+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -34,6 +34,7 @@
   "BigGo Finance",
   "BigGo ファイナンス",
   "Bloomberg",
+  "Borneo Bulletin",
   "BusinessLine",
   "CBS News",
   "Chain Store Age",
@@ -56,6 +57,7 @@
   "FullCleared",
   "GGRecon",
   "GMA Network",
+  "Glossy",
   "GoNintendo",
   "GoodsPress Web",
   "Grazia Singapore",
@@ -123,18 +125,18 @@
   "Sustainable Japan",
   "TORSO JACK",
   "TRILL",
+  "Tennis Tonic",
   "The Business Journals",
   "The Courier Mail",
-  "The Economic Times",
   "The Korea Daily",
   "The Korea Times",
   "The Manila Times",
+  "The Straits Times",
   "The Sun",
   "The Times of India",
   "TheBusinessDesk.com",
   "TheGamer",
   "TipRanks",
-  "Togetter",
   "Tomorrow's News Today - Atlanta",
   "TradingView",
   "Trend Hunter",
@@ -171,13 +173,13 @@
   "にじめん",
   "ねとらぼ",
   "まいどなニュース",
+  "やしおん",
   "アニメ！アニメ！",
   "イザ！",
   "インサイド",
   "オリコンニュース",
   "クーリエ・ジャポン",
   "コラボカフェ",
-  "スポーツナビ",
   "ダイヤモンド・オンライン",
   "テレ東BIZ",
   "トラベル Watch",
@@ -222,26 +224,28 @@
   "재경일보",
   "파이낸셜뉴스"
  ],
- "count": 391,
- "detail_count": 224,
+ "count": 390,
+ "detail_count": 225,
  "digest": {
-  "headline": "ユニクロの新卒初任給引き上げや多彩なコラボUTの発表が話題",
+  "headline": "ユニクロの海外展開拡大とポケモンなどの新作コラボが話題",
   "points": [
    {
-    "text": "ファーストリテイリングが新卒採用の初任給を月給40万円に引き上げ、優秀な人材の確保を目指す方針が報じられました。",
+    "text": "ユニクロは韓国市場や北米事業で売上を大きく伸ばし、不買運動からの支持回復や店舗拡大を進めています。",
     "ids": [
-     "76176a1765480ac5"
+     "1fecb5442e5d66bd",
+     "ac1b2b78e9c2e5cb",
+     "2d8fce0254c28532"
     ]
    },
    {
-    "text": "ユニクロの衣類リペアサービスが4年で世界67店舗へ拡大しているほか、韓国国内での売上高が2兆ウォンを突破しました。",
+    "text": "世界67店舗へ拡大した衣服修理サービスや、流通業界のM&Aにおけるファーストリテイリングの動向が伝えられています。",
     "ids": [
      "9c60be40ae0cff5f",
-     "49310ebe25c2fee9"
+     "ae5ac5abb582ab78"
     ]
    },
    {
-    "text": "ハリー・ポッターや集英社100周年記念、ポケモンなど、国内外で多彩な新作コラボUTの発売予定が続々と発表されています。",
+    "text": "フランスでのポケモン新作Tシャツをはじめ、ハリー・ポッター、ONE PIECE、スタジオジブリ、集英社100周年記念などのコラボUTが続々と発表されています。",
     "ids": [
      "161c02a992f1e154",
      "01489159c1638a8f",
@@ -249,17 +253,97 @@
     ]
    },
    {
-    "text": "SNSでは「ユニクロ ポケモン UT」が急上昇し、Xで3日に10件投稿されました。",
+    "text": "SNSではユニクロ ポケモン UTが急上昇し、Xで10件投稿されています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-26T10:26:32.571393+09:00",
-  "generated_at": "2026-12-29T10:26:34.091744+09:00",
+  "from": "2026-12-26T23:24:02.137381+09:00",
+  "generated_at": "2026-12-29T23:24:34.315762+09:00",
   "article_count": 24,
-  "sig": "f5425ad172f5"
+  "sig": "0386f351cc2d"
  },
  "items": [
+  {
+   "id": "5c89674fc1f9adea",
+   "url": "https://tennistonic.com/tennis-news/1091970/emma-raducanu-reveals-new-uniqlo-capsule-collection-ahead-of-australian-competitive-comeback",
+   "title_original": "Emma Raducanu reveals new Uniqlo capsule collection ahead of Australian competitive comeback",
+   "source": "Tennis Tonic",
+   "image": "https://tennistonic.com/wp-content/uploads/2026/12/editorial-1091970.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-29T06:34:53+00:00",
+   "title_ja": "エマ・ラドゥカヌ選手、競技復帰を前にユニクロの新作コレクションを発表",
+   "summary_ja": "プロテニス選手のエマ・ラドゥカヌが、オーストラリアでの復帰戦を前にユニクロの新しいカプセルコレクションをお披露目した。実戦復帰に向けたユニクロとの最新の取り組みとして注目を集めている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "1fecb5442e5d66bd",
+   "url": "https://borneobulletin.com.bn/uniqlo-posts-record-sales-in-south-korea",
+   "title_original": "Uniqlo posts record sales in South Korea",
+   "source": "Borneo Bulletin",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-29T06:20:22+00:00",
+   "title_ja": "ユニクロが韓国市場で過去最高となる売上高を更新",
+   "summary_ja": "ユニクロが韓国において過去最高となる売上高を記録したことが報じられた。同国市場における強い需要と販売体制が寄与しており、現地での事業が好調に推移していることを示している。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "ac1b2b78e9c2e5cb",
+   "url": "https://www.glossy.co/fashion/how-uniqlo-grew-its-north-american-business-by-35-in-2026",
+   "title_original": "How Uniqlo grew its North American business by 35% in 2026",
+   "source": "Glossy",
+   "image": "https://www.glossy.co/wp-content/uploads/sites/4/2026/04/IMG_3384.jpeg?w=8256",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-29T05:00:00+00:00",
+   "title_ja": "ユニクロの北米事業が2026年に35％成長　拡大の背景と戦略を分析",
+   "summary_ja": "ユニクロが2026年に北米市場での事業規模を前年比35％拡大させた。北米エリアにおけるブランド認知の広がりや出店・商品展開など、急速な成長を支えた要因と経営戦略について報じられている。",
+   "category": "海外展開",
+   "brand": "グループ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "dd2636ae4c3baaa2",
+   "url": "https://yashion.jp/news/49676",
+   "title_original": "フレスポ八潮の年末年始、元日はカスミ営業・ユニクロ休業",
+   "source": "やしおん",
+   "image": "https://yashion.jp/contents/uploads/2025/02/AdobeStock_291422669_Editorial_Use_Only-1024x768.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-29T03:00:12+00:00",
+   "title_ja": "フレスポ八潮の年末年始営業、元日はユニクロが休業しカスミは営業",
+   "summary_ja": "埼玉県八潮市の商業施設「フレスポ八潮」における年末年始の営業スケジュールが発表されました。元日はスーパーのカスミが営業する一方で、ユニクロなどの店舗は休業となる予定です。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "2d8fce0254c28532",
+   "url": "https://www.straitstimes.com/business/japanese-fashion-retailer-uniqlo-wins-back-south-korean-shoppers-7-years-after-boycott",
+   "title_original": "Japanese fashion retailer Uniqlo wins back South Korean shoppers 7 years after boycott",
+   "source": "The Straits Times",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-29T01:30:00+00:00",
+   "title_ja": "ユニクロが韓国での不買運動から7年を経て現地客の支持を回復",
+   "summary_ja": "日本の衣料品ブランドであるユニクロが、韓国での不買運動から7年の歳月を経て、再び現地消費者の信頼を取り戻しています。韓国市場におけるブランドの売上や支持が回復傾向にあることが報じられました。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
   {
    "id": "5e44c71d11bdf3ee",
    "url": "https://www.agrinews.co.jp/society/index/428227",
@@ -274,7 +358,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "86aec59c7a50fec8",
@@ -6419,102 +6503,6 @@
    "brand": "ユニクロ",
    "importance": 4,
    "detail_tries": 2
-  },
-  {
-   "id": "e3595e7626b89fd1",
-   "url": "https://sports.yahoo.co.jp/official/detail/2026112900074-spnaviow",
-   "title_original": "【第10回ユニクロ日本ジュニアゴルフカップ2026 / 8地区対抗戦】オープニングセレモーを開催",
-   "source": "スポーツナビ",
-   "image": "https://sports-pctr.c.yimg.jp/dk/iwiz-sports/text/images/2026/1129/2026112900074-spnaviow_1795960089_view.jpeg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-29T13:47:00+00:00",
-   "title_ja": "「第10回ユニクロ日本ジュニアゴルフカップ2026」の開会式が開催",
-   "summary_ja": "「第10回ユニクロ日本ジュニアゴルフカップ2026 / 8地区対抗戦」のオープニングセレモニーが行われました。全国8地区の代表選手が集う大会の開幕を祝うイベントが実施されています。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "ccd82c06968ac8d3",
-   "url": "https://m.economictimes.com/industry/services/retail/uniqlo-adjusts-clothing-strategy-as-indias-winters-shorten-expands-summer-wear-sales/articleshow/136266091.cms",
-   "title_original": "Uniqlo tweaks clothing calendar as India’s winters get shorter",
-   "source": "The Economic Times",
-   "image": "https://img.etimg.com/thumb/msid-136266543,width-1200,height-900,imgsize-91374,overlay-economictimes/articleshow.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-29T11:56:08+00:00",
-   "title_ja": "ユニクロがインドでの暖冬化に対応し衣料品の販売時期を調整",
-   "summary_ja": "ユニクロが、インドで冬の期間が短くなっている気候変動に対応するため、商品の展開スケジュールを見直していることがわかりました。現地における気候変化に合わせた柔軟な商品投入が進められています。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "d0e696deb76f3297",
-   "url": "https://www.alba.co.jp/articles/category/tour/others/post/uniqlo_japan2026",
-   "title_original": "ユニクロ日本ジュニアゴルフカップ2026 8地区対抗戦の出場選手・成績",
-   "source": "ALBA Net",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-29T10:11:20+00:00",
-   "title_ja": "ユニクロ日本ジュニアゴルフカップ2026の8地区対抗戦の選手と結果が公開",
-   "summary_ja": "「ユニクロ日本ジュニアゴルフカップ2026」の8地区対抗戦に関する情報が公表され、出場選手一覧や大会成績が発表されています。ジュニアゴルファーたちが地区代表として参加した競技の結果などを確認することができます。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "d05b99556dd6df95",
-   "url": "http://www.excite.co.jp/news/article/naratv_1499711052287902381",
-   "title_original": "ＪＦＡユニクロサッカーキッズｉｎ奈良",
-   "source": "Excite エキサイト",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-29T09:56:00+00:00",
-   "title_ja": "奈良でJFAユニクロサッカーキッズ開催",
-   "summary_ja": "奈良県にて、日本サッカー協会とユニクロが共催するキッズ向けのサッカーイベントが行われました。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "15b9670c0fb316da",
-   "url": "https://togetter.com/li/2776456",
-   "title_original": "本当の田舎では「ユニクロの出張販売」が一大イベントになるらしい→「もはや社会インフラ」「これができる企業は強い」と企業の姿勢に注目が集まる",
-   "source": "Togetter",
-   "image": "https://s.tgstc.com/ogp3/5ce35fda3476255e53a7b4adb0d78389-1200x630.jpeg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-29T09:29:10+00:00",
-   "title_ja": "地方でのユニクロ出張販売が話題に 地域社会を支える取り組みとして注目",
-   "summary_ja": "地方都市や過疎地域などで実施されているユニクロの出張販売事業について、地域住民の生活を支えるインフラのような役割を果たしていると関心が集まっています。積極的な地域支援を行う企業の取り組みに対し評価の声が上がっています。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "fdc90f9c73f31e22",
-   "url": "https://news.yahoo.co.jp/articles/8f22eda6afca28dea93a1163e53da6819e22fb4f",
-   "title_original": "ユニクロ〈ピーナッツ〉UT2柄とUVカットキャップは各1990円。同じポーズで座るチャーリー・ブラウンとライナスや、雪に恋するウッドストック（LIMO）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-90001797-toushin-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-29T08:35:33+00:00",
-   "title_ja": "ユニクロが「ピーナッツ」コラボのUT2種とUVカットキャップを各1990円で展開",
-   "summary_ja": "ユニクロは「ピーナッツ」とのコラボアイテムとして、チャーリー・ブラウンとライナスが描かれたデザインなどのUT2柄と、ウッドストックが施されたUVカットキャップをそれぞれ1990円で販売しています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
