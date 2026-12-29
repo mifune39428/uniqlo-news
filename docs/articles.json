@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T00:01:27.956736+09:00",
+ "updated_at": "2026-12-29T10:20:51.072584+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -44,6 +44,7 @@
   "Dellows News",
   "Dosya Haber",
   "Dtimes",
+  "ELLE",
   "Enduins",
   "Essential Japan",
   "Excite エキサイト",
@@ -71,7 +72,6 @@
   "Kids Well-being",
   "Korea JoongAng Daily",
   "Kstyle",
-  "LASISA",
   "LIMO | くらしとお金の経済メディア",
   "Lifestyle Asia Hong Kong",
   "LionhearTV",
@@ -96,7 +96,9 @@
   "Oui Speak Fashion (OSF)",
   "PAP Magazine",
   "PR Newswire",
+  "Patch",
   "Pirates and Princesses",
+  "Pokemon-France.com",
   "Popbee",
   "PropNewsTime",
   "RAXUS INC.",
@@ -176,8 +178,10 @@
   "クーリエ・ジャポン",
   "コラボカフェ",
   "スポーツナビ",
+  "ダイヤモンド・オンライン",
   "テレ東BIZ",
   "トラベル Watch",
+  "ビジネスジャーナル",
   "ファッションプレス",
   "ファミ通",
   "マイナビニュース",
@@ -195,6 +199,7 @@
   "寝屋川つーしん",
   "山陽新聞",
   "日本経済新聞",
+  "日本農業新聞",
   "日経CNBC online",
   "時事ドットコム",
   "時事通信ニュース",
@@ -217,51 +222,156 @@
   "재경일보",
   "파이낸셜뉴스"
  ],
- "count": 386,
- "detail_count": 219,
+ "count": 391,
+ "detail_count": 224,
  "digest": {
-  "headline": "ファストリ初任給増額や韓国市場での好調、新作UT発表が話題",
+  "headline": "ユニクロの新卒初任給引き上げや多彩なコラボUTの発表が話題",
   "points": [
    {
-    "text": "ファーストリテイリングが優秀な人材確保に向け、新卒初任給を8%引き上げ月給40万円に設定することが報じられました。",
+    "text": "ファーストリテイリングが新卒採用の初任給を月給40万円に引き上げ、優秀な人材の確保を目指す方針が報じられました。",
     "ids": [
-     "76176a1765480ac5",
-     "a1f4b24a5dfb8201"
+     "76176a1765480ac5"
     ]
    },
    {
-    "text": "ユニクロの韓国国内売上高が2兆ウォンを突破し、現地で消費者がユニクロへ回帰する動きが強まっています。",
+    "text": "ユニクロの衣類リペアサービスが4年で世界67店舗へ拡大しているほか、韓国国内での売上高が2兆ウォンを突破しました。",
     "ids": [
-     "49310ebe25c2fee9",
-     "643441ce545a147f"
+     "9c60be40ae0cff5f",
+     "49310ebe25c2fee9"
     ]
    },
    {
-    "text": "ファーストリテイリングを軸とした専門店市場のM&Aや新たな陣地争いの動向に関する解説が掲載されました。",
+    "text": "ハリー・ポッターや集英社100周年記念、ポケモンなど、国内外で多彩な新作コラボUTの発売予定が続々と発表されています。",
     "ids": [
-     "ae5ac5abb582ab78"
-    ]
-   },
-   {
-    "text": "集英社100周年記念やハリー・ポッター、ポケモンなど注目の新作UTコレクションが相次いで発表されました。",
-    "ids": [
-     "91dfc8b58cd1cf8d",
+     "161c02a992f1e154",
      "01489159c1638a8f",
-     "9f2c94a3691300bb"
+     "91dfc8b58cd1cf8d"
     ]
    },
    {
-    "text": "SNSでは「GU スヌーピー ルームウェア」が話題となっており、Xで3日に8件投稿されています。",
+    "text": "SNSでは「ユニクロ ポケモン UT」が急上昇し、Xで3日に10件投稿されました。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-26T00:08:19.217809+09:00",
-  "generated_at": "2026-12-29T00:08:39.036444+09:00",
-  "article_count": 21,
-  "sig": "03a4336a5882"
+  "from": "2026-12-26T10:26:32.571393+09:00",
+  "generated_at": "2026-12-29T10:26:34.091744+09:00",
+  "article_count": 24,
+  "sig": "f5425ad172f5"
  },
  "items": [
+  {
+   "id": "5e44c71d11bdf3ee",
+   "url": "https://www.agrinews.co.jp/society/index/428227",
+   "title_original": "桃前面にコラボ商品 ＪＡふくしま未来×ユニクロ「イオンモール伊達店」",
+   "source": "日本農業新聞",
+   "image": "https://www.agrinews.co.jp/media/2026/12/28/CNTS2026113000835.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-29T00:00:00+00:00",
+   "title_ja": "JAふくしま未来とユニクロイオンモール伊達店がコラボ",
+   "summary_ja": "JAふくしま未来とユニクロのイオンモール伊達店が協力し、特産の桃を前面に出したコラボ商品を展開する取り組みが報じられています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "86aec59c7a50fec8",
+   "url": "https://patch.com/georgia/across-ga/buc-ees-publix-uniqlo-popular-chains-eye-ga-expansion-2027",
+   "title_original": "Buc-ee's, Publix, Uniqlo: Popular Chains Eye GA Expansion In 2027",
+   "source": "Patch",
+   "image": "https://patch.com/img/cdn20/users/24390419/20261228/041155/styles/patch_image/public/screen-shot-2026-12-28-at-30828-pm___28161009481.png",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-28T21:11:56+00:00",
+   "title_ja": "米ジョージア州で2027年に向け店舗展開を計画",
+   "summary_ja": "ユニクロを含む人気チェーンが、2027年にアメリカ・ジョージア州での事業拡大を視野に入れていることが報じられました。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "9c60be40ae0cff5f",
+   "url": "https://biz-journal.jp/company/post_397180.html",
+   "title_original": "500円で服の穴を直すユニクロ…採算が難しい修理を4年で世界67店舗に拡大",
+   "source": "ビジネスジャーナル",
+   "image": "https://biz-journal.jp/wp-content/uploads/2026/12/post_397180_uniqlo.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-28T21:00:03+00:00",
+   "title_ja": "ユニクロの衣服修理サービス、4年で世界67店舗へ拡大",
+   "summary_ja": "採算が難しいとされる500円からの衣類リペアサービスを、ユニクロが4年で世界67店舗にまで拡大させている取り組みが伝えられています。",
+   "category": "サステナビリティ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "7a8cb2fdb204613d",
+   "url": "https://diamond.jp/articles/-/405417",
+   "title_original": "柳井正が「オフィスが揺れる」ほど社員に激怒…一緒になって叱っていた部長の“残念な末路”〈2026会員ベスト2〉",
+   "source": "ダイヤモンド・オンライン",
+   "image": "https://dol.ismcdn.jp/mwimgs/0/c/-/img_0c1c4314c4e7690b11a36a120fb36c711178299.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-28T21:00:00+00:00",
+   "title_ja": "柳井正会長の社員への叱責と組織のあり方を振り返る",
+   "summary_ja": "ファーストリテイリングの柳井正が社員に激怒した過去のエピソードや、当時の同席者の状況に焦点を当てた回顧記事です。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "161c02a992f1e154",
+   "url": "https://www.pokemon-france.com/ja/collections/uniqlo-pokemon-new-t-shirts-france-february-2027",
+   "title_original": "ユニクロ×ポケモンの新作Tシャツ全10種、フランスで2月下旬から順次発売 9.90ユーロから",
+   "source": "Pokemon-France.com",
+   "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/12/uniqlo-pokemon-2027-t-shirts-pikachu.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-28T17:30:00+00:00",
+   "title_ja": "フランスのユニクロ、ポケモン新作Tシャツ10種を2月下旬発売",
+   "summary_ja": "フランスのユニクロにて、ポケモンをモチーフにした新作Tシャツ全10種類が2月下旬より発売される。価格は9.90ユーロからの設定となる。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "4ef87c01dc11f1c0",
+   "url": "https://www.pokemon-france.com/en/collections/uniqlo-pokemon-new-t-shirts-france-february-2027",
+   "title_original": "UNIQLO × Pokémon: ten new T-shirts arrive in France from late February, starting at €9.90",
+   "source": "Pokemon-France.com",
+   "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/12/uniqlo-pokemon-2027-t-shirts-pikachu.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-28T17:30:00+00:00",
+   "title_ja": "ユニクロとポケモンがコラボ、フランスで新作Tシャツ発売へ",
+   "summary_ja": "ユニクロは、ポケモンとのコラボレーションによる新作Tシャツ全10種をフランス国内で2月下旬より順次発売する。価格は9.90ユーロから展開される予定となっている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "3688c3ecaaa97f56",
+   "url": "https://www.elle.com/uk/fashion/a74108593/clare-waight-keller-profile-2026",
+   "title_original": "How Uniqlo's Clare Waight Keller Is Elevating The High Street To New Levels",
+   "source": "ELLE",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/c6e2f8c8-fec8-484a-95c8-74668b62d7bf.jpg?crop=1xw:0.40008467400508047xh;center,top&resize=1200:*",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-28T14:00:06+00:00",
+   "title_ja": "ユニクロのクレア・ワイト・ケラーがハイストリートを格上げする手法",
+   "summary_ja": "ユニクロのデザイナーであるクレア・ワイト・ケラーが、どのようにハイストリートファッションを新たな高みへと引き上げているのかについて解説している。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "73f4aed19c400b48",
    "url": "https://news.mynavi.jp/techplus/article/20261228-5616294",
@@ -484,7 +594,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "a2fefad03bdcafd4",
@@ -500,7 +610,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "1e67403ad97bd2f0",
@@ -532,7 +642,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "76176a1765480ac5",
@@ -596,7 +706,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 5,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "c6e15a05462ac2e6",
@@ -6401,38 +6511,6 @@
    "published": "2026-11-29T08:35:33+00:00",
    "title_ja": "ユニクロが「ピーナッツ」コラボのUT2種とUVカットキャップを各1990円で展開",
    "summary_ja": "ユニクロは「ピーナッツ」とのコラボアイテムとして、チャーリー・ブラウンとライナスが描かれたデザインなどのUT2柄と、ウッドストックが施されたUVカットキャップをそれぞれ1990円で販売しています。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "de989fa2fcf3f56d",
-   "url": "https://news.yahoo.co.jp/articles/fe9dd7092dde0467462146eb85f41f844bc6b029/images/000",
-   "title_original": "【ユニクロ】47都道府県ごとデザインに「これは欲しい（ハート）」…の声！ ご当地キティで自分グッズ (LASISA)",
-   "source": "Yahoo!ニュース",
-   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26q_GW_5jrDqm_uZ_ApofajxKcFk_XPV1evDDKRe7xzu0fof_c9vMq-MHGqC-PVQFGZYVvj2tMp6hXzatybb2Kb0qejoCHLBeYQXioeucJf9_MajVguw9IzORbum_jcQ6wQ==",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-28T22:15:00+00:00",
-   "title_ja": "ユニクロが47都道府県のご当地キティデザイン商品を展開",
-   "summary_ja": "ユニクロが47都道府県ごとに異なるデザインを施した「ご当地ハローキティ」のコラボ商品を展開し、購入者の間で話題となっている。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "d4ce009ffdd30c1b",
-   "url": "https://lasisa.net/post/172652",
-   "title_original": "【ユニクロ】47都道府県の「キティちゃん」…！ Tシャツなどにプリントして、“自分だけ”のアイテムに♪",
-   "source": "LASISA",
-   "image": "https://lasisa.net/wp-content/uploads/2027/11/261127-kt-00.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-28T22:00:00+00:00",
-   "title_ja": "ユニクロで47都道府県のハローキティをTシャツ等にプリントできる新企画",
-   "summary_ja": "ユニクロにて、47都道府県の限定デザインを施した「ハローキティ」のプリント企画が登場した。Tシャツなどの対象アイテムに好みの柄をプリントし、自分だけのオリジナル商品を仕上げることができる。",
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,

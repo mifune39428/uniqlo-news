@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T00:05:04.651240+09:00",
+ "updated_at": "2026-12-29T10:23:32.029587+09:00",
  "criteria": {
   "title": "レビュー人気の判断基準",
   "formula": "点数 ＝ 直近7日のレビュー増加数 × 勢い ＋ 見出しに出た回数 × 5",
@@ -19,7 +19,7 @@
  ],
  "history_since": "2026-09-19",
  "history_days": 17,
- "catalog_size": 3004,
+ "catalog_size": 3006,
  "count": 46,
  "items": [
   {
@@ -35,13 +35,13 @@
    "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/471601/item/jpgoods_09_471601_3x4.jpg",
    "url": "https://www.uniqlo.com/jp/ja/products/E471601-000/00?colorDisplayCode=09",
    "rating": 4.4,
-   "reviews": 17183,
-   "reviews7": 136,
+   "reviews": 17182,
+   "reviews7": 135,
    "capped": false,
    "prev7": 184,
    "mentions7": 0,
    "mention_titles": [],
-   "score": 139,
+   "score": 138,
    "momentum": 1.02,
    "new": false,
    "rising": false
@@ -150,32 +150,8 @@
    "rising": false
   },
   {
-   "key": "UQ:E449753-000",
-   "rank": 6,
-   "brand": "ユニクロ",
-   "name": "ファーリーフリースフルジップジャケット",
-   "genders": [
-    "ウィメンズ"
-   ],
-   "price": 2990,
-   "promo": null,
-   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/449753/item/jpgoods_36_449753_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E449753-000/00?colorDisplayCode=36",
-   "rating": 4.4,
-   "reviews": 13706,
-   "reviews7": 91,
-   "capped": false,
-   "prev7": 84,
-   "mentions7": 0,
-   "mention_titles": [],
-   "score": 92,
-   "momentum": 1.01,
-   "new": false,
-   "rising": false
-  },
-  {
    "key": "UQ:E486107-000",
-   "rank": 7,
+   "rank": 6,
    "brand": "ユニクロ",
    "name": "ウォームボアスウェットパンツ",
    "genders": [
@@ -209,6 +185,30 @@
    "rising": false
   },
   {
+   "key": "UQ:E449753-000",
+   "rank": 7,
+   "brand": "ユニクロ",
+   "name": "ファーリーフリースフルジップジャケット",
+   "genders": [
+    "ウィメンズ"
+   ],
+   "price": 2990,
+   "promo": null,
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/449753/item/jpgoods_36_449753_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E449753-000/00?colorDisplayCode=36",
+   "rating": 4.4,
+   "reviews": 13704,
+   "reviews7": 89,
+   "capped": false,
+   "prev7": 84,
+   "mentions7": 0,
+   "mention_titles": [],
+   "score": 90,
+   "momentum": 1.01,
+   "new": false,
+   "rising": false
+  },
+  {
    "key": "UQ:E470143-000",
    "rank": 8,
    "brand": "ユニクロ",
@@ -221,13 +221,13 @@
    "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/470143/item/jpgoods_10_470143_3x4.jpg",
    "url": "https://www.uniqlo.com/jp/ja/products/E470143-000/00?colorDisplayCode=10",
    "rating": 4.5,
-   "reviews": 10468,
-   "reviews7": 89,
+   "reviews": 10467,
+   "reviews7": 88,
    "capped": false,
    "prev7": 111,
    "mentions7": 0,
    "mention_titles": [],
-   "score": 91,
+   "score": 90,
    "momentum": 1.02,
    "new": false,
    "rising": false
@@ -475,8 +475,38 @@
    "rising": false
   },
   {
-   "key": "UQ:E488760-000",
+   "key": "UQ:E487239-000",
    "rank": 19,
+   "brand": "ユニクロ",
+   "name": "ウォームスマートパンツ",
+   "genders": [
+    "メンズ"
+   ],
+   "price": 3990,
+   "promo": 3990,
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487239/item/jpgoods_08_487239_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E487239-000/00?colorDisplayCode=08",
+   "rating": 4.3,
+   "reviews": 396,
+   "reviews7": 49,
+   "capped": false,
+   "prev7": 60,
+   "mentions7": 1,
+   "mention_titles": [
+    {
+     "t": "「感動パンツからの買い替えです」 ユニクロの“ウォームスマートパンツ”が4990円→3990円に 「とっても暖かくて大変満足」「会社でスーツの代わりに着用しています」（画像） | ウェア ねとらぼリサーチ",
+     "s": "ねとらぼ",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyTzk0Z3hWcU5wbnBMMkZsZXlMLUlYU3ZJenhHd3dRejBCdEQ3czQ5ek9RR21qbVlDZDA3U1owbkxRaUxmNDhBZERyc183TUl3WEg2TjNpeVRvY1BUejBFQ3lZWWNPOTc4UVo0?oc=5"
+    }
+   ],
+   "score": 66,
+   "momentum": 1.25,
+   "new": false,
+   "rising": false
+  },
+  {
+   "key": "UQ:E488760-000",
+   "rank": 20,
    "brand": "ユニクロ",
    "name": "ラムVネックカーディガン",
    "genders": [
@@ -512,7 +542,7 @@
   },
   {
    "key": "UQ:E481442-000",
-   "rank": 20,
+   "rank": 21,
    "brand": "ユニクロ",
    "name": "極暖ヒートテックカシミヤブレンドタートルT/9分袖",
    "genders": [
@@ -531,30 +561,6 @@
    "mention_titles": [],
    "score": 62,
    "momentum": 1.03,
-   "new": false,
-   "rising": false
-  },
-  {
-   "key": "UQ:E487239-000",
-   "rank": 21,
-   "brand": "ユニクロ",
-   "name": "ウォームスマートパンツ",
-   "genders": [
-    "メンズ"
-   ],
-   "price": 3990,
-   "promo": 3990,
-   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/487239/item/jpgoods_08_487239_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E487239-000/00?colorDisplayCode=08",
-   "rating": 4.3,
-   "reviews": 396,
-   "reviews7": 49,
-   "capped": false,
-   "prev7": 60,
-   "mentions7": 0,
-   "mention_titles": [],
-   "score": 61,
-   "momentum": 1.25,
    "new": false,
    "rising": false
   },
@@ -1021,48 +1027,8 @@
    "rising": false
   },
   {
-   "key": "UQ:E490387-000",
-   "rank": 40,
-   "brand": "ユニクロ",
-   "name": "バレルパンツ",
-   "genders": [
-    "キッズ"
-   ],
-   "price": 1990,
-   "promo": null,
-   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/490387/item/goods_65_490387_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E490387-000/00?colorDisplayCode=65",
-   "rating": 0,
-   "reviews": 0,
-   "reviews7": 0,
-   "capped": false,
-   "prev7": 0,
-   "mentions7": 4,
-   "mention_titles": [
-    {
-     "t": "「もう4着目です」ユニクロのバレルパンツが好評「脚長効果あり」「3本目買いました」（Fav-Log by ITmedia）",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/9b9797c0c452c943026b6775c713705e8a4f36e7"
-    },
-    {
-     "t": "「もう4着目です」ユニクロのバレルパンツが好評「脚長効果あり」「3本目買いました」（画像） | ボトムス Fav-Log by ITmedia",
-     "s": "ねとらぼ",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wSzBRMkV0MFpQNmd0cnhDYngyVWthWjVPUmZhcUxhaTk2ZUZaUGE2ZHNyVWdJNHVxQkN3dWNIM0dZMjdvQ2k4UjBUNFJXUmxnWExGbzM4U0V2NnZhUTdybWRRQWY?oc=5"
-    },
-    {
-     "t": "【ユニクロの2026年ヒットモノ】大賞は完売続出の4,990円バレルパンツ！全世代指名買いフリース＆品薄ポロセーターも優秀賞",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/f6b39c3de98bd7e3395881c2a8a327114a302cd1"
-    }
-   ],
-   "score": 20,
-   "momentum": 1,
-   "new": false,
-   "rising": false
-  },
-  {
    "key": "UQ:E478123-000",
-   "rank": 41,
+   "rank": 40,
    "brand": "ユニクロ",
    "name": "パフテックウォッシャブルパーカ",
    "genders": [
@@ -1086,7 +1052,7 @@
   },
   {
    "key": "UQ:E493115-000",
-   "rank": 42,
+   "rank": 41,
    "brand": "ユニクロ",
    "name": "腹巻きレギンス",
    "genders": [
@@ -1109,8 +1075,88 @@
    "rising": false
   },
   {
-   "key": "UQ:E478628-000",
+   "key": "UQ:E489012-000",
+   "rank": 42,
+   "brand": "ユニクロ",
+   "name": "クルーネックT",
+   "genders": [
+    "キッズ"
+   ],
+   "price": 990,
+   "promo": 990,
+   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489012/item/goods_01_489012_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E489012-000/00?colorDisplayCode=01",
+   "rating": 4.9,
+   "reviews": 10,
+   "reviews7": 1,
+   "capped": false,
+   "prev7": 1,
+   "mentions7": 3,
+   "mention_titles": [
+    {
+     "t": "【ユニクロのカラーインナー】40代主婦がカシミアブレンドクルーネックTを購入しました",
+     "s": "LEE",
+     "u": "https://lee.hpplus.jp/100nintai/3853661"
+    },
+    {
+     "t": "「ないと困る」ユニクロの2490円“極暖”クルーネックTが好評「薄くて軽く肌触りがいい」「着ぶくれしない」 (Fav-Log by ITmedia)",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/58867051ab338dbf88a79638528c46bdd3dae3e5/images/000"
+    },
+    {
+     "t": "「ないと困る」ユニクロの2490円“極暖”クルーネックTが好評「薄くて軽く肌触りがいい」「着ぶくれしない」（1/2） | トップス Fav-Log by ITmedia",
+     "s": "ねとらぼ",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hVWdDU093WUlzV1VnNlREeFRyTjY1NFdmb0xqbFUyUFZQWU5GXzJJdzJTdDc5WkRtZkhKUEt0aGl5eE1FR0VnQ2lMeXFCajhjRXlBTUU5Q1IwbklO0gFiQVVfeXFMTXg5Q3BYZEhtTVRpNlk4RF8zNi0zMG1pX1AwWUVyZ2J3Mkg0UU9uM1VONTBod1RsWXNDMVk4LS1XS1YzQ0w5aDdHRjY4Sk45N01abC1VMWRjSmhhMjItT0JtV0E?oc=5"
+    }
+   ],
+   "score": 16,
+   "momentum": 1.2,
+   "new": false,
+   "rising": false
+  },
+  {
+   "key": "UQ:E490387-000",
    "rank": 43,
+   "brand": "ユニクロ",
+   "name": "バレルパンツ",
+   "genders": [
+    "キッズ"
+   ],
+   "price": 1990,
+   "promo": null,
+   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/490387/item/goods_65_490387_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E490387-000/00?colorDisplayCode=65",
+   "rating": 0,
+   "reviews": 0,
+   "reviews7": 0,
+   "capped": false,
+   "prev7": 0,
+   "mentions7": 3,
+   "mention_titles": [
+    {
+     "t": "「もう4着目です」ユニクロのバレルパンツが好評「脚長効果あり」「3本目買いました」（Fav-Log by ITmedia）",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/9b9797c0c452c943026b6775c713705e8a4f36e7"
+    },
+    {
+     "t": "「もう4着目です」ユニクロのバレルパンツが好評「脚長効果あり」「3本目買いました」（画像） | ボトムス Fav-Log by ITmedia",
+     "s": "ねとらぼ",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wSzBRMkV0MFpQNmd0cnhDYngyVWthWjVPUmZhcUxhaTk2ZUZaUGE2ZHNyVWdJNHVxQkN3dWNIM0dZMjdvQ2k4UjBUNFJXUmxnWExGbzM4U0V2NnZhUTdybWRRQWY?oc=5"
+    },
+    {
+     "t": "【ユニクロの2026年ヒットモノ】大賞は完売続出の4,990円バレルパンツ！全世代指名買いフリース＆品薄ポロセーターも優秀賞",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/f6b39c3de98bd7e3395881c2a8a327114a302cd1"
+    }
+   ],
+   "score": 15,
+   "momentum": 1,
+   "new": false,
+   "rising": false
+  },
+  {
+   "key": "UQ:E478628-000",
+   "rank": 44,
    "brand": "ユニクロ",
    "name": "極暖ヒートテックコットンクルーネックTシャツ",
    "genders": [
@@ -1134,7 +1180,7 @@
   },
   {
    "key": "UQ:E486658-000",
-   "rank": 44,
+   "rank": 45,
    "brand": "ユニクロ",
    "name": "ソフトニットフリースクルーネックTシャツ",
    "genders": [
@@ -1153,41 +1199,6 @@
    "mention_titles": [],
    "score": 12,
    "momentum": 1.19,
-   "new": false,
-   "rising": false
-  },
-  {
-   "key": "UQ:E489012-000",
-   "rank": 45,
-   "brand": "ユニクロ",
-   "name": "クルーネックT",
-   "genders": [
-    "キッズ"
-   ],
-   "price": 990,
-   "promo": 990,
-   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489012/item/goods_01_489012_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E489012-000/00?colorDisplayCode=01",
-   "rating": 4.9,
-   "reviews": 10,
-   "reviews7": 1,
-   "capped": false,
-   "prev7": 1,
-   "mentions7": 2,
-   "mention_titles": [
-    {
-     "t": "「ないと困る」ユニクロの2490円“極暖”クルーネックTが好評「薄くて軽く肌触りがいい」「着ぶくれしない」 (Fav-Log by ITmedia)",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/58867051ab338dbf88a79638528c46bdd3dae3e5/images/000"
-    },
-    {
-     "t": "「ないと困る」ユニクロの2490円“極暖”クルーネックTが好評「薄くて軽く肌触りがいい」「着ぶくれしない」（1/2） | トップス Fav-Log by ITmedia",
-     "s": "ねとらぼ",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hVWdDU093WUlzV1VnNlREeFRyTjY1NFdmb0xqbFUyUFZQWU5GXzJJdzJTdDc5WkRtZkhKUEt0aGl5eE1FR0VnQ2lMeXFCajhjRXlBTUU5Q1IwbklO0gFiQVVfeXFMTXg5Q3BYZEhtTVRpNlk4RF8zNi0zMG1pX1AwWUVyZ2J3Mkg0UU9uM1VONTBod1RsWXNDMVk4LS1XS1YzQ0w5aDdHRjY4Sk45N01abC1VMWRjSmhhMjItT0JtV0E?oc=5"
-    }
-   ],
-   "score": 11,
-   "momentum": 1.2,
    "new": false,
    "rising": false
   },
