@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T22:20:33.200018+09:00",
+ "updated_at": "2026-12-31T08:03:19.466991+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -29,14 +29,12 @@
   "Apparel Resources",
   "BAILA（バイラ）",
   "Barcelona Secreta",
-  "Battersea Power Station",
   "BeritaJejaring.co.id",
   "BigGo Finance",
   "BigGo ファイナンス",
   "Bloomberg",
   "Borneo Bulletin",
   "Business Insider Japan",
-  "BusinessLine",
   "CBS News",
   "Chain Store Age",
   "Chosunbiz",
@@ -106,7 +104,6 @@
   "Popbee",
   "RAXUS INC.",
   "RBB TODAY",
-  "Rafu Shimpo",
   "Record China",
   "Retail Insider",
   "Retail News Asia",
@@ -170,7 +167,6 @@
   "www.marketscreener.com",
   "www.razonysaber.com",
   "│BABYDOT（ベイビードット）",
-  "いわき民報社",
   "ぐんぐるブログ",
   "にじめん",
   "ねとらぼ",
@@ -183,6 +179,7 @@
   "クーリエ・ジャポン",
   "コラボカフェ",
   "ダイヤモンド・オンライン",
+  "ダイヤモンド・チェーンストア",
   "テレ東BIZ",
   "トラベル Watch",
   "ビジネスジャーナル",
@@ -227,12 +224,18 @@
   "파이낸셜뉴스"
  ],
  "count": 391,
- "detail_count": 227,
+ "detail_count": 225,
  "digest": {
-  "headline": "ユニクロ韓国で過去最高業績、北米成長や新作UT情報も続々",
+  "headline": "ファーストリテイリング新卒初任給引き上げ、韓国で過去最高業績",
   "points": [
    {
-    "text": "ユニクロの韓国事業が売上高2兆ウォンを突破し、不買運動から7年を経て過去最高の業績を記録しました。",
+    "text": "ファーストリテイリングは、2027年3月に入社する新卒社員の初任給を引き上げる方針を固めた。",
+    "ids": [
+     "225c20ab01d2ce15"
+    ]
+   },
+   {
+    "text": "ユニクロは韓国市場で不買運動から7年を経て売上高が過去最高を更新するなど、業績が大きく回復している。",
     "ids": [
      "a49f9493aa419755",
      "3d0ad84aaedb5866",
@@ -240,32 +243,49 @@
     ]
    },
    {
-    "text": "ユニクロの北米事業が前年比35％成長を達成したほか、衣類リペアサービスが世界67店舗へ拡大しました。",
-    "ids": [
-     "ac1b2b78e9c2e5cb",
-     "9c60be40ae0cff5f"
-    ]
-   },
-   {
-    "text": "ユニクロとセオリーのコラボ新作ダウンが元日に発売されるほか、ポケモンやハリー・ポッターなどの新作UT情報も発表されました。",
+    "text": "ユニクロとセオリーのコラボによる新作ダウンジャケット2型が元日に発売されるほか、各コラボUTの発売も発表された。",
     "ids": [
      "f4db6c89c7956207",
-     "161c02a992f1e154",
-     "01489159c1638a8f"
+     "4e28650ea58d83a5",
+     "685a7eab80163c13"
     ]
    },
    {
-    "text": "SNSではユニクロのハイキュー UTが継続人気を集め、Xで5件の投稿と580件の反応を記録しています。",
+    "text": "ユニクロの衣服修理サービスが4年で世界67店舗へ拡大したほか、北米事業の成長やイベント開催なども伝えられている。",
+    "ids": [
+     "9c60be40ae0cff5f",
+     "ac1b2b78e9c2e5cb",
+     "bd6a0c2fc49027cb"
+    ]
+   },
+   {
+    "text": "SNSでは「ユニクロ ハイキュー UT」がXで4件投稿されています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-27T22:32:03.001435+09:00",
-  "generated_at": "2026-12-30T22:32:42.400595+09:00",
+  "from": "2026-12-28T08:08:15.999561+09:00",
+  "generated_at": "2026-12-31T08:08:18.046348+09:00",
   "article_count": 24,
-  "sig": "83ebc16a6c0a"
+  "sig": "12b49a80598d"
  },
  "items": [
+  {
+   "id": "685a7eab80163c13",
+   "url": "https://www.excite.co.jp/news/article/Nijimen_0000000000693569/image/4",
+   "title_original": "帽子をたくさん被ったスヌーピーがお茶目♪ ユニクロ「UT」×『ピーナッツ』第2弾が2027年3月上旬に販売予定",
+   "source": "Excite エキサイト",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-30T11:43:00+00:00",
+   "title_ja": "ユニクロのUTピーナッツ第2弾が2027年3月上旬発売",
+   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」と『ピーナッツ』のコラボレーション第第2弾が、2027年3月上旬に発売される予定であることが発表されました。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
   {
    "id": "a49f9493aa419755",
    "url": "https://www.fashiontimes.co.uk/uniqlo-south-korea-record-sales-boycott-recovery-1770672",
@@ -296,7 +316,7 @@
    "category": "広告・タレント",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "c4355f93eb808636",
@@ -312,7 +332,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "a3e33ddfa53a87e9",
@@ -328,7 +348,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "21ff52c73e9e79cd",
@@ -360,7 +380,7 @@
    "category": "海外展開",
    "brand": "グループ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "f4db6c89c7956207",
@@ -424,7 +444,7 @@
    "category": "店舗・出店",
    "brand": "グループ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "5f48fb846d52b65d",
@@ -488,7 +508,23 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
+  },
+  {
+   "id": "f713f86bcc9ade7b",
+   "url": "https://yomuno.jp/posts/146240",
+   "title_original": "ワンピースとスペシャルコラボ！【ユニクロ】「Tシャツ1枚につき、500円を熊本県へ寄付」最新2選",
+   "source": "ヨムーノ",
+   "image": "https://image.yomuno.jp/store/article/146240/header_image/large-d462657d2b5b1e072183618f9d6c2fb0.jpeg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-29T17:29:28+00:00",
+   "title_ja": "ユニクロ、ワンピースコラボTシャツの売上から熊本へ寄付",
+   "summary_ja": "ユニクロがワンピースとコラボレーションしたTシャツを発売。Tシャツ1枚につき500円が熊本県へ寄付される取り組みを実施し、最新の2アイテムが紹介されています。",
+   "category": "サステナビリティ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "5c89674fc1f9adea",
@@ -680,7 +716,7 @@
    "category": "海外展開",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "3688c3ecaaa97f56",
@@ -712,6 +748,22 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 1,
+   "has_detail": true
+  },
+  {
+   "id": "225c20ab01d2ce15",
+   "url": "https://diamond-rm.net/flash_news/568672",
+   "title_original": "ファーストリテイリング、新卒社員の初任給を引き上げ 2027年3月入社から",
+   "source": "ダイヤモンド・チェーンストア",
+   "image": "https://diamond-rm.imgix.net/wp-content/uploads/2025/04/jpp084205106.jpg?auto=format%2Ccompress&ixlib=php-3.3.0",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-28T02:30:14+00:00",
+   "title_ja": "ファーストリテイリング、2027年3月入社から新卒初任給を引き上げ",
+   "summary_ja": "ファーストリテイリングは、2027年3月に入社する新卒社員の初任給を引き上げる方針を固めた。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 5,
    "has_detail": true
   },
   {
@@ -825,6 +877,22 @@
    "brand": "ユニクロ",
    "importance": 4,
    "detail_tries": 2
+  },
+  {
+   "id": "921a0254c6e03261",
+   "url": "https://www.sanyonews.jp/article/1966180?kw=%E7%A6%8F",
+   "title_original": "熊本駅直結「アミュプラザくまもと」きょうから通常営業 ユニクロ「お客様と従業員の安全を最優先」 マクドナルドなど一部店舗は臨時休業中【令和8年熊本地震】",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/d/4/b/6/d4b683bfa9489f1194f50beacc476001_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-27T18:55:22+00:00",
+   "title_ja": "アミュプラザくまもとが通常営業を再開、ユニクロは安全最優先で営業",
+   "summary_ja": "熊本地震の影響を受けていた熊本駅直結のアミュプラザくまもとが通常営業を再開した。ユニクロはお客様と従業員の安全を最優先に対応している。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "e09d89940201eada",
@@ -6456,70 +6524,6 @@
    "category": "その他",
    "brand": "ユニクロ",
    "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "7b474bd4ee396cb7",
-   "url": "https://rafu.com/2026/11/an-evening-exploring-uniqlos-global-initiatives",
-   "title_original": "An Evening Exploring Uniqlo’s Global Initiatives",
-   "source": "Rafu Shimpo",
-   "image": "https://rafu.com/wp-content/uploads/2026/11/koji-yanai.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-30T18:58:54+00:00",
-   "title_ja": "ユニクロが世界で展開する取り組みを紹介、グローバル施策を探求するイベントを開催",
-   "summary_ja": "ユニクロが世界各地で展開している様々なグローバルな取り組みや施策について紹介し、同社の国際的な活動や社会貢献への理解を深めるためのイベントが開催された。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "de15769dbb6bcea9",
-   "url": "https://www.thehindubusinessline.com/news/uniqlo-expands-bengaluru-presence-with-new-rmz-ecoworld-store/article71761239.ece",
-   "title_original": "Uniqlo expands Bengaluru presence with new RMZ Ecoworld store",
-   "source": "BusinessLine",
-   "image": "https://bl-i.thgim.com/public/incoming/c8evzl/article71761980.ece/alternates/LANDSCAPE_1200/2026-11-05T105242Z_1221401733_RC2LHOAU84QE_RTRMADP_3_CHINA-TRADE-EXPO.JPG",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-30T14:53:10+00:00",
-   "title_ja": "ユニクロがインド・ベンガルールに新規店舗を出店",
-   "summary_ja": "ユニクロがインドのベンガルールにあるRMZエコワールドに新しい店舗をオープンし、同地域での出店をさらに拡大させました。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "0cb9d388ddbc9a8e",
-   "url": "https://batterseapowerstation.co.uk/events/arigato-festival-at-uniqlo",
-   "title_original": "Arigato Festival at UNIQLO",
-   "source": "Battersea Power Station",
-   "image": "https://batterseapowerstation.co.uk/content/uploads/2026/11/600x600-kv-livestation.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-30T14:35:37+00:00",
-   "title_ja": "バッターシー発電所でユニクロの「アリガトフェスティバル」開催",
-   "summary_ja": "バッターシー・パワー・ステーションにて、ユニクロによるお客様への感謝を伝えるイベント「アリガトフェスティバル」が実施されます。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "f84cc5309da06228",
-   "url": "https://iwaki-minpo.co.jp/news/2026/11/315788",
-   "title_original": "難民に服届ける活動に協力 いわき商業情報高四倉校舎 地域に呼びかけ２１００着集める",
-   "source": "いわき民報社",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-30T14:10:23+00:00",
-   "title_ja": "いわき商業情報高四倉校舎が難民支援の古着回収を実施",
-   "summary_ja": "いわき商業情報高四倉校舎が地域に協力を呼びかけ、ユニクロなどが取り組む難民への服を届ける活動に向けて2100着を集めました。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
    "has_detail": true
   }
  ]
