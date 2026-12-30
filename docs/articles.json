@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T13:01:06.216570+09:00",
+ "updated_at": "2026-12-30T22:20:33.200018+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -22,6 +22,7 @@
   "AFPBB News",
   "ALBA Net",
   "AOL.com",
+  "Adgully",
   "AdverTimes.（アドタイ） by 宣伝会議",
   "AnimeMojo.com",
   "AppBank",
@@ -49,6 +50,7 @@
   "Enduins",
   "Essential Japan",
   "Excite エキサイト",
+  "Fashion Times UK",
   "Fashion United",
   "Fashionsnap.com",
   "Fast Company",
@@ -60,7 +62,6 @@
   "Glossy",
   "GoNintendo",
   "GoodsPress Web",
-  "Grazia Singapore",
   "HOME広島ホームテレビ",
   "Howl.Link",
   "Hypebeast",
@@ -103,7 +104,6 @@
   "Pirates and Princesses",
   "Pokemon-France.com",
   "Popbee",
-  "PropNewsTime",
   "RAXUS INC.",
   "RBB TODAY",
   "Rafu Shimpo",
@@ -157,6 +157,7 @@
   "Yahoo!ニュース",
   "Your Oregon News",
   "fashion headline",
+  "graziamagazine.com",
   "https://mediadogs.jp/",
   "lasisa.net",
   "mi-mollet（ミモレ）",
@@ -212,6 +213,7 @@
   "物流ニュースのLNEWS",
   "玩具人 TOY PEOPLE",
   "産経ニュース",
+  "神戸ジャーナル",
   "繊研新聞",
   "西日本新聞me",
   "訪日ラボ",
@@ -224,53 +226,142 @@
   "재경일보",
   "파이낸셜뉴스"
  ],
- "count": 385,
- "detail_count": 226,
+ "count": 391,
+ "detail_count": 227,
  "digest": {
-  "headline": "ユニクロの国内外での展開や新作コラボ情報が続々発表",
+  "headline": "ユニクロ韓国で過去最高業績、北米成長や新作UT情報も続々",
   "points": [
    {
-    "text": "ユニクロとセオリーのコラボによる新作ダウンジャケット2型が、2027年1月1日に発売されることが決定しました。",
+    "text": "ユニクロの韓国事業が売上高2兆ウォンを突破し、不買運動から7年を経て過去最高の業績を記録しました。",
+    "ids": [
+     "a49f9493aa419755",
+     "3d0ad84aaedb5866",
+     "1fecb5442e5d66bd"
+    ]
+   },
+   {
+    "text": "ユニクロの北米事業が前年比35％成長を達成したほか、衣類リペアサービスが世界67店舗へ拡大しました。",
+    "ids": [
+     "ac1b2b78e9c2e5cb",
+     "9c60be40ae0cff5f"
+    ]
+   },
+   {
+    "text": "ユニクロとセオリーのコラボ新作ダウンが元日に発売されるほか、ポケモンやハリー・ポッターなどの新作UT情報も発表されました。",
     "ids": [
      "f4db6c89c7956207",
-     "4e28650ea58d83a5"
-    ]
-   },
-   {
-    "text": "ユニクロが韓国市場で過去最高となる売上高を記録し、売上や支持が回復傾向にあることが報じられました。",
-    "ids": [
-     "1fecb5442e5d66bd",
-     "2d8fce0254c28532",
-     "49310ebe25c2fee9"
-    ]
-   },
-   {
-    "text": "フランスでのポケモン新作TシャツやアメリカでのジブリコラボUT、「ハリー・ポッター」新作UTなど多様なコラボが発表されています。",
-    "ids": [
      "161c02a992f1e154",
-     "01489159c1638a8f",
-     "3a7c4fafa15ff0cb"
+     "01489159c1638a8f"
     ]
    },
    {
-    "text": "テニス選手のエマ・ラドゥカヌが全豪オープン向けの新ブランド衣装を初披露しました。",
-    "ids": [
-     "f1023f8528e02b48",
-     "5c89674fc1f9adea"
-    ]
-   },
-   {
-    "text": "SNSでは「GU スヌーピー ルームウェア」がXで10件投稿されています。",
+    "text": "SNSではユニクロのハイキュー UTが継続人気を集め、Xで5件の投稿と580件の反応を記録しています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-27T13:06:13.085703+09:00",
-  "generated_at": "2026-12-30T13:06:18.286706+09:00",
+  "from": "2026-12-27T22:32:03.001435+09:00",
+  "generated_at": "2026-12-30T22:32:42.400595+09:00",
   "article_count": 24,
-  "sig": "9087918d55ed"
+  "sig": "83ebc16a6c0a"
  },
  "items": [
+  {
+   "id": "a49f9493aa419755",
+   "url": "https://www.fashiontimes.co.uk/uniqlo-south-korea-record-sales-boycott-recovery-1770672",
+   "title_original": "Boycott No More?: Uniqlo Stages $1.5 Billion Comeback in South Korea Seven Years After Japan Row",
+   "source": "Fashion Times UK",
+   "image": "https://d.fashiontimes.co.uk/en/full/1789269/uniqlo-south-korea-boycott.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-30T11:14:56+00:00",
+   "title_ja": "ユニクロが韓国市場で15億ドル規模の劇的な業績回復を達成",
+   "summary_ja": "不買運動から7年が経過し、ユニクロが韓国市場で15億ドル規模の業績復活を遂げていることが報じられた。現地での売上回復とブランド支持の再拡大が進み、市場での存在感を高めている。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "557a2fd4db3956ad",
+   "url": "https://www.adgully.com/post/25561/kriti-sanon-to-jasprit-bumrah-how-uniqlo-made-its-2026-brand-stories-count",
+   "title_original": "Kriti Sanon to Jasprit Bumrah: How UNIQLO made its 2026 brand stories count",
+   "source": "Adgully",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-30T10:55:00+00:00",
+   "title_ja": "クリティ・サノンら著名人を起用したユニクロの2026年施策",
+   "summary_ja": "クリティ・サノンやジャスプリット・ブムラら著名人を起用し、ユニクロが2026年に展開したブランドストーリーやマーケティング施策の成果を振り返る記事。",
+   "category": "広告・タレント",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "c4355f93eb808636",
+   "url": "https://news.yahoo.co.jp/articles/f0df54e44e9f540b6b3b39a8e340b2486a0223d5",
+   "title_original": "ユニクロに「スヌーピー」男女兼用の新作UTが楽しみ！さりげないユーモアを表現した全4種（インサイド）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261230-00000020-isd-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-30T08:10:03+00:00",
+   "title_ja": "ユニクロがスヌーピーをあしらった男女兼用の新作UT全4種を発売へ",
+   "summary_ja": "ユニクロのUTから、スヌーピーとコラボレーションした男女兼用の新作コレクション全4種が登場する。さりげないユーモアが表現されたデザインとなっておりファンの期待を集めている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "a3e33ddfa53a87e9",
+   "url": "https://s.inside-games.jp/article/img/2026/12/30/193521/1820094.html",
+   "title_original": "ユニクロに「スヌーピー」男女兼用の新作UTが楽しみ！さりげないユーモアを表現した全4種 5枚目の写真・画像",
+   "source": "インサイド",
+   "image": "https://www.inside-games.jp/imgs/p/qCesLc4C5kgKEmOgg5jIu28IuwZxBQQDAgEA/1820094.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-30T08:10:03+00:00",
+   "title_ja": "ユニクロからスヌーピーの新作UTが登場　男女兼用のユーモアある全4種",
+   "summary_ja": "ユニクロから「スヌーピー」をあしらった男女兼用の新作UTコレクションが登場する。さりげないユーモアが表現されたグラフィックが特徴で、全4種類のバリエーションが展開されている。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "21ff52c73e9e79cd",
+   "url": "https://kobe-journal.com/archives/9554866443.html",
+   "title_original": "三宮センター街にある『GU』が1月に「一時閉店」へ。リニューアルで規模も変わるみたい",
+   "source": "神戸ジャーナル",
+   "image": "https://kobe-journal.com/web/images/2026/12/IMG_2369-22.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-30T08:00:53+00:00",
+   "title_ja": "神戸の三宮センター街にあるGUがリニューアルに伴い1月に一時閉店へ",
+   "summary_ja": "神戸の三宮センター街に位置するジーユーの店舗が、店舗改装のため1月に一時閉店することが明らかになった。リニューアルオープンに向けて店舗の規模や仕様が変更される予定となっている。",
+   "category": "店舗・出店",
+   "brand": "GU",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "3d0ad84aaedb5866",
+   "url": "https://retailnews.asia/uniqlo-operator-frl-korea-posts-record-2-01-trillion-won-revenue",
+   "title_original": "Uniqlo Operator FRL Korea Posts Record 2.01 Trillion Won Revenue",
+   "source": "Retail News Asia",
+   "image": "https://i0.wp.com/crm.retailnews.asia/wp-content/uploads/2015/08/brands_uniqlo_main.jpg?w=1600&quality=72&strip=all&ssl=1",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-30T06:33:13+00:00",
+   "title_ja": "韓国ユニクロ運営会社が過去最高業績　売上高2兆ウォンを突破",
+   "summary_ja": "韓国でユニクロ事業を展開するFRL Koreaの売上高が2兆100億ウォンに達し、過去最高を更新したことが明らかになった。現地市場での好調な販売が業績を大きく押し上げている。",
+   "category": "海外展開",
+   "brand": "グループ",
+   "importance": 4,
+   "detail_tries": 1
+  },
   {
    "id": "f4db6c89c7956207",
    "url": "https://news.yahoo.co.jp/articles/ee3f35b553160d35d7708074c3d207ce6cf77cb4/images/000",
@@ -285,7 +376,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "bd6a0c2fc49027cb",
@@ -318,6 +409,22 @@
    "brand": "ユニクロ",
    "importance": 4,
    "has_detail": true
+  },
+  {
+   "id": "bfeab52a0cc7a84e",
+   "url": "https://www.sanyonews.jp/article/2001747",
+   "title_original": "【千葉】「ミーナ津田沼」刷新、ユニクロ・GU・モスバーガー・吉野家・コメダ喫茶・やよい軒まで集結へ【テナント一覧】",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/f/c/1/f/fc1f1a8105b9420b28810ff015eab31e_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-30T01:14:02+00:00",
+   "title_ja": "千葉の「ミーナ津田沼」がリニューアル　ユニクロやGUなど集結へ",
+   "summary_ja": "千葉県にある商業施設「ミーナ津田沼」のリニューアルに伴い、ユニクロやGUをはじめ、各種飲食店など多様な主要テナントが一堂に集結することが明らかになった。",
+   "category": "店舗・出店",
+   "brand": "グループ",
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "5f48fb846d52b65d",
@@ -366,6 +473,22 @@
    "brand": "ユニクロ",
    "importance": 4,
    "has_detail": true
+  },
+  {
+   "id": "249dafde14a18b7d",
+   "url": "https://www.sanyonews.jp/article/1959607?rct=oricon_news&kw=%E5%8C%BB%E7%99%82",
+   "title_original": "ユニクロ「UT」、新作「マリオカート」デザイン8・10発売 キッズはスウェットも展開",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/0/f/a/c/0facfbe012a0dbce0e118b75fb9c3127_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-29T17:30:53+00:00",
+   "title_ja": "ユニクロ「UT」から「マリオカート」の新作が8月10日に発売",
+   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」から、人気ゲーム「マリオカート」をモチーフにした新作コレクションが8月10日に登場する。キッズ向けにはスウェットアイテムも展開される。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
   },
   {
    "id": "5c89674fc1f9adea",
@@ -544,6 +667,22 @@
    "has_detail": true
   },
   {
+   "id": "0bc5c8e205f6b52c",
+   "url": "https://graziamagazine.com/articles/cate-blanchett-still-wore-the-denim-jacket-she-got-at-16-her-sons-had-begun-raiding-her-wardrobe/uniqlo-the-art-science-of-lifewear-at-moma-museum-of-modern-art-nyc-new-york-united-states-15-sep-2025",
+   "title_original": "UNIQLO: The Art & Science of LifeWear at MoMA, Museum of Modern Art, NYC, New York, United States - 15 Sep 2025",
+   "source": "graziamagazine.com",
+   "image": "https://graziamagazine.com/articles/cate-blanchett-still-wore-the-denim-jacket-she-got-at-16-her-sons-had-begun-raiding-her-wardrobe/uniqlo-the-art-science-of-lifewear-at-moma-museum-of-modern-art-nyc-new-york-united-states-15-sep-2025",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-28T15:31:10+00:00",
+   "title_ja": "ニューヨーク近代美術館でユニクロのLifeWear展を開催",
+   "summary_ja": "ユニクロは2025年9月15日、米ニューヨークの近代美術館（MoMA）にてイベント「The Art & Science of LifeWear」を開催した。独自の服づくりにおける芸術性と科学性を提示している。",
+   "category": "海外展開",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
    "id": "3688c3ecaaa97f56",
    "url": "https://www.elle.com/uk/fashion/a74108593/clare-waight-keller-profile-2026",
    "title_original": "How Uniqlo's Clare Waight Keller Is Elevating The High Street To New Levels",
@@ -653,6 +792,22 @@
    "category": "業績・経営",
    "brand": "ユニクロ",
    "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "369b3f878b90befb",
+   "url": "https://news.jkn.co.kr/editions/english/post/1201763",
+   "title_original": "Uniqlo Domestic Sales Exceed 2 Trillion Won... Top Ten and Musinsa Expand Overseas",
+   "source": "재경일보",
+   "image": "https://images.jkn.co.kr/data/images/full/118/48/1184840.jpg?v=1798389142&width=1200&aspect_ratio=40:21",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-27T23:35:05+00:00",
+   "title_ja": "韓国のユニクロ売上が2兆ウォン突破 競合各社も海外展開を拡大",
+   "summary_ja": "韓国市場におけるユニクロの年間売上高が2兆ウォンを突破した。韓国国内の競合アパレルであるTop TenやMusinsaなども、これに対抗して海外市場への進出を急速に拡大させている。",
+   "category": "業績・経営",
+   "brand": "ユニクロ",
+   "importance": 3,
    "has_detail": true
   },
   {
@@ -6366,70 +6521,6 @@
    "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
-  },
-  {
-   "id": "ba73c07abc61270b",
-   "url": "https://www.jga.or.jp/international/2026_1130_1840",
-   "title_original": "「第10回ユニクロ日本ジュニアゴルフカップ / 8地区対抗戦」が12月1日開幕。初出場のチャイニーズタイペイを含む10チームが戴冠を目指す",
-   "source": "JGA 日本ゴルフ協会",
-   "image": "https://www.jga.or.jp/image/common/ogp.png",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-30T10:09:56+00:00",
-   "title_ja": "「第10回ユニクロ日本ジュニアゴルフカップ」が12月1日開幕",
-   "summary_ja": "第10回を迎えたジュニアゴルフトップの大会が12月1日に開幕した。初出場のチャイニーズタイペイを含む10チームが優勝を目指して競い合う。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "43135bc38bd91c12",
-   "url": "https://grazia.sg/fashion/uniqlo-peace-for-all-t-shirt-charity",
-   "title_original": "Can a T-Shirt Make a Difference? Uniqlo’s Peace For All Makes Its Case",
-   "source": "Grazia Singapore",
-   "image": "https://ed66c6w9sxw.exactdn.com/wp-content/uploads/2026/12/Grazia-Digital-%E2%80%93-Landscape-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-30T07:36:52+00:00",
-   "title_ja": "ユニクロの「PEACE FOR ALL」が持つ意義",
-   "summary_ja": "チャリティTシャツプロジェクト「PEACE FOR ALL」が社会や人々にどのような影響を与えているのか、その取り組みについて英語メディアが報じています。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "fe5847bcaeae614c",
-   "url": "https://propnewstime.com/latestnewsstories/NDExODE=/uniqlo-targets-30-40--annual-revenue-growth-in-india-amid-store-expansion",
-   "title_original": "UNIQLO targets 30–40% annual revenue growth in India amid store expansion",
-   "source": "PropNewsTime",
-   "image": "https://propscience.s3.ap-south-1.amazonaws.com/backoffice_blogs/20250206041708_12_MapmyIndia_reports_24.5__YoY_revenue_growth_and_15.7__EBITDA_increase_in_Q3_FY25.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-30T05:16:00+00:00",
-   "title_ja": "インドのユニクロ、店舗拡大で30〜40%の売上増へ",
-   "summary_ja": "インド市場におけるユニクロは、積極的な店舗網の拡大に伴い、年間30〜40%の売上高成長を目標に掲げて事業を展開しています。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "1c744d7eceebec3e",
-   "url": "https://news.yahoo.co.jp/articles/febc59144b79044360092a5a0fff2dea5bac9187/images/000",
-   "title_original": "ユニクロから「スヌーピー」の新作UTが3月上旬発売！夏のビーチを楽しむデザインのキッズ、ベビー向け全12アイテム",
-   "source": "Yahoo!ニュース",
-   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26lH-DXwrH6-qhTYcmF6e2DAFDN-WErKDcrKmQOMdZ_hgUO_gxXy9KpyyuZi-5vLaSlH_k8xfV9aaw6Xkq6aNc8NfNW27svQnXYCfJh7L4pUY",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-30T05:00:03+00:00",
-   "title_ja": "ユニクロ「スヌーピー」新作UTが3月上旬発売、キッズ・ベビー全12型",
-   "summary_ja": "ユニクロは「スヌーピー」をテーマにした新作UTを3月上旬に発売する。夏のビーチを楽しむキャラクターたちがデザインされた、キッズおよびベビー向けの全12型がラインナップされる。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
   }
  ]
 }
