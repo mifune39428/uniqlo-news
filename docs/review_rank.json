@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T07:57:51.442469+09:00",
+ "updated_at": "2026-12-30T13:03:12.885382+09:00",
  "criteria": {
   "title": "レビュー人気の判断基準",
   "formula": "点数 ＝ 直近7日のレビュー増加数 × 勢い ＋ 見出しに出た回数 × 5",
@@ -19,8 +19,8 @@
  ],
  "history_since": "2026-09-19",
  "history_days": 17,
- "catalog_size": 2994,
- "count": 48,
+ "catalog_size": 2999,
+ "count": 47,
  "items": [
   {
    "key": "UQ:E479790-000",
@@ -401,8 +401,49 @@
    "rising": false
   },
   {
-   "key": "UQ:E480966-000",
+   "key": "UQ:E450195-000",
    "rank": 16,
+   "brand": "ユニクロ",
+   "name": "フリースジャケット",
+   "genders": [
+    "ウィメンズ",
+    "メンズ"
+   ],
+   "price": 1990,
+   "promo": 1990,
+   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/450195/item/jpgoods_09_450195_3x4.jpg",
+   "url": "https://www.uniqlo.com/jp/ja/products/E450195-000/00?colorDisplayCode=09",
+   "rating": 4.4,
+   "reviews": 6569,
+   "reviews7": 52,
+   "capped": false,
+   "prev7": 59,
+   "mentions7": 4,
+   "mention_titles": [
+    {
+     "t": "「冬の部屋着としては最強です」 ユニクロの“2990円バイカラーフリースジャケット”が大好評「軽くて暖かくて肩が凝らない」「かわいくてヘビロテしてます」（画像） | ウェア ねとらぼリサーチ",
+     "s": "ねとらぼ",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qdHNnT2NpZkdqVU4zYlktQ2NTNURkT0Z1eDZ2Ti0zNndNTDFUMG5mRzNaZk54S3VFd3pVaTBsSU1PakkyRnRWLUtxQzI3TGl6dkpGT2x2MUdfcEExcEU2WlU4R0JyWU0tTEl3?oc=5"
+    },
+    {
+     "t": "「冬の部屋着としては最強です」 ユニクロの“2990円バイカラーフリースジャケット”が大好評「軽くて暖かくて肩が凝らない」「かわいくてヘビロテしてます」",
+     "s": "ねとらぼ",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3ZGlaNjdwMG9BNTdPalFUM1MxZ2I5TEg5ZWhpdDN0a1J5Yk14ZlgxVk1peVFhSkNabFY2VGVMRkFjRzQtMXFZWEpWQmJ4UUhZMEhoTm9sc0p3U29BYldCRTE5STZ3LXo0OTdOdnRyVQ?oc=5"
+    },
+    {
+     "t": "「ポカポカ暖かい」ユニクロの“1990円フリースジャケット”が好評「フワフワで幸せ」「ぬいぐるみと一緒にいるみたい」",
+     "s": "Yahoo!ニュース",
+     "u": "https://news.yahoo.co.jp/articles/7bda964648189fe8e7ee3b5bbaf86d67ac3354ba"
+    }
+   ],
+   "score": 73,
+   "momentum": 1.02,
+   "new": false,
+   "rising": false
+  },
+  {
+   "key": "UQ:E480966-000",
+   "rank": 17,
    "brand": "ユニクロ",
    "name": "超極暖ヒートテックレギンス/10分丈",
    "genders": [
@@ -426,7 +467,7 @@
   },
   {
    "key": "UQ:E487803-000",
-   "rank": 17,
+   "rank": 18,
    "brand": "ユニクロ",
    "name": "ヒートテックライニングミトンスフレヤーン",
    "genders": [
@@ -450,7 +491,7 @@
   },
   {
    "key": "UQ:E481442-000",
-   "rank": 18,
+   "rank": 19,
    "brand": "ユニクロ",
    "name": "極暖ヒートテックカシミヤブレンドタートルT/9分袖",
    "genders": [
@@ -469,30 +510,6 @@
    "mention_titles": [],
    "score": 67,
    "momentum": 1.04,
-   "new": false,
-   "rising": false
-  },
-  {
-   "key": "UQ:E469836-000",
-   "rank": 19,
-   "brand": "ユニクロ",
-   "name": "ヒートテックレギンス/10分丈",
-   "genders": [
-    "ウィメンズ"
-   ],
-   "price": 990,
-   "promo": 990,
-   "image": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469836/item/goods_08_469836_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E469836-000/00?colorDisplayCode=08",
-   "rating": 4.5,
-   "reviews": 3712,
-   "reviews7": 64,
-   "capped": false,
-   "prev7": 100,
-   "mentions7": 0,
-   "mention_titles": [],
-   "score": 66,
-   "momentum": 1.03,
    "new": false,
    "rising": false
   },
@@ -522,44 +539,8 @@
    "rising": false
   },
   {
-   "key": "UQ:E450195-000",
-   "rank": 21,
-   "brand": "ユニクロ",
-   "name": "フリースジャケット",
-   "genders": [
-    "ウィメンズ",
-    "メンズ"
-   ],
-   "price": 1990,
-   "promo": 1990,
-   "image": "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/450195/item/jpgoods_09_450195_3x4.jpg",
-   "url": "https://www.uniqlo.com/jp/ja/products/E450195-000/00?colorDisplayCode=09",
-   "rating": 4.4,
-   "reviews": 6569,
-   "reviews7": 52,
-   "capped": false,
-   "prev7": 59,
-   "mentions7": 2,
-   "mention_titles": [
-    {
-     "t": "「ポカポカ暖かい」ユニクロの“1990円フリースジャケット”が好評「フワフワで幸せ」「ぬいぐるみと一緒にいるみたい」",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/7bda964648189fe8e7ee3b5bbaf86d67ac3354ba"
-    },
-    {
-     "t": "【値下げ】「これはホントに風を通さない」 ユニクロの防風フリースジャケットが好評 「だいぶ温かい」「ちゃんとアウター」",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/5d1b6289c9251ac1aaec20ca4f5c2f25d40db5a8"
-    }
-   ],
-   "score": 63,
-   "momentum": 1.02,
-   "new": false,
-   "rising": false
-  },
-  {
    "key": "UQ:E487239-000",
-   "rank": 22,
+   "rank": 21,
    "brand": "ユニクロ",
    "name": "ウォームスマートパンツ",
    "genders": [
@@ -589,7 +570,7 @@
   },
   {
    "key": "UQ:E486177-000",
-   "rank": 23,
+   "rank": 22,
    "brand": "ユニクロ",
    "name": "ライトダウンボリュームジャケット",
    "genders": [
@@ -614,7 +595,7 @@
   },
   {
    "key": "UQ:E487929-000",
-   "rank": 24,
+   "rank": 23,
    "brand": "ユニクロ",
    "name": "フリースボタンナッププルオーバー",
    "genders": [
@@ -639,7 +620,7 @@
   },
   {
    "key": "UQ:E478140-000",
-   "rank": 25,
+   "rank": 24,
    "brand": "ユニクロ",
    "name": "ボアスウェットパンツ",
    "genders": [
@@ -654,7 +635,7 @@
    "reviews7": 39,
    "capped": false,
    "prev7": 70,
-   "mentions7": 3,
+   "mentions7": 2,
    "mention_titles": [
     {
      "t": "年末年始のリラックスコーデに！ユニクロのウォームボアスウェットパンツを新調",
@@ -665,21 +646,16 @@
      "t": "【ユニクロ】ウォームボアスウェットパンツを購入｜寒い日の公園＆お出かけに必須です！",
      "s": "LEE",
      "u": "https://lee.hpplus.jp/100nintai/3842652"
-    },
-    {
-     "t": "「もうほかのパンツがはけない」「黒だけで2本買った」 ユニクロの3990円→2990円〈裏ボアスウェットパンツ〉が暖かいと好評「重ねばきせず1枚で十分」（LIMO）",
-     "s": "Yahoo!ニュース",
-     "u": "https://news.yahoo.co.jp/articles/08dfb2a6e8bd9d9448904685608234ae02dd4c67"
     }
    ],
-   "score": 57,
+   "score": 52,
    "momentum": 1.07,
    "new": false,
    "rising": false
   },
   {
    "key": "GU:E360547-000",
-   "rank": 26,
+   "rank": 25,
    "brand": "GU",
    "name": "パフィータッチニットオーバーサイズハイネックセーター",
    "genders": [
@@ -703,7 +679,7 @@
   },
   {
    "key": "GU:E360800-000",
-   "rank": 27,
+   "rank": 26,
    "brand": "GU",
    "name": "ボーダーオーバーサイズニットチュニック",
    "genders": [
@@ -727,7 +703,7 @@
   },
   {
    "key": "UQ:E491700-000",
-   "rank": 28,
+   "rank": 27,
    "brand": "ユニクロ",
    "name": "エアリズム3Dマスク/2枚組",
    "genders": [
@@ -753,7 +729,7 @@
   },
   {
    "key": "GU:E360868-000",
-   "rank": 29,
+   "rank": 28,
    "brand": "GU",
    "name": "フェイクムートンショートブーツ",
    "genders": [
@@ -777,7 +753,7 @@
   },
   {
    "key": "GU:E360801-000",
-   "rank": 30,
+   "rank": 29,
    "brand": "GU",
    "name": "スウェットライクニットオーバーサイズセーター",
    "genders": [
@@ -801,7 +777,7 @@
   },
   {
    "key": "GU:E360882-000",
-   "rank": 31,
+   "rank": 30,
    "brand": "GU",
    "name": "ウォームリブシャーリングスリーブT(12分袖)",
    "genders": [
@@ -825,7 +801,7 @@
   },
   {
    "key": "GU:E360809-000",
-   "rank": 32,
+   "rank": 31,
    "brand": "GU",
    "name": "メランジVネックカーディガン",
    "genders": [
@@ -849,7 +825,7 @@
   },
   {
    "key": "GU:E360434-000",
-   "rank": 33,
+   "rank": 32,
    "brand": "GU",
    "name": "ウォームパデッドブルゾン",
    "genders": [
@@ -873,7 +849,7 @@
   },
   {
    "key": "GU:E360551-000",
-   "rank": 34,
+   "rank": 33,
    "brand": "GU",
    "name": "パデッド2WAYオーバーサイズワークコート ENGINEERED GARMENTS",
    "genders": [
@@ -898,7 +874,7 @@
   },
   {
    "key": "UQ:E478127-000",
-   "rank": 35,
+   "rank": 34,
    "brand": "ユニクロ",
    "name": "ウォームイージーパンツ",
    "genders": [
@@ -922,7 +898,7 @@
   },
   {
    "key": "GU:E360951-000",
-   "rank": 36,
+   "rank": 35,
    "brand": "GU",
    "name": "コージーメルトンテーラードロングコート(オーバーサイズフィット)",
    "genders": [
@@ -946,7 +922,7 @@
   },
   {
    "key": "UQ:E491996-000",
-   "rank": 37,
+   "rank": 36,
    "brand": "ユニクロ",
    "name": "ソフトフラッフィブランケット",
    "genders": [
@@ -972,7 +948,7 @@
   },
   {
    "key": "UQ:E478634-000",
-   "rank": 38,
+   "rank": 37,
    "brand": "ユニクロ",
    "name": "超極暖ヒートテッククルーネックTシャツ",
    "genders": [
@@ -996,7 +972,7 @@
   },
   {
    "key": "GU:E361430-000",
-   "rank": 39,
+   "rank": 38,
    "brand": "GU",
    "name": "フラッフィーボアCPOジャケット(オーバーサイズフィット)",
    "genders": [
@@ -1021,7 +997,7 @@
   },
   {
    "key": "GU:E361183-000",
-   "rank": 40,
+   "rank": 39,
    "brand": "GU",
    "name": "ウォームスーパーワイドユーティリティパンツ ENGINEERED GARMENTS",
    "genders": [
@@ -1046,7 +1022,7 @@
   },
   {
    "key": "UQ:E478123-000",
-   "rank": 41,
+   "rank": 40,
    "brand": "ユニクロ",
    "name": "パフテックウォッシャブルパーカ",
    "genders": [
@@ -1070,7 +1046,7 @@
   },
   {
    "key": "UQ:E489012-000",
-   "rank": 42,
+   "rank": 41,
    "brand": "ユニクロ",
    "name": "クルーネックT",
    "genders": [
@@ -1110,7 +1086,7 @@
   },
   {
    "key": "UQ:E486658-000",
-   "rank": 43,
+   "rank": 42,
    "brand": "ユニクロ",
    "name": "ソフトニットフリースクルーネックTシャツ",
    "genders": [
@@ -1134,7 +1110,7 @@
   },
   {
    "key": "UQ:E490387-000",
-   "rank": 44,
+   "rank": 43,
    "brand": "ユニクロ",
    "name": "バレルパンツ",
    "genders": [
@@ -1174,7 +1150,7 @@
   },
   {
    "key": "UQ:E493115-000",
-   "rank": 45,
+   "rank": 44,
    "brand": "ユニクロ",
    "name": "腹巻きレギンス",
    "genders": [
@@ -1198,7 +1174,7 @@
   },
   {
    "key": "UQ:E478628-000",
-   "rank": 46,
+   "rank": 45,
    "brand": "ユニクロ",
    "name": "極暖ヒートテックコットンクルーネックTシャツ",
    "genders": [
@@ -1222,7 +1198,7 @@
   },
   {
    "key": "UQ:E482160-000",
-   "rank": 47,
+   "rank": 46,
    "brand": "ユニクロ",
    "name": "ヒートテック毛布/シングル",
    "genders": [
@@ -1248,7 +1224,7 @@
   },
   {
    "key": "GU:E360490-000",
-   "rank": 48,
+   "rank": 47,
    "brand": "GU",
    "name": "GIRLSヌクヌクニットコールフレアパンツ",
    "genders": [
