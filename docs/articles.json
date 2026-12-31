@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T13:13:05.466952+09:00",
+ "updated_at": "2026-12-31T22:38:05.746220+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -146,7 +146,6 @@
   "WSB-TV",
   "WWD",
   "WWDJAPAN",
-  "Wazzup.PH",
   "Wedge ONLINE(ウェッジ・オンライン)",
   "WhatNow",
   "Wisevoter",
@@ -224,53 +223,65 @@
   "재경일보",
   "파이낸셜뉴스"
  ],
- "count": 392,
- "detail_count": 226,
+ "count": 391,
+ "detail_count": 224,
  "digest": {
-  "headline": "ユニクロの韓国事業好調や新商品、リニューアル情報など直近3日のニュースまとめ",
+  "headline": "韓国・北米での業績好調やセオリー・ちいかわコラボに注目",
   "points": [
    {
-    "text": "ユニクロは韓国市場で売上高が過去最高を更新し、不買運動から7年を経て現地の強い支持により劇的な業績回復を果たしました。",
+    "text": "ユニクロの韓国事業が売上高2兆ウォンを突破し過去最高となったほか、北米事業も前年比35％拡大した。",
     "ids": [
-     "a49f9493aa419755",
      "3d0ad84aaedb5866",
-     "1fecb5442e5d66bd"
+     "ac1b2b78e9c2e5cb"
     ]
    },
    {
-    "text": "ユニクロとセオリーのコラボによる新作ダウンジャケット2型が、大人の通勤アウターとして元日に発売されることが決定しました。",
+    "text": "ユニクロとセオリーのコラボによる新作ダウンジャケット2型が元日に発売されることが決定した。",
     "ids": [
      "f4db6c89c7956207",
      "4e28650ea58d83a5"
     ]
    },
    {
-    "text": "フランスのユニクロでポケモン新作Tシャツ全10種が2月下旬に発売されるほか、ピーナッツやスヌーピーなどのUT新作情報も発表されました。",
+    "text": "ジーユーは「ちいかわ」コラボ第2弾として、「雪の日」をテーマにした冬向けルームウェアを発売する。",
     "ids": [
-     "685a7eab80163c13",
-     "161c02a992f1e154",
-     "c4355f93eb808636"
+     "067ab1cc96a73798"
     ]
    },
    {
-    "text": "神戸の三宮センター街にあるGUがリニューアルに伴い1月に一時閉店するほか、千葉の「ミーナ津田沼」のリニューアルにユニクロやGUが集結します。",
+    "text": "ユニクロの衣類リペアサービスが、4年で世界67店舗にまで拡大している。",
     "ids": [
-     "21ff52c73e9e79cd",
-     "bfeab52a0cc7a84e"
+     "9c60be40ae0cff5f"
     ]
    },
    {
-    "text": "ユニクロのタックワイドパンツはXで8件投稿されています。",
+    "text": "SNSでは「ユニクロ ハイキュー UT」がXで3日に5件投稿されている。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-28T13:19:04.156581+09:00",
-  "generated_at": "2026-12-31T13:19:10.636723+09:00",
+  "from": "2026-12-28T22:47:57.659071+09:00",
+  "generated_at": "2026-12-31T22:48:38.159473+09:00",
   "article_count": 24,
-  "sig": "8d1bdd2fe2e6"
+  "sig": "34617e90167e"
  },
  "items": [
+  {
+   "id": "63be4030a64b84cf",
+   "url": "https://news.yahoo.co.jp/articles/9dd19369392e6c8d26efc18ea1d3994011003300",
+   "title_original": "鴨川に定着「病院ユニクロ」 着替え、退院時の服はお任せ 院外からも意外な需要（千葉日報オンライン）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00010002-chibatopi-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-31T10:01:31+00:00",
+   "title_ja": "千葉県鴨川市の「病院内ユニクロ」が定着　入院患者や院外からの需要に対応",
+   "summary_ja": "千葉県鴨川市の病院内に出店しているユニクロが地域に定着している。入院患者の着替えや退院時の衣類調達に活用されているほか、病院外からの利用客も訪れるなど幅広い需要に応えている。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "f14223907ab75f42",
    "url": "https://www.inside-games.jp/article/2026/12/31/193554.html",
@@ -285,6 +296,22 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
+   "detail_tries": 2
+  },
+  {
+   "id": "067ab1cc96a73798",
+   "url": "https://www.sanyonews.jp/article/2027966?kw=%E7%A6%8F%E7%A5%88",
+   "title_original": "【きょうから第2弾】ジーユー×「ちいかわ」、ルームウェア販売へ テーマは“さむ～い雪の日も楽しもう！”",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/3/8/7/c/387cd60f2a972d002550e8b937d6d29d_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-31T03:59:02+00:00",
+   "title_ja": "GUが「ちいかわ」コラボ第2弾のルームウェアを発売 “雪の日”がテーマ",
+   "summary_ja": "ジーユーは人気キャラクター「ちいかわ」とのコラボレーション企画第2弾として、冬向けのルームウェアを発売する。「さむ〜い雪の日も楽しもう！」をテーマに掲げ、寒い季節を快適に過ごすための室内着ラインナップを展開する。",
+   "category": "新商品・コラボ",
+   "brand": "GU",
+   "importance": 4,
    "detail_tries": 1
   },
   {
@@ -6491,54 +6518,6 @@
    "title_ja": "ユニクロが2026年に世界へヒートテック100万点以上を寄付",
    "summary_ja": "ユニクロは2026年、世界各地の支援を必要とする人々や地域社会に向けて、ヒートテックを100万点以上寄付した。社会貢献活動として世界規模での衣料支援を継続している。",
    "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "7e2d75defd2060e9",
-   "url": "https://collabo-cafe.com/events/collabo/snoopy-uniqlo-ut-peanuts-beach-2027",
-   "title_original": "スヌーピー × ユニクロ ビーチがテーマのUT 3月上旬より発売!",
-   "source": "コラボカフェ",
-   "image": "https://collabo-cafe.com/wp-content/uploads/snoopy-uniqlo-ut-beach-kv.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-01T08:20:13+00:00",
-   "title_ja": "ユニクロがスヌーピーとのコラボUTを発表　ビーチテーマの新作を3月発売",
-   "summary_ja": "ユニクロは「スヌーピー」とコラボレーションしたグラフィックTシャツ「UT」の新作を発売する。ビーチをテーマにしたデザインで、3月上旬からの販売を予定している。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "961a2f14187afa4d",
-   "url": "https://www.wazzup.ph/uniqlo-philippines-2026-holiday-campaign-gift-registry-guide",
-   "title_original": "Wrapped in Warmth: UNIQLO’s Holiday Campaign Celebrates the Gifts That Bring Us Together",
-   "source": "Wazzup.PH",
-   "image": "https://www.wazzup.ph/wp-content/uploads/2026/12/Wrapped-in-Warmth-UNIQLOs-Holiday-Campaign-Celebrates-the-Gifts-That-Bring-Us-Together-1.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-12-01T07:47:23+00:00",
-   "title_ja": "ユニクロがホリデーキャンペーンを開始、温もりと人と人との繋がりを祝う",
-   "summary_ja": "ユニクロが「Wrapped in Warmth」と題したホリデーキャンペーンを展開します。人と人との繋がりや贈り物をテーマに掲げ、温もりに満ちた季節の到来を祝うプロモーション施策となっています。",
-   "category": "キャンペーン・セール",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "867097c7875e28d0",
-   "url": "https://www.wazzup.ph/uniqlo-cecilie-bahnsen-2026-fall-winter-collection-philippines",
-   "title_original": "UNIQLO Teams Up with Cecilie Bahnsen for a 2026 Fall/Winter Capsule",
-   "source": "Wazzup.PH",
-   "image": "https://www.wazzup.ph/wp-content/uploads/2026/12/UNIQLO-Teams-Up-with-Cecilie-Bahnsen-for-a-2026-FallWinter-Capsule.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-12-01T05:07:21+00:00",
-   "title_ja": "ユニクロがセシリー・バンセンとコラボ、2026年秋冬コレクション発表",
-   "summary_ja": "ユニクロがデザイナーのセシリー・バンセンとのコラボレーションを発表しました。2026年秋冬シーズンに向けて、両者のスタイルを融合させた特別なカプセルコレクションを導入する予定です。",
-   "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
    "has_detail": true
