@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T22:38:05.746220+09:00",
+ "updated_at": "2027-01-01T07:55:34.363528+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -98,7 +98,6 @@
   "Oui Speak Fashion",
   "Oui Speak Fashion (OSF)",
   "PAP Magazine",
-  "PR Newswire",
   "Patch",
   "Pirates and Princesses",
   "Pokemon-France.com",
@@ -143,6 +142,7 @@
   "UP TO DATE",
   "UQライフ",
   "Vogue Japan",
+  "WEBザテレビジョン",
   "WSB-TV",
   "WWD",
   "WWDJAPAN",
@@ -204,6 +204,7 @@
   "時事ドットコム",
   "時事通信ニュース",
   "朝日新聞",
+  "毎日新聞",
   "流通スーパーニュース",
   "流通ニュース",
   "激流オンライン",
@@ -223,49 +224,183 @@
   "재경일보",
   "파이낸셜뉴스"
  ],
- "count": 391,
+ "count": 399,
  "detail_count": 224,
  "digest": {
-  "headline": "韓国・北米での業績好調やセオリー・ちいかわコラボに注目",
+  "headline": "ユニクロとセオリーの新作ダウン発売や海外市場での躍進が話題",
   "points": [
    {
-    "text": "ユニクロの韓国事業が売上高2兆ウォンを突破し過去最高となったほか、北米事業も前年比35％拡大した。",
+    "text": "ユニクロは元旦に「セオリー」とのコラボレーションによる新作ダウンジャケットを発売しました。",
     "ids": [
+     "7fc2fb09c373ef24",
+     "8588b2e0dafbb92a",
+     "f4db6c89c7956207"
+    ]
+   },
+   {
+    "text": "ユニクロは韓国市場や北米市場において、過去最高の売上高や高い成長を記録するなど海外展開が好調です。",
+    "ids": [
+     "a49f9493aa419755",
      "3d0ad84aaedb5866",
      "ac1b2b78e9c2e5cb"
     ]
    },
    {
-    "text": "ユニクロとセオリーのコラボによる新作ダウンジャケット2型が元日に発売されることが決定した。",
+    "text": "ユニクロの「ポケモンUT」が本日より発売開始されたほか、ピーナッツやスヌーピーなどのコラボ新作情報も発表されています。",
     "ids": [
-     "f4db6c89c7956207",
-     "4e28650ea58d83a5"
+     "61abf5604420b641",
+     "685a7eab80163c13",
+     "c4355f93eb808636"
     ]
    },
    {
-    "text": "ジーユーは「ちいかわ」コラボ第2弾として、「雪の日」をテーマにした冬向けルームウェアを発売する。",
+    "text": "病院内に出店しているユニクロ店舗が、入院患者や見舞客などの想定外のニーズを捉えて需要を伸ばしています。",
     "ids": [
-     "067ab1cc96a73798"
+     "5bf9376d276bc287",
+     "dfe038ee59487878",
+     "63be4030a64b84cf"
     ]
    },
    {
-    "text": "ユニクロの衣類リペアサービスが、4年で世界67店舗にまで拡大している。",
-    "ids": [
-     "9c60be40ae0cff5f"
-    ]
-   },
-   {
-    "text": "SNSでは「ユニクロ ハイキュー UT」がXで3日に5件投稿されている。",
+    "text": "ユニクロのソフトニットフリースモックネックTは、直近7日のレビューが147件増えています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-28T22:47:57.659071+09:00",
-  "generated_at": "2026-12-31T22:48:38.159473+09:00",
+  "from": "2026-12-29T08:00:20.968441+09:00",
+  "generated_at": "2027-01-01T08:00:22.437412+09:00",
   "article_count": 24,
-  "sig": "34617e90167e"
+  "sig": "629a1b463546"
  },
  "items": [
+  {
+   "id": "7fc2fb09c373ef24",
+   "url": "https://news.yahoo.co.jp/articles/35003487f3509ebdd8409ad59f77a991b3df1372",
+   "title_original": "ユニクロ＞元旦に「セオリー」とのコラボダウン発売 2012年のコラボダウンをアップデート（毎日キレイ）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270101-00000002-maikirei-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-31T21:10:00+00:00",
+   "title_ja": "ユニクロ、元旦にセオリーとのコラボダウンを発売",
+   "summary_ja": "ユニクロは元旦に「セオリー」とのコラボレーションによるダウンジャケットを発売します。2012年のモデルをアップデートしました。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "2dbf1707b8f91d00",
+   "url": "https://diamond.jp/articles/-/406712",
+   "title_original": "1年を「12カ月」と考えたらダメ！柳井正の〈発想の大転換〉でユニクロ大躍進「あけおめ」効果とは？ | 「超一流」の流儀",
+   "source": "ダイヤモンド・オンライン",
+   "image": "https://dol.ismcdn.jp/mwimgs/0/0/-/img_00a3d96c5cb1cd4e13a67b3cf7c10766409928.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-31T20:30:00+00:00",
+   "title_ja": "柳井正の発想の大転換がもたらすユニクロの躍進",
+   "summary_ja": "1年を12カ月と考えない柳井正の独自の視点と発想の大転換が、ユニクロの大躍進を支えているとビジネス誌が伝えています。",
+   "category": "業績・経営",
+   "brand": "グループ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "582e93d11788fc2c",
+   "url": "https://mainichi.jp/articles/20270101/ddm/010/200/003000c",
+   "title_original": "第68回毎日芸術賞・ユニクロ賞 受賞者の業績紹介",
+   "source": "毎日新聞",
+   "image": "https://cdn.mainichi.jp/vol1/2027/01/01/20270101ddm010200089000p/0c10.jpg?2",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-31T17:01:56+00:00",
+   "title_ja": "第68回毎日芸術賞のユニクロ賞が決定",
+   "summary_ja": "第68回毎日芸術賞におけるユニクロ賞の受賞者が発表されました。選出された受賞者のこれまでの優れた業績について詳しく紹介しています。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "61abf5604420b641",
+   "url": "https://www.sanyonews.jp/article/1960078?rct=oricon_geino&kw=.dlav",
+   "title_original": "【きょうから】ユニクロ「ポケモンUT」発売、MEN＆KIDSの計8柄 モノクロの「ゲームドット」デザインで“原点”へ",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/7/e/1/3/7e134d8766e57facea33a847bd88fcaa_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-31T16:29:33+00:00",
+   "title_ja": "ユニクロ、「ポケモンUT」を本日より発売開始",
+   "summary_ja": "ユニクロは本日より、メンズとキッズ向け計8柄の「ポケモンUT」を発売します。モノクロのゲームドットデザインを採用し、原点の魅力を表現しています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "5bf9376d276bc287",
+   "url": "https://mediadogs.jp/2026/12/31/uniqlo-hospital-stores",
+   "title_original": "病院内のユニクロは国内2店、済生会中央病院と亀田総合病院 前あきインナーなどの品ぞろえと営業時間、駐車場の割引",
+   "source": "https://mediadogs.jp/",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-31T14:43:16+00:00",
+   "title_ja": "院内に出店するユニクロ店舗の品ぞろえと営業時間",
+   "summary_ja": "済生会中央病院と亀田総合病院の国内2店舗にある院内ユニクロについて、前あきインナーなどの商品ラインナップや営業時間、駐車場の割引サービスを紹介しています。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "dfe038ee59487878",
+   "url": "https://news.yahoo.co.jp/pickup/6608372",
+   "title_original": "病院内ユニクロ 想定外のニーズも",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/31/96cb9c39658f5203ad03c006f221e69f56e3dcb8805268e4f17e3665c8e63898.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-31T13:30:56+00:00",
+   "title_ja": "病院内に展開するユニクロ店舗、想定外のニーズに対応",
+   "summary_ja": "病院内に出店しているユニクロ店舗が、入院患者や見舞客といった想定外のニーズを捉えて需要を伸ばしています。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "8588b2e0dafbb92a",
+   "url": "https://www.webuomo.jp/fashion/uniqlo_gu/2026-12-25-rBDnrw/gallery",
+   "title_original": "【Gallery】【大人のユニクロ】新作コラボダウンを最速試着。「Uniqlo and Theory」で2027年の買い初めだ!【1月1日発売】",
+   "source": "UOMO",
+   "image": "https://img.webuomo.jp/article/sns/image/5f/5f59431a-0deb-4085-ae94-06ed67b0d876-1200x630.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-31T11:00:00+00:00",
+   "title_ja": "「Uniqlo and Theory」新作ダウンを最速試着",
+   "summary_ja": "2027年1月1日に発売される「Uniqlo and Theory」の新作コラボダウンについて、大人のための買い初めアイテムとして最速試着レビューをお届けします。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "19e3b423f9746cdc",
+   "url": "https://www.sanyonews.jp/article/2038330",
+   "title_original": "広中璃梨佳がユニクロ退部へ 世界陸上女子１万メートル６位",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/e/3/d/4/e3d42a869ac4c35836a539cee2e849a1_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-31T10:24:06+00:00",
+   "title_ja": "広中璃梨佳選手がユニクロ陸上部を退部へ",
+   "summary_ja": "世界陸上女子1万メートルで6位入賞を果たした広中璃梨佳選手が、ユニクロの陸上部を退部する方針であることが分かりました。",
+   "category": "その他",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "63be4030a64b84cf",
    "url": "https://news.yahoo.co.jp/articles/9dd19369392e6c8d26efc18ea1d3994011003300",
@@ -312,7 +447,7 @@
    "category": "新商品・コラボ",
    "brand": "GU",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "47bf253176fc9cd7",
@@ -3241,6 +3376,22 @@
    "brand": "ユニクロ",
    "importance": 3,
    "has_detail": true
+  },
+  {
+   "id": "10bbe5056ac1a5f8",
+   "url": "https://thetv.jp/news/detail/1468715/landing",
+   "title_original": "ユニクロが集英社100周年UT第4弾を予告 カグラバチやハイキューなど勢揃いで「全部買う」の声続出",
+   "source": "WEBザテレビジョン",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-17T06:46:35+00:00",
+   "title_ja": "ユニクロ、集英社100周年UT第4弾の発売を予告",
+   "summary_ja": "ユニクロは、集英社創立100周年を記念したUTコレクションの第4弾の展開を予告しました。人気作品が多数登場し、ファンから期待の声が上がっています。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
   },
   {
    "id": "ada71d84a9bccfe6",
@@ -6504,22 +6655,6 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "56b444888365ab67",
-   "url": "https://www.prnewswire.com/news-releases/uniqlo-donates-over-one-million-items-of-heattech-to-people-and-communities-worldwide-in-2026-302954483.html",
-   "title_original": "UNIQLO Donates Over One Million Items of HEATTECH to People and Communities Worldwide in 2026",
-   "source": "PR Newswire",
-   "image": "https://mmx.prnewswire.com/media/MS2045688/UNIQLO-Heart-of-LifeWear.jpg?id=OA3108603&p=facebook",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-12-01T20:04:00+00:00",
-   "title_ja": "ユニクロが2026年に世界へヒートテック100万点以上を寄付",
-   "summary_ja": "ユニクロは2026年、世界各地の支援を必要とする人々や地域社会に向けて、ヒートテックを100万点以上寄付した。社会貢献活動として世界規模での衣料支援を継続している。",
-   "category": "サステナビリティ",
-   "brand": "ユニクロ",
-   "importance": 4,
    "has_detail": true
   }
  ]
