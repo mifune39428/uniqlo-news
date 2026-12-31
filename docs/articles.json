@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T08:03:19.466991+09:00",
+ "updated_at": "2026-12-31T13:13:05.466952+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -34,6 +34,7 @@
   "BigGo ファイナンス",
   "Bloomberg",
   "Borneo Bulletin",
+  "Brisbane Times",
   "Business Insider Japan",
   "CBS News",
   "Chain Store Age",
@@ -223,19 +224,13 @@
   "재경일보",
   "파이낸셜뉴스"
  ],
- "count": 391,
- "detail_count": 225,
+ "count": 392,
+ "detail_count": 226,
  "digest": {
-  "headline": "ファーストリテイリング新卒初任給引き上げ、韓国で過去最高業績",
+  "headline": "ユニクロの韓国事業好調や新商品、リニューアル情報など直近3日のニュースまとめ",
   "points": [
    {
-    "text": "ファーストリテイリングは、2027年3月に入社する新卒社員の初任給を引き上げる方針を固めた。",
-    "ids": [
-     "225c20ab01d2ce15"
-    ]
-   },
-   {
-    "text": "ユニクロは韓国市場で不買運動から7年を経て売上高が過去最高を更新するなど、業績が大きく回復している。",
+    "text": "ユニクロは韓国市場で売上高が過去最高を更新し、不買運動から7年を経て現地の強い支持により劇的な業績回復を果たしました。",
     "ids": [
      "a49f9493aa419755",
      "3d0ad84aaedb5866",
@@ -243,39 +238,77 @@
     ]
    },
    {
-    "text": "ユニクロとセオリーのコラボによる新作ダウンジャケット2型が元日に発売されるほか、各コラボUTの発売も発表された。",
+    "text": "ユニクロとセオリーのコラボによる新作ダウンジャケット2型が、大人の通勤アウターとして元日に発売されることが決定しました。",
     "ids": [
      "f4db6c89c7956207",
-     "4e28650ea58d83a5",
-     "685a7eab80163c13"
+     "4e28650ea58d83a5"
     ]
    },
    {
-    "text": "ユニクロの衣服修理サービスが4年で世界67店舗へ拡大したほか、北米事業の成長やイベント開催なども伝えられている。",
+    "text": "フランスのユニクロでポケモン新作Tシャツ全10種が2月下旬に発売されるほか、ピーナッツやスヌーピーなどのUT新作情報も発表されました。",
     "ids": [
-     "9c60be40ae0cff5f",
-     "ac1b2b78e9c2e5cb",
-     "bd6a0c2fc49027cb"
+     "685a7eab80163c13",
+     "161c02a992f1e154",
+     "c4355f93eb808636"
     ]
    },
    {
-    "text": "SNSでは「ユニクロ ハイキュー UT」がXで4件投稿されています。",
+    "text": "神戸の三宮センター街にあるGUがリニューアルに伴い1月に一時閉店するほか、千葉の「ミーナ津田沼」のリニューアルにユニクロやGUが集結します。",
+    "ids": [
+     "21ff52c73e9e79cd",
+     "bfeab52a0cc7a84e"
+    ]
+   },
+   {
+    "text": "ユニクロのタックワイドパンツはXで8件投稿されています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-28T08:08:15.999561+09:00",
-  "generated_at": "2026-12-31T08:08:18.046348+09:00",
+  "from": "2026-12-28T13:19:04.156581+09:00",
+  "generated_at": "2026-12-31T13:19:10.636723+09:00",
   "article_count": 24,
-  "sig": "12b49a80598d"
+  "sig": "8d1bdd2fe2e6"
  },
  "items": [
+  {
+   "id": "f14223907ab75f42",
+   "url": "https://www.inside-games.jp/article/2026/12/31/193554.html",
+   "title_original": "「ミッフィー」新作コレクションがユニクロに登場！太陽や船など“サマータイム”をテーマにした、愛らしいベビー用パジャマ全4種",
+   "source": "インサイド",
+   "image": "https://www.inside-games.jp/imgs/ogp_f/1816804.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-31T04:00:03+00:00",
+   "title_ja": "ユニクロから「ミッフィー」新作ベビー用パジャマが登場 夏をテーマにした全4種",
+   "summary_ja": "ユニクロは「ミッフィー」をモチーフにした新作のベビー用パジャマコレクションを発売する。太陽や船といったサマータイムをテーマにした愛らしいデザインで、全4種類のラインナップを展開する。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "47bf253176fc9cd7",
+   "url": "https://www.brisbanetimes.com.au/national/queensland/two-cult-global-brands-to-take-over-old-queen-street-uniqlo-site-20261231-p61pdg.html",
+   "title_original": "Two cult global brands to take over old Queen Street Uniqlo site",
+   "source": "Brisbane Times",
+   "image": "https://static.ffx.io/images/$zoom_0.4539798181414947%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/4b3504fb2cc931364508120cac4215ca15024b9038c8bfd3649eb7f127c3f091",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-31T01:11:11+00:00",
+   "title_ja": "豪ブリスベンのユニクロ旧店舗跡地に人気2ブランドが新たに出店へ",
+   "summary_ja": "オーストラリア・ブリスベンのクイーン・ストリートにあったユニクロの旧店舗跡地に、世界的な人気を誇る2つのブランドが新たに出店することが判明した。かつての主要店舗跡地の再活用として現地で関心を集めている。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "has_detail": true
+  },
   {
    "id": "685a7eab80163c13",
    "url": "https://www.excite.co.jp/news/article/Nijimen_0000000000693569/image/4",
    "title_original": "帽子をたくさん被ったスヌーピーがお茶目♪ ユニクロ「UT」×『ピーナッツ』第2弾が2027年3月上旬に販売予定",
    "source": "Excite エキサイト",
-   "image": "",
+   "image": "https://s.eximg.jp/exnews/feed/Nijimen/58/Nijimen_0000000000693569/Nijimen_0000000000693569_1.jpg",
    "lang": "ja",
    "region": "jp",
    "published": "2026-12-30T11:43:00+00:00",
@@ -284,7 +317,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "has_detail": true
   },
   {
    "id": "a49f9493aa419755",
@@ -595,7 +628,7 @@
    "url": "https://www.straitstimes.com/business/japanese-fashion-retailer-uniqlo-wins-back-south-korean-shoppers-7-years-after-boycott",
    "title_original": "Japanese fashion retailer Uniqlo wins back South Korean shoppers 7 years after boycott",
    "source": "The Straits Times",
-   "image": "",
+   "image": "https://cassette.sphdigital.com.sg/image/straitstimes/f8e224edb443486c0c89e6290f05a5b888db636b075e828c785d412a91be7795?t=og",
    "lang": "en",
    "region": "global",
    "published": "2026-12-29T01:30:00+00:00",
@@ -892,7 +925,7 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "e09d89940201eada",
@@ -1011,7 +1044,7 @@
    "url": "https://www.excite.co.jp/news/article/Nijimen_0000000000693349/image/13",
    "title_original": "ユニクロ「ポケモン UT」新作は“生態調査”がテーマ！全10デザインが2027年4月下旬に販売予定",
    "source": "Excite エキサイト",
-   "image": "",
+   "image": "https://s.eximg.jp/exnews/feed/Nijimen/04/Nijimen_0000000000693349/Nijimen_0000000000693349_1.jpg",
    "lang": "ja",
    "region": "jp",
    "published": "2026-12-27T06:14:00+00:00",
@@ -6508,22 +6541,6 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "c6f979fb69e2c985",
-   "url": "https://news.yahoo.co.jp/articles/b57ab835ab23b9dde5d16fb272a62095d4a223ad",
-   "title_original": "「数年前に思いついた」ユニクロ万引き男が裁判で明かした”現金をだまし取る”手慣れた犯行（FRIDAY）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261201-00000003-friday-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-01T00:00:41+00:00",
-   "title_ja": "ユニクロ店舗で万引きと現金を騙し取った男の裁判、手慣れた犯行手口が公判で明かされる",
-   "summary_ja": "ユニクロの店舗で万引き行為や現金を騙し取る犯行を繰り返していた被告の裁判が行われ、数年前に思いついたという手慣れた犯行の手口や実態が公判の中で明らかにされた。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 2,
    "has_detail": true
   }
  ]
