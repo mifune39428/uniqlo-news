@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T07:55:34.363528+09:00",
+ "updated_at": "2027-01-01T13:31:11.742794+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -198,6 +198,7 @@
   "宮田理江",
   "寝屋川つーしん",
   "山陽新聞",
+  "旅とおでかけ 鉄道チャンネル",
   "日本経済新聞",
   "日本農業新聞",
   "日経CNBC online",
@@ -214,7 +215,6 @@
   "神戸ジャーナル",
   "繊研新聞",
   "西日本新聞me",
-  "訪日ラボ",
   "読売新聞",
   "超！アニメディア",
   "週刊エコノミスト Online",
@@ -224,21 +224,27 @@
   "재경일보",
   "파이낸셜뉴스"
  ],
- "count": 399,
- "detail_count": 224,
+ "count": 400,
+ "detail_count": 223,
  "digest": {
-  "headline": "ユニクロとセオリーの新作ダウン発売や海外市場での躍進が話題",
+  "headline": "ユニクロとセオリーのコラボダウンが元日発売、国内外の最新動向",
   "points": [
    {
-    "text": "ユニクロは元旦に「セオリー」とのコラボレーションによる新作ダウンジャケットを発売しました。",
+    "text": "ユニクロとセオリーによる新作コラボダウン2型が、元日に1万6900円から発売されました。",
     "ids": [
+     "137d2d884c5170f1",
      "7fc2fb09c373ef24",
-     "8588b2e0dafbb92a",
      "f4db6c89c7956207"
     ]
    },
    {
-    "text": "ユニクロは韓国市場や北米市場において、過去最高の売上高や高い成長を記録するなど海外展開が好調です。",
+    "text": "ユニクロはモノクロのゲームドットデザインを採用した「ポケモンUT」の発売を開始しました。",
+    "ids": [
+     "61abf5604420b641"
+    ]
+   },
+   {
+    "text": "韓国市場においてユニクロが過去最高の売上高を記録するなど、海外事業の好調が伝えられています。",
     "ids": [
      "a49f9493aa419755",
      "3d0ad84aaedb5866",
@@ -246,33 +252,72 @@
     ]
    },
    {
-    "text": "ユニクロの「ポケモンUT」が本日より発売開始されたほか、ピーナッツやスヌーピーなどのコラボ新作情報も発表されています。",
+    "text": "病院内に出店しているユニクロ店舗が、入院患者や見舞客らのニーズを捉えて地域に定着しています。",
     "ids": [
-     "61abf5604420b641",
-     "685a7eab80163c13",
-     "c4355f93eb808636"
-    ]
-   },
-   {
-    "text": "病院内に出店しているユニクロ店舗が、入院患者や見舞客などの想定外のニーズを捉えて需要を伸ばしています。",
-    "ids": [
-     "5bf9376d276bc287",
-     "dfe038ee59487878",
+     "398cacd2e2f38789",
      "63be4030a64b84cf"
     ]
    },
    {
-    "text": "ユニクロのソフトニットフリースモックネックTは、直近7日のレビューが147件増えています。",
+    "text": "ユニクロのソフトニットフリースモックネックTのレビューが直近7日で150件増えています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-29T08:00:20.968441+09:00",
-  "generated_at": "2027-01-01T08:00:22.437412+09:00",
+  "from": "2026-12-29T13:35:52.638877+09:00",
+  "generated_at": "2027-01-01T13:35:54.522480+09:00",
   "article_count": 24,
-  "sig": "629a1b463546"
+  "sig": "6bb6e126eed9"
  },
  "items": [
+  {
+   "id": "1bbeaf51b82d4299",
+   "url": "https://tetsudo-ch.com/13047369.html",
+   "title_original": "JR大森駅のアトレ大森がリニューアル【2027年4月下旬】2･3階を一新し2月頃から一部先行オープン、ユニクロ・3COINSなど20店が休業･閉店へ",
+   "source": "旅とおでかけ 鉄道チャンネル",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2027-01-01T02:00:08+00:00",
+   "title_ja": "アトレ大森リニューアルでユニクロが休業へ",
+   "summary_ja": "JR大森駅のアトレ大森が2027年4月下旬にリニューアルオープンします。館内改装に伴い、ユニクロを含む複数の店舗が一時休業や閉店を予定しています。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
+   "id": "137d2d884c5170f1",
+   "url": "https://news.yahoo.co.jp/articles/ff63a7504074e84925a582fe342bd10c5fcbbfc9",
+   "title_original": "ユニクロとTheoryが組んだダウン2型は1万6900円から！ウエストを絞ったロング丈コートと配色が映えるフード付きジャケット",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270101-00015047-toushin-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2027-01-01T00:45:00+00:00",
+   "title_ja": "ユニクロ×Theory、新作ダウン2型が1万6900円から",
+   "summary_ja": "ユニクロとセオリーによるコラボダウン2型が1万6900円から発売されます。ウエストを絞ったエレガントなロング丈コートと、配色が映えるフード付きジャケットが展開されます。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "398cacd2e2f38789",
+   "url": "https://dosyahaber.com/post/ja-f9fbccdc-17537384633818",
+   "title_original": "鴨川の病院内ユニクロ、開業3年で地域に定着 院外からの需要も",
+   "source": "Dosya Haber",
+   "image": "https://media1.dosyahaber.com/images/2026/11/1200/es-sinaloa-ratifica-a-jose-qui-onez-com-7d5755.webp",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-31T22:31:58.236008+00:00",
+   "title_ja": "鴨川の病院内ユニクロ、開業3年で地域に定着",
+   "summary_ja": "病院内にオープンしたユニクロの店舗が、開業から3年を経て地域にしっかり定着し、院外からの利用者からも需要を集めている。",
+   "category": "店舗・出店",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "7fc2fb09c373ef24",
    "url": "https://news.yahoo.co.jp/articles/35003487f3509ebdd8409ad59f77a991b3df1372",
@@ -287,7 +332,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "2dbf1707b8f91d00",
@@ -319,7 +364,7 @@
    "category": "その他",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "61abf5604420b641",
@@ -335,7 +380,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "5bf9376d276bc287",
@@ -351,7 +396,7 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "dfe038ee59487878",
@@ -367,7 +412,7 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "8588b2e0dafbb92a",
@@ -383,7 +428,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "19e3b423f9746cdc",
@@ -399,7 +444,7 @@
    "category": "その他",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "63be4030a64b84cf",
@@ -3391,7 +3436,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "ada71d84a9bccfe6",
@@ -6624,38 +6669,6 @@
    "brand": "グループ",
    "importance": 4,
    "detail_tries": 2
-  },
-  {
-   "id": "2518f74459429f2c",
-   "url": "https://news.yahoo.co.jp/articles/307aebbef852b446acb5f2cf9f2b2078cf7f0fba",
-   "title_original": "【オーストラリア】豪ユニクロ、売上高10億＄目前 小売り逆風下で利益も拡大（NNA）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000009-nna-000-3-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-02T02:30:47+00:00",
-   "title_ja": "オーストラリアのユニクロが売上高10億ドルに迫る　小売り逆風下でも好業績",
-   "summary_ja": "オーストラリアのユニクロにおいて、売上高が10億ドル目前に達している。小売業界全体に逆風が吹く厳しい環境下においても、利益の拡大が続いていることが報じられた。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "0327e57f415279a9",
-   "url": "https://honichi.com/news/2026/12/02/uniqlo_kyoto_report",
-   "title_original": "京都・河原町に「ユニクロ京都」オープン 訪日客と地元客、双方に選ばれる店づくりとは",
-   "source": "訪日ラボ",
-   "image": "https://static.honichi.com/uploads/entry/image/14907/main_DSC03473.JPG",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-02T01:00:00+00:00",
-   "title_ja": "京都・河原町に「ユニクロ京都」が開業、観光客と地元客に選ばれる店へ",
-   "summary_ja": "京都の河原町に「ユニクロ京都」がオープンしました。同店舗は、訪日外国人観光客と地元の利用客の双方から支持される店舗を目指し、それぞれのニーズに応える店づくりに取り組んでいます。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
