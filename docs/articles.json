@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T12:57:47.695310+09:00",
+ "updated_at": "2027-01-02T21:46:10.677795+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -61,8 +61,6 @@
   "Hypebeast",
   "ITmedia",
   "Insider Media Ltd",
-  "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-  "JGA 日本ゴルフ協会",
   "Japaaan",
   "KGW",
   "KOIN.com",
@@ -72,7 +70,6 @@
   "LASISA",
   "LIMO | くらしとお金の経済メディア",
   "Lifestyle Asia Hong Kong",
-  "LionhearTV",
   "Liverpool Echo",
   "Love Tennis Blog",
   "MEN'S NON-NO WEB",
@@ -212,46 +209,84 @@
   "재경일보",
   "파이낸셜뉴스"
  ],
- "count": 378,
- "detail_count": 209,
+ "count": 374,
+ "detail_count": 208,
  "digest": {
-  "headline": "ユニクロの新作コラボUT発表や海外事業の好調が話題に",
+  "headline": "セオリーコラボダウンや新作UT、GUちいかわコラボなど話題",
   "points": [
    {
-    "text": "ユニクロはセオリーとのコラボダウンやゲームドットデザインのポケモンUTを発売し、集英社100周年やピーナッツなどの新作UT情報も続々と発表されました。",
+    "text": "ユニクロとセオリーのコラボ新作ダウンが1月1日に発売され、ロングダウンコートなどの試着レポートも公開された。",
     "ids": [
-     "660c2fbd6c867336",
+     "891db4519b458c1f",
+     "10910e7767a47301",
+     "137d2d884c5170f1"
+    ]
+   },
+   {
+    "text": "ポケモンや集英社100周年記念作品、スヌーピーやmofusandなどの新作UTの発売開始や今後の発売が発表された。",
+    "ids": [
      "61abf5604420b641",
-     "b958f2554e67942c"
+     "1ecd9eceb7342dd4",
+     "966d742333ed2d9e"
     ]
    },
    {
-    "text": "GUが「ちいかわ」コラボ第2段階の雪の日テーマのルームウェアを発売したほか、病院内に出店しているユニクロ店舗が患者や見舞客らのニーズを捉えて地域に定着しています。",
+    "text": "GUは「ちいかわ」とのコラボ第2弾として、“雪の日”をテーマにした冬向けの室内着ラインナップを発売する。",
     "ids": [
-     "067ab1cc96a73798",
-     "398cacd2e2f38789",
-     "dfe038ee59487878"
+     "067ab1cc96a73798"
     ]
    },
    {
-    "text": "韓国市場におけるユニクロ事業の売上高が2兆100ウォンを突破するなど、過去最高の業績と劇的な復活を達成していることが報じられました。",
+    "text": "柳井正の独自の視点や発想の大転換がユニクロの躍進を支えるほか、ファーストリテイリングの決算予測も報じられている。",
     "ids": [
-     "a49f9493aa419755",
-     "3d0ad84aaedb5866"
+     "2dbf1707b8f91d00",
+     "5d139138dbcb4fbf"
     ]
    },
    {
-    "text": "ユニクロの「Dr.STONE マンガUT」がXで4件投稿されるなどSNSで話題を集めています。",
+    "text": "SNSでは「ユニクロ 極暖ヒートテック」がXで3日に50件投稿され話題を集めている。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-30T13:02:32.879995+09:00",
-  "generated_at": "2027-01-02T13:02:34.323937+09:00",
+  "from": "2026-12-30T21:57:46.781049+09:00",
+  "generated_at": "2027-01-02T21:58:12.176105+09:00",
   "article_count": 24,
-  "sig": "54ec6fb5721f"
+  "sig": "0d4dbb8b92e2"
  },
  "items": [
+  {
+   "id": "10910e7767a47301",
+   "url": "https://news.yahoo.co.jp/articles/c3917d4e94def76506446ef118f446bd2064f7c2",
+   "title_original": "【大人のユニクロ】2027年の買い初めに。「Uniqlo and Theory」ウィメンズのダウンも最速試着【1月1日発売】（UOMO）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00015007-webuomo-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2027-01-02T10:00:00+00:00",
+   "title_ja": "「Uniqlo and Theory」新作が元日に発売、試着レポートを公開",
+   "summary_ja": "2027年1月1日に発売された「Uniqlo and Theory」の新作コレクションから、ウィメンズのダウンジャケットなど注目の新アイテムを試着したレポート記事です。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "4937b547c11a38ef",
+   "url": "https://www.chiba-tv.com/plus/detail/2027012377890",
+   "title_original": "『ひつじのショーン』×ユニクロ「UT」がコラボ！ アイスや浮き輪をモチーフにしたTシャツ登場へ",
+   "source": "千葉テレビ放送株式会社",
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1512019118027245309/origin_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2027-01-02T09:04:11+00:00",
+   "title_ja": "ユニクロ「UT」が『ひつじのショーン』とのコラボTシャツを発表",
+   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」にて、人気キャラクター『ひつじのショーン』とコラボレーションした新作Tシャツが発売されることが公表されました。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "1ecd9eceb7342dd4",
    "url": "https://news.yahoo.co.jp/articles/be544c135c864311faae09428c395dbb70eec564/images/000",
@@ -266,6 +301,22 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
+   "detail_tries": 2
+  },
+  {
+   "id": "8e09fc47c8962b2b",
+   "url": "https://news.yahoo.co.jp/articles/d506498601537b4dba80f18e2247656e8b9df2ff/images/000",
+   "title_original": "ユニクロ「集英社100周年UT」の 「ダンダダン」Tシャツはコミカル＆ダークで魅力満点！ (インサイド)",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3imuexQTNCSU--cc2qnDoJ6QlR07fMBUWfwJXlxU5JFh9K2dD4ZaQdqy44blyxGsoILsQT1p6aY7RnhwEDiSVWce__P-hil-SjBTSIrW3Mk7tNMBs_WnwJiIlB5Oj52Zb",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2027-01-01T21:10:03+00:00",
+   "title_ja": "ユニクロ「集英社100周年UT」より人気作『ダンダダン』のTシャツが登場",
+   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」から、集英社創立100周年を記念したコラボモデルとして漫画『ダンダダン』のTシャツが登場しました。作品特有のコミカルさとダークな世界観を表現したデザインが特徴です。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 3,
    "detail_tries": 1
   },
   {
@@ -283,6 +334,22 @@
    "brand": "グループ",
    "importance": 3,
    "detail_tries": 2
+  },
+  {
+   "id": "891db4519b458c1f",
+   "url": "https://news.yahoo.co.jp/articles/a07197442b390c979c750864c73ca19e69334c3f",
+   "title_original": "【大人のユニクロ】最速試着。「Uniqlo and Theory」新作コラボダウンで2027年の買い初めだ【1月1日発売】（UOMO）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-00015002-webuomo-000-1-view.jpg?exp=10800",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2027-01-01T10:00:00+00:00",
+   "title_ja": "ユニクロとセオリーの新作コラボダウンが1月1日に発売",
+   "summary_ja": "ユニクロとセオリーによる注目のコラボレーション新作「ダウンジャケット」が2027年1月1日に発売された。新年最初の買い物にふさわしい注目の防寒アウターとして話題を呼んでいる。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "has_detail": true
   },
   {
    "id": "b958f2554e67942c",
@@ -442,7 +509,7 @@
    "category": "広告・タレント",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "582e93d11788fc2c",
@@ -6170,134 +6237,6 @@
    "category": "店舗・出店",
    "brand": "ユニクロ",
    "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "22970de58b431aef",
-   "url": "https://news.yahoo.co.jp/articles/6f0d9828562e4f10414ef48b4d96c4ca7da08f7f",
-   "title_original": "ユニクロの「浮世絵」UTがオシャレ！花見や蛍狩りなど日本の四季折々をモチーフにした、奥深い世界観（インサイド）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000049-isd-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-03T10:00:03+00:00",
-   "title_ja": "ユニクロのUTに浮世絵モチーフが登場　日本の四季折々を表現したデザイン",
-   "summary_ja": "ユニクロのTシャツブランド「UT」から、日本の浮世絵をモチーフにした商品が登場した。花見や蛍狩りなど四季折々の風情をデザインに取り入れており、日本の伝統的な世界観を表現したアイテムとなっている。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "e447e767b2903178",
-   "url": "https://news.yahoo.co.jp/articles/89d12ba15feaf23a9cbbc5df662c8be0cd5b2e75",
-   "title_original": "ユニクロの「ミッフィー」新作UTに癒される…！上品でモダンな全4種（インサイド）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000045-isd-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-03T09:15:03+00:00",
-   "title_ja": "ユニクロの「ミッフィー」新作UTが登場！上品でモダンなデザイン全4種",
-   "summary_ja": "ユニクロから人気キャラクター「ミッフィー」をあしらった新作UTが全4種類で登場します。上品でモダンなデザインに仕上げられており、落ち着いた雰囲気を楽しむことができます。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "a88c35753ee989e5",
-   "url": "https://www.lionheartv.net/2026/12/more-ways-to-say-thank-you-uniqlo-gives-more-filipinos-the-chance-to-fly-business-class-to-japan",
-   "title_original": "More Ways to Say Thank You: UNIQLO Gives More Filipinos the Chance to Fly Business Class to Japan",
-   "source": "LionhearTV",
-   "image": "https://www.lionheartv.net/wp-content/uploads/2026/12/More-Ways-to-Say-Thank-You-UNIQLO-Gives-More-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-12-03T08:37:19+00:00",
-   "title_ja": "ユニクロがフィリピンで日本行きビジネスクラス航空券が当たる施策を実施",
-   "summary_ja": "ユニクロがフィリピンの顧客に向けて感謝を示すキャンペーンを展開しています。現地利用者を対象に、日本へのビジネスクラス航空券などが当たる機会を提供しています。",
-   "category": "海外展開",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "bd093fc07d6e3f67",
-   "url": "https://www.jga.or.jp/international/2026_1203_1600",
-   "title_original": "第10回ユニクロ日本ジュニアゴルフカップ / 8地区対抗戦が閉幕！男子は中国チームが通算−32で3度目の優勝。吉行アムロも個人戦優勝を完全制覇",
-   "source": "JGA 日本ゴルフ協会",
-   "image": "https://www.jga.or.jp/image/common/ogp.png",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-03T08:05:49+00:00",
-   "title_ja": "第10回ユニクロ日本ジュニアゴルフカップが閉幕、男子は中国チームが優勝",
-   "summary_ja": "「第10回ユニクロ日本ジュニアゴルフカップ」の8地区対抗戦が閉幕しました。男子は中国チームが通算32アンダーで3度目の優勝を果たし、個人戦でも熱戦が繰り広げられました。",
-   "category": "その他",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "699ca0141265df0a",
-   "url": "https://www.sanyonews.jp/photo/detail?article_id=2001848",
-   "title_original": "ファストリ、世界２位へ ユニクロ好調、過去最高益",
-   "source": "山陽新聞",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-03T08:00:00+00:00",
-   "title_ja": "ファーストリテイリングが世界2位へ浮上、過去最高益",
-   "summary_ja": "ユニクロの好調な業績を背景に、ファーストリテイリングが過去最高益を記録し世界2位へ躍進したことを伝えるニュース。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 5,
-   "detail_tries": 2
-  },
-  {
-   "id": "2a697ed00a0a46cf",
-   "url": "https://jp.investing.com/news/stock-market-news/article-93CH-1777674",
-   "title_original": "ファーストリテイリング株が急落、11月の国内月次売上高が期待外れ",
-   "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-03T05:08:00+00:00",
-   "title_ja": "ファーストリテイリング株が下落、11月国内売上高が市場の期待に届かず",
-   "summary_ja": "ファーストリテイリングの株価が急落しました。11月の国内ユニクロにおける月次売上高の伸びが市場の期待を下回ったことが背景にあります。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "b69ee28049c974ec",
-   "url": "https://limo.media/articles/-/150259",
-   "title_original": "【既存店の売上高が+21.9%】ワークマンの11月月次が好調、国内ユニクロ・ニトリも前年超え。3社の客数・客単価と株価の反応は？",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://img.limo.media/mw/6d0794fd358b6ee1225949186f3a4d33143579.jpg?v=1&variant=ogp",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-03T05:00:00+00:00",
-   "title_ja": "11月の国内ユニクロ既存店売上高は前年超えを達成",
-   "summary_ja": "11月における国内ユニクロの既存店売上高が前年実績を上回りました。客数や客単価の動向とともに、堅調な売上推移が注目されています。",
-   "category": "業績・経営",
-   "brand": "ユニクロ",
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "f9198c555097721e",
-   "url": "https://news.yahoo.co.jp/articles/f0396a18dc6126ecb99f29dc4ba6b1f6ca3e5a43",
-   "title_original": "11月の既存店売上高、ワークマン・国内ユニクロ・ニトリは3社とも前年超え 客数と客単価、どちらで伸ばした？（LIMO）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00015096-toushin-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-03T05:00:00+00:00",
-   "title_ja": "国内ユニクロの11月既存店売上高は前年を上回る",
-   "summary_ja": "11月の国内ユニクロにおける既存店売上高が前年実績を超えました。客数と客単価のどちらが売上の伸びをけん引したのか、動向が伝えられています。",
-   "category": "業績・経営",
-   "brand": "ユニクロ",
-   "importance": 3,
    "has_detail": true
   }
  ]
