@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T07:58:50.988716+09:00",
+ "updated_at": "2027-01-02T12:57:47.695310+09:00",
  "categories": [
   "新商品・コラボ",
   "キャンペーン・セール",
@@ -134,7 +134,6 @@
   "UQライフ",
   "Vogue Japan",
   "WEBザテレビジョン",
-  "WSB-TV",
   "WWD",
   "WWDJAPAN",
   "Wedge ONLINE(ウェッジ・オンライン)",
@@ -191,7 +190,6 @@
   "旅とおでかけ 鉄道チャンネル",
   "日本経済新聞",
   "日本農業新聞",
-  "日経CNBC online",
   "時事ドットコム",
   "時事通信ニュース",
   "朝日新聞",
@@ -214,46 +212,62 @@
   "재경일보",
   "파이낸셜뉴스"
  ],
- "count": 384,
- "detail_count": 217,
+ "count": 378,
+ "detail_count": 209,
  "digest": {
-  "headline": "ユニクロ×セオリーの新作ダウン発売や韓国市場の好調な業績が話題",
+  "headline": "ユニクロの新作コラボUT発表や海外事業の好調が話題に",
   "points": [
    {
-    "text": "ユニクロとセオリーのコラボレーションによる新作ダウンジャケット2型が元日に発売され、通勤アウターとして注目を集めています。",
+    "text": "ユニクロはセオリーとのコラボダウンやゲームドットデザインのポケモンUTを発売し、集英社100周年やピーナッツなどの新作UT情報も続々と発表されました。",
     "ids": [
      "660c2fbd6c867336",
-     "137d2d884c5170f1",
-     "4e28650ea58d83a5"
+     "61abf5604420b641",
+     "b958f2554e67942c"
     ]
    },
    {
-    "text": "ユニクロが韓国市場で売上高2兆ウォンを突破するなど、過去最高の業績を記録し現地での存在感を高めています。",
+    "text": "GUが「ちいかわ」コラボ第2段階の雪の日テーマのルームウェアを発売したほか、病院内に出店しているユニクロ店舗が患者や見舞客らのニーズを捉えて地域に定着しています。",
+    "ids": [
+     "067ab1cc96a73798",
+     "398cacd2e2f38789",
+     "dfe038ee59487878"
+    ]
+   },
+   {
+    "text": "韓国市場におけるユニクロ事業の売上高が2兆100ウォンを突破するなど、過去最高の業績と劇的な復活を達成していることが報じられました。",
     "ids": [
      "a49f9493aa419755",
      "3d0ad84aaedb5866"
     ]
    },
    {
-    "text": "病院内に出店しているユニクロ店舗が、入院患者や院外からの幅広い需要を捉えて地域に定着しています。",
-    "ids": [
-     "398cacd2e2f38789",
-     "dfe038ee59487878",
-     "63be4030a64b84cf"
-    ]
-   },
-   {
-    "text": "「怪獣8号 UT」がSNSで話題となり、Xで3日に6件投稿されています。",
+    "text": "ユニクロの「Dr.STONE マンガUT」がXで4件投稿されるなどSNSで話題を集めています。",
     "ids": []
    }
   ],
   "days": 3,
-  "from": "2026-12-30T08:03:47.602061+09:00",
-  "generated_at": "2027-01-02T08:03:56.960780+09:00",
+  "from": "2026-12-30T13:02:32.879995+09:00",
+  "generated_at": "2027-01-02T13:02:34.323937+09:00",
   "article_count": 24,
-  "sig": "c94614951ec9"
+  "sig": "54ec6fb5721f"
  },
  "items": [
+  {
+   "id": "1ecd9eceb7342dd4",
+   "url": "https://news.yahoo.co.jp/articles/be544c135c864311faae09428c395dbb70eec564/images/000",
+   "title_original": "「スヌーピー」の新作UTが、ユニクロから3月上旬発売！夏のビーチを楽しむデザインのキッズ、ベビー向け全12アイテム",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3imuexQTNCSU--cc2qnDoJ8QORpaGIjy8HLA04gjxQ_uKLO2EsUWRGpn5DxA8KEEBH0bBTBbRx3i6Rq94ZN8rcDzjui34dn7vfAyWMc1rr9ZNcHIFa3NCQxY7DnZ50CKj",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2027-01-02T01:00:03+00:00",
+   "title_ja": "スヌーピーの新作UTが3月上旬にユニクロから発売",
+   "summary_ja": "夏のビーチを楽しむスヌーピーをデザインした新作UTが、ユニクロから3月上旬に発売されます。キッズとベビー向けの全12アイテムが展開予定です。",
+   "category": "新商品・コラボ",
+   "brand": "ユニクロ",
+   "importance": 4,
+   "detail_tries": 1
+  },
   {
    "id": "5d139138dbcb4fbf",
    "url": "https://www.marketbeat.com/earnings/reports/2027-1-14-fast-retailing-co-ltd-stock",
@@ -268,7 +282,7 @@
    "category": "業績・経営",
    "brand": "グループ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "b958f2554e67942c",
@@ -284,7 +298,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "660c2fbd6c867336",
@@ -316,7 +330,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "1bbeaf51b82d4299",
@@ -364,7 +378,7 @@
    "category": "新商品・コラボ",
    "brand": "ユニクロ",
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "398cacd2e2f38789",
@@ -413,6 +427,22 @@
    "brand": "グループ",
    "importance": 4,
    "has_detail": true
+  },
+  {
+   "id": "a5e916313bdc439d",
+   "url": "https://www.sanyonews.jp/article/2016309?kw=.obig",
+   "title_original": "佐々木蔵之介、ユニクロコーデを披露 京都弁でアピール「ぜひお越しやす」",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/1/d/1/c/1d1c300eddf2ef932153f0d882546eb9_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-31T17:59:57+00:00",
+   "title_ja": "佐々木蔵之介がユニクロコーデを京都弁でアピール",
+   "summary_ja": "俳優の佐々木蔵之介がユニクロのコーディネートを披露し、京都弁交じりで店舗への来店を呼びかけました。",
+   "category": "広告・タレント",
+   "brand": "ユニクロ",
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "582e93d11788fc2c",
@@ -6268,134 +6298,6 @@
    "category": "業績・経営",
    "brand": "ユニクロ",
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "536a8e9ae1b51e6f",
-   "url": "https://news.yahoo.co.jp/articles/17180e78e9da272cd7476f08537b47691d82308d",
-   "title_original": "ユニクロの「スヌーピー」新作UTに注目！夏のビーチを楽しむデザインのキッズ、ベビー向け全12アイテム（インサイド）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000018-isd-000-1-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-03T03:15:03+00:00",
-   "title_ja": "ユニクロ、スヌーピーの新作キッズ・ベビー用UTを発売",
-   "summary_ja": "ユニクロのグラフィックTシャツブランド「UT」から、スヌーピーの新作コレクションが登場します。夏のビーチを楽しむデザインを採用し、キッズとベビー向けに全12アイテムが展開されます。",
-   "category": "新商品・コラボ",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "9844b84547179443",
-   "url": "https://www.mensnonno.jp/fashion/new-topics/822650",
-   "title_original": "【GU】“ダウンじゃないのに暖かい”最強のすっきり見えアウターが登場！「ジーユー」でこの冬買うべき新作アイテム５選を、服好きモデルが試着＆本音レビュー！",
-   "source": "MEN'S NON-NO WEB",
-   "image": "https://www.mensnonno.jp/wp-content/uploads/2026/12/093.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-03T03:00:00+00:00",
-   "title_ja": "ダウンじゃないのに暖かい！GUの冬の新作アウター5選",
-   "summary_ja": "ジーユーから登場した、ダウン素材を使用していないにもかかわらず優れた防寒性とすっきりしたシルエットを両立する新作アウターを紹介します。モデルによる試着レビューも掲載されています。",
-   "category": "新商品・コラボ",
-   "brand": "GU",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "3f44ac1fd754acb5",
-   "url": "https://whatnow.com/portland/retail/uniqlo-plans-its-first-two-portland-area-stores-in-2027",
-   "title_original": "UNIQLO Plans Its First Two Portland-Area Stores in 2027",
-   "source": "WhatNow",
-   "image": "https://whatnow.com/wp-content/uploads/2026/12/SaveClip.App_931193676_18655907494011582_1537499744893464702_n-1-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-12-03T00:34:00+00:00",
-   "title_ja": "ユニクロ、2027年にポートランド初出店へ",
-   "summary_ja": "ファーストリテイリングは、オレゴン州ポートランドエリアに初めてとなる2店舗を2027年に出店する計画を発表しました。全米での店舗網拡大の一環として進められます。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "81b6edecbc851483",
-   "url": "https://www.fastretailing.com/eng/ir/news/2612031300.html",
-   "title_original": "Fast Retailing's Integrated Report 2025 Wins Best of Asia/Pacific Grand Award and Other Awards at the World's Largest Annual Report Contest, International ARC Awards 2026 | FAST RETAILING CO., LTD.",
-   "source": "Fast Retailing Co",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-12-03T00:00:00+00:00",
-   "title_ja": "ファーストリテイリングの2025年統合報告書が国際アークアワード2026で最高賞を受賞",
-   "summary_ja": "ファーストリテイリングの2025年版統合報告書が、世界最大級の年次報告書コンテストである国際アークアワード2026において、アジア・パシフィック部門のグランドアワードなどを受賞した。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "747d84382b00dac1",
-   "url": "https://www.seventietwo.com/ja/business/SVTFashionBeautyIndex_Uniqlo_20261203",
-   "title_original": "「ユニクロ」好調でもファストリ株が7.60％急落、時価総額2兆円超が消失 指数寄与度トップ3は「J-ウォッチ」が独占｜「SVT インデックス」12月3日",
-   "source": "SEVENTIE TWO",
-   "image": "https://www.seventietwo.com/uploads/2026/02/840-5.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-03T00:00:00+00:00",
-   "title_ja": "ファストリ株が7.60％急落し時価総額2兆円超が消失　ユニクロ好調も",
-   "summary_ja": "ユニクロの業績が好調を維持しているものの、ファーストリテイリングの株価が7.60パーセント急落した。これにより同社の時価総額は2兆円以上消失し、株式市場の指数寄与度にも影響を与えている。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "6978ffb143792372",
-   "url": "https://www.fastretailing.com/jp/ir/news/2612031300.html",
-   "title_original": "ファーストリテイリングの『統合報告書 2025』が、世界最大規模のアニュアルレポートコンペティション「International ARC Awards 2026」で「Best of Asia/Pacific」ほかを受賞 | FAST RETAILING CO., LTD.",
-   "source": "Fast Retailing Co",
-   "image": "",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-03T00:00:00+00:00",
-   "title_ja": "ファーストリテイリングの統合報告書が「International ARC Awards」で受賞",
-   "summary_ja": "ファーストリテイリングが発行した『統合報告書 2025』が、世界最大規模のアニュアルレポートコンペティション「International ARC Awards 2026」において「Best of Asia/Pacific」などを受賞した。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "dbbf86d667d41440",
-   "url": "https://online.nikkei-cnbc.co.jp/vod/69416",
-   "title_original": "ファーストリテイリング 11月の国内売上高5.3%増 秋冬物の販売伸びる",
-   "source": "日経CNBC online",
-   "image": "https://dc3hn7hly4eqd.cloudfront.net/image/thumb/202612030830.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-12-02T23:30:00+00:00",
-   "title_ja": "ファーストリテイリングの11月国内売上高は5.3％増　秋冬物が好調",
-   "summary_ja": "ファーストリテイリングが発表した11月の国内売上高は、前年同月比で5.3％増加しました。季節の進行に伴い、秋冬向け商品の販売が順調に伸びたことが増収に貢献しました。",
-   "category": "業績・経営",
-   "brand": "グループ",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "457bfbdbd748d55a",
-   "url": "https://www.wsbtv.com/news/local/popular-clothing-brand-uniqlo-opening-first-georgia-stores/CDSUKFPK7BAOLLDJLFZRROZOL4",
-   "title_original": "Popular clothing brand Uniqlo opening first Georgia stores",
-   "source": "WSB-TV",
-   "image": "https://cmg-cmg-tv-10010-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FFJNI43MJ3VOUARKCTL2QCN5Q7Q.jpg?auth=3caa5eadf864a2f4817991c34869c383d3361836c9fafb074bbc5cd20a1a1e5d&width=1200&height=630&smart=true",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-12-02T23:14:29.549000+00:00",
-   "title_ja": "人気ブランドのユニクロがジョージア州へ初出店",
-   "summary_ja": "アパレルブランドのユニクロが、ジョージア州に初となる店舗をオープンする計画を明らかにしました。米国内での新たな地域への出店を進めています。",
-   "category": "店舗・出店",
-   "brand": "ユニクロ",
-   "importance": 4,
    "has_detail": true
   }
  ]
